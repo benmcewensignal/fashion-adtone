@@ -1,22 +1,19 @@
 {
   "complete": [
-    "alaia",
-    "burberry",
-    "comme_des_garcons",
-    "dolce_gabbana",
-    "dries_van_noten",
-    "givenchy",
-    "miu_miu",
-    "tom_ford",
-    "versace"
+    "armani",
+    "balenciaga",
+    "brunello_cucinelli",
+    "gucci",
+    "max_mara",
+    "zegna"
   ],
   "covered": {
     "alaia": "2026-11-29",
-    "armani": "2026-11-25",
-    "balenciaga": "2026-11-26",
+    "armani": "2026-11-30",
+    "balenciaga": "2026-11-30",
     "balmain": "2026-11-27",
     "bottega_veneta": "2026-11-26",
-    "brunello_cucinelli": "2026-11-25",
+    "brunello_cucinelli": "2026-11-30",
     "burberry": "2026-11-29",
     "celine": "2026-11-27",
     "chanel": "2026-11-28",
@@ -28,7 +25,7 @@
     "fendi": "2026-11-27",
     "ferragamo": "2026-11-26",
     "givenchy": "2026-11-29",
-    "gucci": "2026-11-26",
+    "gucci": "2026-11-30",
     "hermes": "2026-11-28",
     "issey_miyake": "2026-11-26",
     "jacquemus": "2026-11-26",
@@ -38,7 +35,7 @@
     "loro_piana": "2026-11-28",
     "louis_vuitton": "2026-11-26",
     "margiela": "2026-11-26",
-    "max_mara": "2026-11-25",
+    "max_mara": "2026-11-30",
     "mcqueen": "2026-11-26",
     "miu_miu": "2026-11-29",
     "moncler": "2026-11-26",
@@ -50,9 +47,9 @@
     "tom_ford": "2026-11-29",
     "valentino": "2026-11-28",
     "versace": "2026-11-29",
-    "zegna": "2026-11-25"
+    "zegna": "2026-11-30"
   },
-  "end": "2026-11-29",
+  "end": "2026-11-30",
   "failed": {},
   "last_error": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
   "queries": {
@@ -98,7 +95,7 @@
     "zegna": "\"Zegna\""
   },
   "rate_limited": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
-  "run": "gh46508046201",
+  "run": "gh46550846916",
   "span": {},
-  "updated_at": "2026-11-30T21:06:15Z"
+  "updated_at": "2026-12-01T01:52:35Z"
 }
