@@ -1,6 +1,9 @@
 {
   "complete": [
-    "loro_piana"
+    "chloe",
+    "loro_piana",
+    "schiaparelli",
+    "valentino"
   ],
   "covered": {
     "alaia": "2026-12-04",
@@ -12,7 +15,7 @@
     "burberry": "2026-12-04",
     "celine": "2026-12-06",
     "chanel": "2026-12-06",
-    "chloe": "2026-12-03",
+    "chloe": "2026-12-07",
     "comme_des_garcons": "2026-12-04",
     "dior": "2026-12-06",
     "dolce_gabbana": "2026-12-04",
@@ -36,18 +39,16 @@
     "moncler": "2026-12-05",
     "prada": "2026-12-06",
     "saint_laurent": "2026-12-06",
-    "schiaparelli": "2026-12-03",
+    "schiaparelli": "2026-12-07",
     "stella_mccartney": "2026-12-04",
     "the_row": "2026-12-05",
     "tom_ford": "2026-12-04",
-    "valentino": "2026-12-03",
+    "valentino": "2026-12-07",
     "versace": "2026-12-04",
     "zegna": "2026-12-05"
   },
   "end": "2026-12-07",
-  "failed": {
-    "valentino": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%22Valentino%22+%28fashion+OR+runway+OR+collection+OR+handbag+OR+couture%29&mode=timeli"
-  },
+  "failed": {},
   "last_error": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
   "queries": {
     "alaia": "\"Alaia\"",
@@ -92,7 +93,7 @@
     "zegna": "\"Zegna\""
   },
   "rate_limited": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
-  "run": "gh47956932098",
+  "run": "gh47988046764",
   "span": {},
-  "updated_at": "2026-12-08T01:24:34Z"
+  "updated_at": "2026-12-08T05:13:07Z"
 }
