@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:24:19Z",
+ "generated_at": "2026-12-08T22:24:12Z",
  "window_days": [
   -1,
   14
@@ -903,7 +903,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "balenciaga.com": "HTTP 503"
+    "balenciaga.com": "ReadTimeout"
    }
   },
   "balenciaga:2022-10-02:rtw": {
@@ -1116,7 +1116,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "balenciaga.com": "HTTP 503"
+    "balenciaga.com": "ReadTimeout"
    }
   },
   "balenciaga:2026-10-01:rtw": {
@@ -1566,7 +1566,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "balmain.com": "HTTP 503"
+    "balmain.com": "ConnectionError"
    },
    "seeds": [
     "us.balmain.com/en/experience/",
@@ -1601,7 +1601,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "balmain.com": "HTTP 503"
+    "balmain.com": "ReadTimeout"
    },
    "seeds": [
     "us.balmain.com/en/experience/",
@@ -2380,7 +2380,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "burberry.com": "HTTP 503"
+    "burberry.com": "ConnectionError"
    },
    "seeds": [
     "ca.burberry.com/c/burberry-world/collections/",
@@ -3094,7 +3094,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "chanel.com": "ReadTimeout"
+    "chanel.com": "ConnectionError"
    },
    "seeds": [
     "www.chanel.com/gb/fashion/collection/",
@@ -5900,7 +5900,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "dior.com": "HTTP 504"
+    "dior.com": "HTTP 503"
    },
    "seeds": [
     "www.dior.com/en_gb/fashion/womens-fashion/ready-to-wear-shows/",
@@ -6681,7 +6681,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "dolcegabbana.com": "ReadTimeout"
+    "dolcegabbana.com": "HTTP 503"
    }
   },
   "dolce_gabbana:2026-09-26:rtw": {
@@ -6694,7 +6694,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "dolcegabbana.com": "HTTP 503"
+    "dolcegabbana.com": "ReadTimeout"
    }
   },
   "dries_van_noten:2015-01-22:men": {
@@ -7466,10 +7466,16 @@
    "date": "2017-07-05",
    "season": "2017 AW couture",
    "category": "couture",
-   "status": "partial",
+   "status": "found",
    "via": "section",
    "pages": 1,
-   "candidates": []
+   "candidates": [
+    {
+     "url": "https://www.fendi.com/qa/woman/collections/fall-winter-2017-18",
+     "ts": "20170807211544",
+     "score": 2.0
+    }
+   ]
   },
   "fendi:2017-09-21:rtw": {
    "house": "fendi",
@@ -7791,7 +7797,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "fendi.com": "ConnectionError"
+    "fendi.com": "ReadTimeout"
    }
   },
   "fendi:2022-09-21:rtw": {
@@ -8610,7 +8616,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "givenchy.com": "ConnectionError"
+    "givenchy.com": "HTTP 503"
    }
   },
   "givenchy:2015-09-12:rtw": {
@@ -9605,7 +9611,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "gucci.com": "ReadTimeout"
+    "gucci.com": "ConnectionError"
    }
   },
   "hermes:2015-01-24:men": {
@@ -17584,7 +17590,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "stellamccartney.com": "ReadTimeout"
+    "stellamccartney.com": "ConnectionError"
    }
   },
   "stella_mccartney:2026-09-30:rtw": {
@@ -19622,15 +19628,14 @@
     "www.balenciaga.com/de/f\u00fcr-ihn/collections/",
     "www.balenciaga.com/women/fashionshow/"
    ],
-   "pages": 96
+   "pages": 111
   },
   "burberry": {
    "prefixes": [
     "ca.burberry.com/c/burberry-world/collections/",
-    "mo.burberry.com/london-fashion-week/",
-    "mo.burberry.com/london-fashion-week/spring-summer-2020-show/"
+    "mo.burberry.com/london-fashion-week/"
    ],
-   "pages": 29
+   "pages": 27
   },
   "chanel": {
    "prefixes": [
@@ -19639,7 +19644,7 @@
     "www.chanel.com/en_WW/fashion/collection/",
     "www.chanel.com/en_WW/fashion/collections/"
    ],
-   "pages": 2271
+   "pages": 375
   },
   "dior": {
    "prefixes": [
@@ -19647,21 +19652,21 @@
     "www.dior.com/en_gb/fashion/mens-fashion/shows/",
     "www.dior.com/en_gb/fashion/womens-fashion/haute-couture-shows/",
     "www.dior.com/en_us/mens-fashion/shows/",
-    "www.dior.com/en_us/womens-fashion/haute-couture-shows/",
-    "www.dior.com/couture/horlogerie/collections-horlogeres/la-d-de-dior/",
-    "www.dior.com/diormag/fr_fr/article/la-vid\u00e9o-du-show-6/",
-    "www.dior.com/couture/mode-femme/pret-a-porter/defile-pret-a-porter-printemps-ete-2017/"
+    "www.dior.com/en_us/womens-fashion/haute-couture-shows/"
    ],
-   "pages": 121
+   "pages": 73
   },
   "dolce_gabbana": {
    "prefixes": [
     "www.dolcegabbana.com/man/fashion-show/",
     "www.dolcegabbana.com/woman/fashion-show/",
     "www.dolcegabbana.com/child/collection/",
-    "www.dolcegabbana.com/woman/collection/"
+    "www.dolcegabbana.com/en-fi/fashion/women/collection/",
+    "www.dolcegabbana.com/en-fi/fashion/men/collection/",
+    "www.dolcegabbana.com/en/mens-new-collection",
+    "www.dolcegabbana.com/en/fashion/women/bags/devotion-collection/"
    ],
-   "pages": 4150
+   "pages": 1347
   },
   "dries_van_noten": {
    "prefixes": [
@@ -19679,9 +19684,11 @@
     "www.fendi.com/hk-en/cm/fashion-shows/",
     "www.fendi.com/fi-en/cm/inside-fendi/fashion-show/",
     "www.fendi.com/us/woman/",
-    "www.fendi.com/qa/woman/collections/"
+    "www.fendi.com/qa/woman/collections/",
+    "www.fendi.com/qa/man/collections/",
+    "www.fendi.com/qa/timepieces/collections/fendi-my-way/"
    ],
-   "pages": 0
+   "pages": 36
   },
   "givenchy": {
    "prefixes": [
@@ -19690,7 +19697,7 @@
     "www.givenchy.com/gb/en/",
     "www.givenchy.com/apac/en/cm/explore/collections/"
    ],
-   "pages": 0
+   "pages": 5425
   },
   "jil_sander": {
    "prefixes": [
@@ -19720,13 +19727,9 @@
   "gucci": {
    "prefixes": [
     "www.gucci.com/us/en/st/stories/runway/article/",
-    "www.gucci.com/us/en/lo/runway/women/cruise-2016/",
-    "www.gucci.com/us/en/st/link-to-love-collection/",
-    "www.gucci.com/us/en/st/capsule/diana-collection/",
-    "www.gucci.com/us/en/st/stories/runway/",
-    "www.gucci.com/us/en/st/capsule/gucci-pet-collection/"
+    "www.gucci.com/us/en/lo/runway/women/cruise-2016/"
    ],
-   "pages": 225
+   "pages": 0
   },
   "loewe": {
    "prefixes": [
@@ -19875,9 +19878,10 @@
     "www.armani.com/en-us/experience/giorgio-armani/",
     "www.armani.com/experience/giorgio-armani/",
     "www.armani.com/experience/emporio-armani/",
-    "www.armani.com/us/giorgioarmani/women/secondary/fashion-show"
+    "www.armani.com/us/giorgioarmani/women/secondary/fashion-show",
+    "www.armani.com/experience/giorgio-armani/sfilata-uomo-primavera-estate/"
    ],
-   "pages": 351
+   "pages": 358
   },
   "balmain": {
    "prefixes": [
@@ -19888,9 +19892,9 @@
     "fr.balmain.com/fr/experience/",
     "be.balmain.com/en/experience/",
     "www.balmain.com/en_us/show/",
-    "www.balmain.com/en_us/lookbook/collections/index/men/"
+    "www.balmain.com/en_us/lookbook/collections/index/catwalk/"
    ],
-   "pages": 457
+   "pages": 380
   },
   "schiaparelli": {
    "prefixes": [
@@ -19918,9 +19922,9 @@
     "www.stellamccartney.com/fi/en/women/",
     "www.stellamccartney.com/fi/en/collections/",
     "www.stellamccartney.com/fi/en/women/s-wave-collection/",
-    "www.stellamccartney.com/us/fashion-show/kids_section/"
+    "www.stellamccartney.com/ru/fashion-show/kids_section/"
    ],
-   "pages": 1348
+   "pages": 1351
   },
   "issey_miyake": {
    "prefixes": [
@@ -19932,10 +19936,10 @@
  "note": "addresses only; no page or picture is kept",
  "summary": {
   "by_status": {
-   "found": 544,
+   "found": 545,
    "index failed": 270,
    "none": 385,
-   "partial": 63
+   "partial": 62
   },
   "by_house": {
    "alaia": {
@@ -19996,7 +20000,7 @@
    },
    "fendi": {
     "shows": 54,
-    "found": 33
+    "found": 34
    },
    "ferragamo": {
     "shows": 30,
@@ -20110,7 +20114,7 @@
    },
    "2017": {
     "shows": 117,
-    "found": 51
+    "found": 52
    },
    "2018": {
     "shows": 112,
