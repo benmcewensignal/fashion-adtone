@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-01T07:07:21Z",
+ "generated_at": "2026-12-08T06:55:34Z",
  "status": "descriptive",
  "windows": {
   "shop_window": "months after the show, to the day before the next main show, 182 days at most",
   "lasting": "30 to 120 days after the show, net of the median brand"
  },
- "pictures": 10066,
- "last_month": "2026-11",
+ "pictures": 10094,
+ "last_month": "2026-12",
  "seasons": {
   "2015 SS": {
    "brands": 2,
@@ -48,7 +48,7 @@
    "shop_window_complete": 35,
    "distinctness": 20,
    "movement": 19,
-   "campaigns": 23,
+   "campaigns": 24,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 0,
@@ -64,7 +64,7 @@
    "shop_window_complete": 36,
    "distinctness": 23,
    "movement": 17,
-   "campaigns": 26,
+   "campaigns": 27,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 0,
@@ -80,7 +80,7 @@
    "shop_window_complete": 34,
    "distinctness": 16,
    "movement": 14,
-   "campaigns": 20,
+   "campaigns": 23,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 0,
@@ -96,7 +96,7 @@
    "shop_window_complete": 35,
    "distinctness": 19,
    "movement": 15,
-   "campaigns": 19,
+   "campaigns": 22,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 0,
@@ -112,7 +112,7 @@
    "shop_window_complete": 36,
    "distinctness": 23,
    "movement": 16,
-   "campaigns": 21,
+   "campaigns": 22,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 0,
@@ -128,7 +128,7 @@
    "shop_window_complete": 34,
    "distinctness": 23,
    "movement": 21,
-   "campaigns": 19,
+   "campaigns": 21,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 0,
@@ -160,7 +160,7 @@
    "shop_window_complete": 35,
    "distinctness": 27,
    "movement": 21,
-   "campaigns": 28,
+   "campaigns": 29,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 2,
@@ -192,7 +192,7 @@
    "shop_window_complete": 33,
    "distinctness": 26,
    "movement": 22,
-   "campaigns": 26,
+   "campaigns": 27,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 33,
@@ -272,7 +272,7 @@
    "shop_window_complete": 32,
    "distinctness": 28,
    "movement": 23,
-   "campaigns": 20,
+   "campaigns": 23,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 32,
@@ -288,7 +288,7 @@
    "shop_window_complete": 33,
    "distinctness": 31,
    "movement": 28,
-   "campaigns": 27,
+   "campaigns": 28,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 33,
@@ -304,7 +304,7 @@
    "shop_window_complete": 32,
    "distinctness": 29,
    "movement": 27,
-   "campaigns": 25,
+   "campaigns": 28,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 32,
@@ -320,7 +320,7 @@
    "shop_window_complete": 34,
    "distinctness": 31,
    "movement": 29,
-   "campaigns": 28,
+   "campaigns": 29,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 34,
@@ -336,7 +336,7 @@
    "shop_window_complete": 31,
    "distinctness": 26,
    "movement": 24,
-   "campaigns": 19,
+   "campaigns": 23,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 31,
@@ -368,7 +368,7 @@
    "shop_window_complete": 36,
    "distinctness": 32,
    "movement": 30,
-   "campaigns": 28,
+   "campaigns": 29,
    "advertising": 30,
    "advertising_on_record": 31,
    "scene": 36,
@@ -396,10 +396,10 @@
    "brands": 32,
    "show": 32,
    "lasting": 3,
-   "shop_window": 20,
-   "shop_window_complete": 0,
-   "distinctness": 13,
-   "movement": 12,
+   "shop_window": 23,
+   "shop_window_complete": 3,
+   "distinctness": 16,
+   "movement": 15,
    "campaigns": 27,
    "advertising": 27,
    "advertising_on_record": 29,
@@ -476,21 +476,21 @@
   "shop_window_to_day": 120,
   "coefficients": {
    "distinctness": {
-    "estimate": -0.0101,
+    "estimate": -0.0104,
     "interval_90": [
-     -0.0235,
-     0.0041
+     -0.0238,
+     0.0039
     ]
    },
    "movement": {
-    "estimate": 0.0085,
+    "estimate": 0.0086,
     "interval_90": [
-     -0.0056,
-     0.0227
+     -0.0055,
+     0.0228
     ]
    },
    "image_share": {
-    "estimate": 0.0019,
+    "estimate": 0.002,
     "interval_90": [
      -0.0129,
      0.0158
@@ -499,7 +499,7 @@
    "momentum": {
     "estimate": -0.0272,
     "interval_90": [
-     -0.049,
+     -0.0489,
      -0.0078
     ]
    }
@@ -1059,7 +1059,7 @@
       "value": 0.2007,
       "n": 7,
       "peers": 25,
-      "percentile": 52
+      "percentile": 48
      },
      "product": {
       "value": 0.3022,
@@ -1068,7 +1068,7 @@
       "percentile": 71
      },
      "value": 0.2376,
-     "percentile": 59
+     "percentile": 56
     },
     "movement": {
      "image": {
@@ -1267,9 +1267,9 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
-     "collection": 4
+     "collection": 5
     }
    },
    "advertising": {
@@ -1517,10 +1517,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
      "beauty": 2,
-     "collection": 1
+     "collection": 2
     }
    },
    "advertising": {
@@ -1777,10 +1777,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
      "beauty": 1,
-     "collection": 2
+     "collection": 3
     }
    },
    "advertising": {
@@ -2034,8 +2034,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "collection": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -2296,9 +2298,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "collection": 1
+     "collection": 2
     }
    },
    "advertising": {
@@ -2780,10 +2782,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
      "beauty": 1,
-     "collection": 2
+     "collection": 3
     }
    },
    "advertising": {
@@ -2871,8 +2873,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "collection": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -3025,10 +3029,10 @@
     }
    },
    "campaigns": {
-    "entries": 8,
+    "entries": 9,
     "by_line": {
      "beauty": 5,
-     "collection": 3
+     "collection": 4
     }
    },
    "advertising": {
@@ -3299,9 +3303,9 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
-     "collection": 2
+     "collection": 3
     }
    },
    "advertising": {
@@ -3577,10 +3581,10 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 6,
     "by_line": {
      "beauty": 3,
-     "collection": 2
+     "collection": 3
     }
    },
    "advertising": {
@@ -5236,7 +5240,7 @@
      },
      "campaign_period": {
       "ads": 63,
-      "beauty": 24,
+      "beauty": 25,
       "image": 10,
       "record": "survivors",
       "text": 53,
@@ -5482,8 +5486,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "collection": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -5788,7 +5794,7 @@
      },
      "campaign_period": {
       "ads": 946,
-      "beauty": 121,
+      "beauty": 122,
       "image": 386,
       "record": "partly survivors",
       "text": 416,
@@ -6254,46 +6260,46 @@
      "2026-12"
     ],
     "complete": false,
-    "pictures": 14,
+    "pictures": 18,
     "by_kind": {
-     "image": 6,
-     "product": 8
+     "image": 8,
+     "product": 10
     },
     "mix": {
-     "image": 0.429,
-     "product": 0.571,
+     "image": 0.444,
+     "product": 0.556,
      "other": 0.0
     },
-    "mix_shift": 0.142,
+    "mix_shift": 0.127,
     "distinctness": {
      "image": {
-      "value": 0.198,
-      "n": 6,
-      "peers": 18,
-      "percentile": 48
+      "value": 0.2099,
+      "n": 8,
+      "peers": 19,
+      "percentile": 61
      },
      "product": {
-      "value": 0.2384,
-      "n": 8,
-      "peers": 20,
-      "percentile": 38
+      "value": 0.2432,
+      "n": 10,
+      "peers": 21,
+      "percentile": 46
      },
-     "value": 0.2211,
-     "percentile": 42
+     "value": 0.2284,
+     "percentile": 53
     },
     "movement": {
      "image": {
-      "value": 0.2936,
-      "n": 6,
-      "percentile": 38
+      "value": 0.3192,
+      "n": 8,
+      "percentile": 75
      },
      "product": {
-      "value": 0.3637,
+      "value": 0.3693,
       "n": 6,
       "percentile": 70
      },
-     "value": 0.3286,
-     "percentile": 54
+     "value": 0.3407,
+     "percentile": 73
     },
     "previous": "2026-01-27",
     "while_attention": {
@@ -6362,13 +6368,13 @@
       "video": 22
      },
      "campaign_period": {
-      "ads": 582,
-      "beauty": 70,
-      "image": 293,
+      "ads": 688,
+      "beauty": 77,
+      "image": 336,
       "open": true,
       "record": "complete",
-      "text": 200,
-      "video": 89
+      "text": 250,
+      "video": 102
      }
     }
    },
@@ -9884,7 +9890,7 @@
      },
      "campaign_period": {
       "ads": 32,
-      "beauty": 3,
+      "beauty": 0,
       "image": 0,
       "record": "survivors",
       "text": 32,
@@ -10404,7 +10410,7 @@
      },
      "campaign_period": {
       "ads": 29,
-      "beauty": 2,
+      "beauty": 0,
       "image": 0,
       "record": "survivors",
       "text": 29,
@@ -10629,7 +10635,7 @@
     "search_video": {
      "show_period": {
       "ads": 31,
-      "beauty": 1,
+      "beauty": 2,
       "image": 0,
       "record": "survivors",
       "text": 31,
@@ -10637,7 +10643,7 @@
      },
      "campaign_period": {
       "ads": 157,
-      "beauty": 5,
+      "beauty": 8,
       "image": 5,
       "record": "survivors",
       "text": 152,
@@ -11253,10 +11259,11 @@
     }
    },
    "campaigns": {
-    "entries": 10,
+    "entries": 12,
     "by_line": {
+     "accessories": 1,
      "collection": 3,
-     "other": 7
+     "other": 8
     }
    },
    "advertising": {
@@ -11274,13 +11281,13 @@
       "video": 35
      },
      "campaign_period": {
-      "ads": 8,
-      "beauty": 0,
+      "ads": 202,
+      "beauty": 4,
       "image": 0,
       "open": true,
       "record": "complete",
       "text": 8,
-      "video": 0
+      "video": 194
      }
     }
    },
@@ -11508,10 +11515,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
      "beauty": 1,
-     "collection": 2
+     "collection": 3
     }
    },
    "advertising": {
@@ -13443,9 +13450,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 4,
     "by_line": {
-     "collection": 1
+     "collection": 3,
+     "other": 1
     }
    },
    "advertising": {
@@ -14022,9 +14030,10 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 6,
     "by_line": {
-     "collection": 4
+     "collection": 4,
+     "other": 2
     }
    },
    "advertising": {
@@ -14274,10 +14283,10 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 6,
     "by_line": {
      "accessories": 3,
-     "collection": 2
+     "collection": 3
     }
    },
    "advertising": {
@@ -14526,10 +14535,11 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 8,
     "by_line": {
      "accessories": 1,
-     "collection": 4,
+     "capsule": 1,
+     "collection": 5,
      "jewellery_watches": 1
     }
    },
@@ -15496,10 +15506,11 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 5,
     "by_line": {
      "accessories": 1,
-     "collection": 2
+     "collection": 2,
+     "other": 2
     }
    },
    "advertising": {
@@ -16454,11 +16465,11 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 441,
-      "beauty": 7,
+      "ads": 442,
+      "beauty": 8,
       "image": 129,
       "record": "complete",
-      "text": 263,
+      "text": 264,
       "video": 49
      }
     }
@@ -16839,9 +16850,9 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 7,
     "by_line": {
-     "collection": 6
+     "collection": 7
     }
    },
    "advertising": {
@@ -16859,11 +16870,11 @@
       "video": 1
      },
      "campaign_period": {
-      "ads": 386,
+      "ads": 391,
       "beauty": 9,
-      "image": 182,
+      "image": 183,
       "record": "complete",
-      "text": 135,
+      "text": 139,
       "video": 69
      }
     }
@@ -17166,8 +17177,10 @@
      "2027-03"
     ],
     "complete": false,
-    "pictures": 0,
-    "by_kind": {},
+    "pictures": 1,
+    "by_kind": {
+     "product": 1
+    },
     "mix": null,
     "mix_shift": null,
     "distinctness": {},
@@ -17180,7 +17193,7 @@
       "2026-12",
       "2027-01"
      ],
-     "pictures": 0,
+     "pictures": 1,
      "mix": null,
      "distinctness": {},
      "movement": {}
@@ -17207,13 +17220,13 @@
       "video": 5
      },
      "campaign_period": {
-      "ads": 67,
+      "ads": 81,
       "beauty": 0,
-      "image": 47,
+      "image": 51,
       "open": true,
       "record": "complete",
-      "text": 18,
-      "video": 2
+      "text": 21,
+      "video": 9
      }
     }
    },
@@ -20245,16 +20258,16 @@
     },
     "search_video": {
      "show_period": {
-      "ads": 12,
+      "ads": 13,
       "beauty": 1,
       "image": 0,
       "record": "survivors",
-      "text": 12,
+      "text": 13,
       "video": 0
      },
      "campaign_period": {
       "ads": 17,
-      "beauty": 2,
+      "beauty": 4,
       "image": 0,
       "record": "survivors",
       "text": 17,
@@ -20544,7 +20557,7 @@
      },
      "campaign_period": {
       "ads": 15,
-      "beauty": 1,
+      "beauty": 2,
       "image": 0,
       "record": "survivors",
       "text": 15,
@@ -20689,7 +20702,7 @@
      },
      "campaign_period": {
       "ads": 510,
-      "beauty": 30,
+      "beauty": 36,
       "image": 98,
       "record": "survivors",
       "text": 322,
@@ -20951,11 +20964,11 @@
       "video": 7
      },
      "campaign_period": {
-      "ads": 80,
-      "beauty": 6,
+      "ads": 81,
+      "beauty": 4,
       "image": 43,
       "record": "complete",
-      "text": 29,
+      "text": 30,
       "video": 8
      }
     }
@@ -21109,12 +21122,12 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 1144,
-      "beauty": 38,
+      "ads": 1145,
+      "beauty": 36,
       "image": 739,
       "record": "complete",
       "text": 334,
-      "video": 71
+      "video": 72
      }
     }
    },
@@ -21186,13 +21199,13 @@
     "mix_shift": 0.286,
     "distinctness": {
      "product": {
-      "value": 0.4309,
+      "value": 0.4189,
       "n": 3,
-      "peers": 9,
-      "percentile": 88
+      "peers": 10,
+      "percentile": 89
      },
-     "value": 0.4309,
-     "percentile": 88
+     "value": 0.4189,
+     "percentile": 89
     },
     "movement": {
      "product": {
@@ -21219,13 +21232,13 @@
      },
      "distinctness": {
       "product": {
-       "value": 0.4309,
+       "value": 0.4189,
        "n": 3,
-       "peers": 9,
-       "percentile": 88
+       "peers": 10,
+       "percentile": 89
       },
-      "value": 0.4309,
-      "percentile": 88
+      "value": 0.4189,
+      "percentile": 89
      },
      "movement": {
       "product": {
@@ -21260,12 +21273,12 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 26,
-      "beauty": 14,
-      "image": 26,
+      "ads": 153,
+      "beauty": 24,
+      "image": 147,
       "open": true,
       "record": "complete",
-      "text": 0,
+      "text": 6,
       "video": 0
      }
     }
@@ -21656,7 +21669,7 @@
      "2026-11",
      "2026-12"
     ],
-    "complete": false,
+    "complete": true,
     "pictures": 0,
     "by_kind": {},
     "mix": null,
@@ -21690,19 +21703,19 @@
     },
     "search_video": {
      "show_period": {
-      "ads": 379,
+      "ads": 380,
       "beauty": 20,
       "image": 169,
       "record": "complete",
-      "text": 90,
+      "text": 91,
       "video": 120
      },
      "campaign_period": {
-      "ads": 1669,
+      "ads": 1676,
       "beauty": 108,
       "image": 887,
       "record": "complete",
-      "text": 166,
+      "text": 173,
       "video": 616
      }
     }
@@ -22321,8 +22334,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "collection": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -22806,8 +22821,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
+     "beauty": 1,
      "other": 1
     }
    },
@@ -22924,8 +22940,11 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 3,
+    "by_line": {
+     "beauty": 1,
+     "collection": 2
+    }
    },
    "advertising": {
     "paid_social": {
@@ -23146,9 +23165,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 3,
     "by_line": {
-     "accessories": 1
+     "accessories": 1,
+     "collection": 2
     }
    },
    "advertising": {
@@ -23265,10 +23285,11 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 9,
     "by_line": {
-     "beauty": 1,
-     "other": 4
+     "beauty": 2,
+     "collection": 2,
+     "other": 5
     }
    },
    "advertising": {
@@ -23385,8 +23406,11 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 5,
     "by_line": {
+     "accessories": 1,
+     "beauty": 1,
+     "collection": 2,
      "other": 1
     }
    },
@@ -23527,9 +23551,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 4,
     "by_line": {
-     "accessories": 2
+     "accessories": 2,
+     "collection": 2
     }
    },
    "advertising": {
@@ -23689,8 +23714,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "other": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -23854,9 +23881,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 4,
     "by_line": {
-     "other": 2
+     "collection": 1,
+     "other": 3
     }
    },
    "advertising": {
@@ -24020,8 +24048,11 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 2,
+    "by_line": {
+     "collection": 1,
+     "other": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -24423,9 +24454,9 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 6,
     "by_line": {
-     "collection": 1,
+     "collection": 2,
      "other": 4
     }
    },
@@ -24696,8 +24727,11 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 2,
+    "by_line": {
+     "collection": 1,
+     "other": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -24857,11 +24891,11 @@
     }
    },
    "campaigns": {
-    "entries": 9,
+    "entries": 10,
     "by_line": {
      "accessories": 1,
      "beauty": 1,
-     "collection": 2,
+     "collection": 3,
      "other": 5
     }
    },
@@ -25077,22 +25111,22 @@
     "mix_shift": 0.364,
     "distinctness": {
      "product": {
-      "value": 0.4099,
+      "value": 0.4024,
       "n": 3,
-      "peers": 9,
-      "percentile": 75
+      "peers": 10,
+      "percentile": 78
      },
-     "value": 0.4099,
-     "percentile": 75
+     "value": 0.4024,
+     "percentile": 78
     },
     "movement": {
      "product": {
       "value": 0.4074,
       "n": 3,
-      "percentile": 75
+      "percentile": 78
      },
      "value": 0.4074,
-     "percentile": 75
+     "percentile": 78
     },
     "previous": "2026-02-23",
     "while_attention": {
@@ -25110,13 +25144,13 @@
      },
      "distinctness": {
       "product": {
-       "value": 0.4099,
+       "value": 0.4024,
        "n": 3,
-       "peers": 9,
-       "percentile": 75
+       "peers": 10,
+       "percentile": 78
       },
-      "value": 0.4099,
-      "percentile": 75
+      "value": 0.4024,
+      "percentile": 78
      },
      "movement": {
       "product": {
@@ -25151,13 +25185,13 @@
       "video": 60
      },
      "campaign_period": {
-      "ads": 103,
+      "ads": 216,
       "beauty": 47,
-      "image": 3,
+      "image": 4,
       "open": true,
       "record": "complete",
       "text": 8,
-      "video": 92
+      "video": 204
      }
     }
    },
@@ -27737,7 +27771,7 @@
      },
      "campaign_period": {
       "ads": 125,
-      "beauty": 6,
+      "beauty": 8,
       "image": 38,
       "record": "complete",
       "text": 43,
@@ -32580,11 +32614,11 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 169,
-      "beauty": 155,
+      "ads": 170,
+      "beauty": 156,
       "image": 29,
       "record": "survivors",
-      "text": 140,
+      "text": 141,
       "video": 0
      }
     }
@@ -32682,7 +32716,7 @@
     "search_video": {
      "show_period": {
       "ads": 120,
-      "beauty": 81,
+      "beauty": 77,
       "image": 1,
       "record": "survivors",
       "text": 119,
@@ -33019,7 +33053,7 @@
      },
      "campaign_period": {
       "ads": 379,
-      "beauty": 291,
+      "beauty": 295,
       "image": 80,
       "record": "survivors",
       "text": 296,
@@ -33146,7 +33180,7 @@
     "search_video": {
      "show_period": {
       "ads": 650,
-      "beauty": 569,
+      "beauty": 568,
       "image": 62,
       "record": "partly survivors",
       "text": 581,
@@ -33154,7 +33188,7 @@
      },
      "campaign_period": {
       "ads": 660,
-      "beauty": 504,
+      "beauty": 510,
       "image": 66,
       "record": "complete",
       "text": 443,
@@ -33278,7 +33312,7 @@
     "search_video": {
      "show_period": {
       "ads": 241,
-      "beauty": 136,
+      "beauty": 131,
       "image": 10,
       "record": "complete",
       "text": 195,
@@ -33286,7 +33320,7 @@
      },
      "campaign_period": {
       "ads": 939,
-      "beauty": 691,
+      "beauty": 687,
       "image": 41,
       "record": "complete",
       "text": 662,
@@ -33373,11 +33407,11 @@
     }
    },
    "campaigns": {
-    "entries": 10,
+    "entries": 11,
     "by_line": {
      "collection": 5,
      "jewellery_watches": 2,
-     "other": 3
+     "other": 4
     }
    },
    "advertising": {
@@ -33388,20 +33422,20 @@
     "search_video": {
      "show_period": {
       "ads": 299,
-      "beauty": 237,
+      "beauty": 236,
       "image": 77,
       "record": "complete",
       "text": 210,
       "video": 12
      },
      "campaign_period": {
-      "ads": 24,
-      "beauty": 14,
+      "ads": 51,
+      "beauty": 17,
       "image": 2,
       "open": true,
       "record": "complete",
-      "text": 7,
-      "video": 15
+      "text": 32,
+      "video": 17
      }
     }
    },
@@ -40194,22 +40228,22 @@
     "mix_shift": 0.25,
     "distinctness": {
      "product": {
-      "value": 0.28,
+      "value": 0.2816,
       "n": 3,
-      "peers": 9,
-      "percentile": 38
+      "peers": 10,
+      "percentile": 44
      },
-     "value": 0.28,
-     "percentile": 38
+     "value": 0.2816,
+     "percentile": 44
     },
     "movement": {
      "product": {
       "value": 0.4274,
       "n": 3,
-      "percentile": 88
+      "percentile": 89
      },
      "value": 0.4274,
-     "percentile": 88
+     "percentile": 89
     },
     "previous": "2026-03-05",
     "while_attention": {
@@ -40227,13 +40261,13 @@
      },
      "distinctness": {
       "product": {
-       "value": 0.28,
+       "value": 0.2816,
        "n": 3,
-       "peers": 9,
-       "percentile": 38
+       "peers": 10,
+       "percentile": 44
       },
-      "value": 0.28,
-      "percentile": 38
+      "value": 0.2816,
+      "percentile": 44
      },
      "movement": {
       "product": {
@@ -42609,17 +42643,19 @@
      "2026-11",
      "2026-12"
     ],
-    "complete": false,
-    "pictures": 4,
+    "complete": true,
+    "pictures": 8,
     "by_kind": {
-     "other": 4
+     "other": 5,
+     "image": 2,
+     "product": 1
     },
     "mix": {
-     "image": 0.0,
-     "product": 0.0,
-     "other": 1.0
+     "image": 0.25,
+     "product": 0.125,
+     "other": 0.625
     },
-    "mix_shift": 0.25,
+    "mix_shift": 0.125,
     "distinctness": {},
     "movement": {},
     "previous": "2026-01-23",
@@ -46297,7 +46333,7 @@
     "surprise": -0.0658,
     "lasting": 0.1213,
     "lasting_z": 1.017,
-    "momentum": 0.0372,
+    "momentum": 0.0371,
     "press": 1.5481,
     "press_z": 0.088,
     "tone": -0.6189,
@@ -47784,7 +47820,7 @@
     "search_video": {
      "show_period": {
       "ads": 131,
-      "beauty": 28,
+      "beauty": 29,
       "image": 0,
       "record": "survivors",
       "text": 131,
@@ -48914,7 +48950,7 @@
    "advertising": {
     "paid_social": {
      "show_period": 0,
-     "campaign_period": 771
+     "campaign_period": 772
     },
     "search_video": {
      "show_period": {
@@ -49148,9 +49184,9 @@
       "video": 9
      },
      "campaign_period": {
-      "ads": 1192,
+      "ads": 1193,
       "beauty": 207,
-      "image": 295,
+      "image": 296,
       "record": "complete",
       "text": 841,
       "video": 56
@@ -49228,34 +49264,34 @@
     }
    },
    "campaigns": {
-    "entries": 7,
+    "entries": 9,
     "by_line": {
-     "collection": 4,
-     "other": 3
+     "collection": 5,
+     "other": 4
     }
    },
    "advertising": {
     "paid_social": {
      "show_period": 207,
-     "campaign_period": 0
+     "campaign_period": 54
     },
     "search_video": {
      "show_period": {
-      "ads": 322,
+      "ads": 323,
       "beauty": 54,
       "image": 0,
       "record": "complete",
-      "text": 319,
+      "text": 320,
       "video": 3
      },
      "campaign_period": {
-      "ads": 49,
-      "beauty": 1,
+      "ads": 57,
+      "beauty": 9,
       "image": 36,
       "open": true,
       "record": "complete",
-      "text": 2,
-      "video": 11
+      "text": 8,
+      "video": 13
      }
     }
    },
@@ -53405,7 +53441,7 @@
      },
      "campaign_period": {
       "ads": 383,
-      "beauty": 216,
+      "beauty": 212,
       "image": 161,
       "record": "survivors",
       "text": 141,
@@ -53774,7 +53810,7 @@
      "image": {
       "value": 0.3156,
       "n": 3,
-      "percentile": 69
+      "percentile": 62
      },
      "product": {
       "value": 0.3425,
@@ -53782,7 +53818,7 @@
       "percentile": 52
      },
      "value": 0.3324,
-     "percentile": 58
+     "percentile": 56
     },
     "previous": "2025-09-27",
     "while_attention": {
@@ -54018,14 +54054,35 @@
      "2027-03"
     ],
     "complete": false,
-    "pictures": 2,
+    "pictures": 4,
     "by_kind": {
-     "image": 2
+     "image": 4
     },
-    "mix": null,
-    "mix_shift": null,
-    "distinctness": {},
-    "movement": {},
+    "mix": {
+     "image": 1.0,
+     "product": 0.0,
+     "other": 0.0
+    },
+    "mix_shift": 0.417,
+    "distinctness": {
+     "image": {
+      "value": 0.2522,
+      "n": 4,
+      "peers": 10,
+      "percentile": 43
+     },
+     "value": 0.2522,
+     "percentile": 43
+    },
+    "movement": {
+     "image": {
+      "value": 0.3618,
+      "n": 4,
+      "percentile": 83
+     },
+     "value": 0.3618,
+     "percentile": 83
+    },
     "previous": "2026-02-28",
     "while_attention": {
      "months": [
@@ -54034,10 +54091,31 @@
       "2026-12",
       "2027-01"
      ],
-     "pictures": 2,
-     "mix": null,
-     "distinctness": {},
-     "movement": {}
+     "pictures": 4,
+     "mix": {
+      "image": 1.0,
+      "product": 0.0,
+      "other": 0.0
+     },
+     "distinctness": {
+      "image": {
+       "value": 0.2522,
+       "n": 4,
+       "peers": 10,
+       "percentile": 43
+      },
+      "value": 0.2522,
+      "percentile": 43
+     },
+     "movement": {
+      "image": {
+       "value": 0.3598,
+       "n": 3,
+       "percentile": 83
+      },
+      "value": 0.3598,
+      "percentile": 83
+     }
     }
    },
    "campaigns": {
@@ -54059,13 +54137,13 @@
       "video": 33
      },
      "campaign_period": {
-      "ads": 54,
-      "beauty": 35,
-      "image": 31,
+      "ads": 118,
+      "beauty": 68,
+      "image": 55,
       "open": true,
       "record": "complete",
-      "text": 15,
-      "video": 8
+      "text": 30,
+      "video": 33
      }
     }
    },
@@ -57677,7 +57755,7 @@
      "image": {
       "value": 0.2981,
       "n": 3,
-      "percentile": 56
+      "percentile": 50
      },
      "product": {
       "value": 0.3134,
@@ -57685,7 +57763,7 @@
       "percentile": 35
      },
      "value": 0.3103,
-     "percentile": 39
+     "percentile": 38
     },
     "previous": "2025-09-30",
     "while_attention": {
@@ -62558,7 +62636,7 @@
      },
      "campaign_period": {
       "ads": 500,
-      "beauty": 2,
+      "beauty": 4,
       "image": 192,
       "record": "complete",
       "text": 259,
@@ -63007,13 +63085,13 @@
       "video": 1
      },
      "campaign_period": {
-      "ads": 19,
+      "ads": 39,
       "beauty": 0,
-      "image": 4,
+      "image": 12,
       "open": true,
       "record": "complete",
-      "text": 15,
-      "video": 0
+      "text": 23,
+      "video": 4
      }
     }
    },
@@ -66620,7 +66698,7 @@
      },
      "campaign_period": {
       "ads": 138,
-      "beauty": 22,
+      "beauty": 23,
       "image": 0,
       "record": "survivors",
       "text": 138,
@@ -67419,7 +67497,7 @@
      },
      "campaign_period": {
       "ads": 604,
-      "beauty": 103,
+      "beauty": 106,
       "image": 195,
       "record": "complete",
       "text": 356,
@@ -67625,20 +67703,20 @@
     "search_video": {
      "show_period": {
       "ads": 182,
-      "beauty": 19,
+      "beauty": 20,
       "image": 30,
       "record": "complete",
       "text": 141,
       "video": 11
      },
      "campaign_period": {
-      "ads": 153,
-      "beauty": 18,
+      "ads": 179,
+      "beauty": 24,
       "image": 36,
       "open": true,
       "record": "complete",
-      "text": 111,
-      "video": 6
+      "text": 132,
+      "video": 11
      }
     }
    },
@@ -67742,10 +67820,10 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
      "beauty": 1,
-     "collection": 3
+     "collection": 4
     }
    },
    "advertising": {
@@ -67835,9 +67913,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "beauty": 1
+     "beauty": 1,
+     "collection": 1
     }
    },
    "advertising": {
@@ -67953,10 +68032,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 5,
     "by_line": {
      "beauty": 1,
-     "collection": 1
+     "collection": 4
     }
    },
    "advertising": {
@@ -68434,9 +68513,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 3,
     "by_line": {
-     "beauty": 1
+     "beauty": 1,
+     "collection": 2
     }
    },
    "advertising": {
@@ -68710,9 +68790,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "beauty": 1
+     "beauty": 1,
+     "collection": 1
     }
    },
    "advertising": {
@@ -68988,10 +69069,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 4,
     "by_line": {
      "beauty": 1,
-     "collection": 1
+     "collection": 3
     }
    },
    "advertising": {
@@ -69505,9 +69586,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 3,
     "by_line": {
-     "beauty": 1
+     "beauty": 1,
+     "collection": 2
     }
    },
    "advertising": {
@@ -70059,9 +70141,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 3,
     "by_line": {
-     "beauty": 1
+     "beauty": 1,
+     "collection": 2
     }
    },
    "advertising": {
@@ -70877,9 +70960,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
      "beauty": 1,
+     "collection": 1,
      "other": 1
     }
    },
@@ -71578,8 +71662,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 2,
+    "by_line": {
+     "collection": 2
+    }
    },
    "advertising": {
     "paid_social": {
@@ -71980,8 +72066,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "other": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -72391,8 +72479,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "collection": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -72794,9 +72884,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 3,
     "by_line": {
-     "collection": 1
+     "collection": 3
     }
    },
    "advertising": {
@@ -72815,7 +72905,7 @@
      },
      "campaign_period": {
       "ads": 124,
-      "beauty": 37,
+      "beauty": 36,
       "image": 1,
       "record": "survivors",
       "text": 116,
@@ -73209,7 +73299,7 @@
      },
      "campaign_period": {
       "ads": 61,
-      "beauty": 22,
+      "beauty": 21,
       "image": 11,
       "record": "complete",
       "text": 42,
@@ -73850,10 +73940,10 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 7,
     "by_line": {
      "beauty": 2,
-     "collection": 4
+     "collection": 5
     }
    },
    "advertising": {
@@ -74122,11 +74212,11 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
      "accessories": 1,
      "beauty": 1,
-     "collection": 1,
+     "collection": 2,
      "other": 1
     }
    },
@@ -74526,10 +74616,10 @@
     }
    },
    "campaigns": {
-    "entries": 8,
+    "entries": 9,
     "by_line": {
      "beauty": 1,
-     "collection": 4,
+     "collection": 5,
      "jewellery_watches": 3
     }
    },
@@ -75221,11 +75311,11 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 6,
     "by_line": {
      "accessories": 1,
      "beauty": 2,
-     "collection": 2
+     "collection": 3
     }
    },
    "advertising": {
@@ -76211,10 +76301,11 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 8,
     "by_line": {
+     "accessories": 1,
      "beauty": 3,
-     "collection": 3
+     "collection": 4
     }
    },
    "advertising": {
@@ -76302,11 +76393,11 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 7,
     "by_line": {
      "accessories": 1,
      "beauty": 2,
-     "collection": 2,
+     "collection": 3,
      "other": 1
     }
    },
@@ -77226,10 +77317,10 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 7,
     "by_line": {
      "accessories": 2,
-     "collection": 3,
+     "collection": 4,
      "other": 1
     }
    },
@@ -77376,8 +77467,9 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
+     "collection": 1,
      "other": 2
     }
    },
@@ -80295,7 +80387,7 @@
      },
      "campaign_period": {
       "ads": 124,
-      "beauty": 26,
+      "beauty": 27,
       "image": 79,
       "record": "survivors",
       "text": 45,
@@ -80553,7 +80645,7 @@
      },
      "campaign_period": {
       "ads": 273,
-      "beauty": 64,
+      "beauty": 66,
       "image": 66,
       "record": "survivors",
       "text": 207,
@@ -80817,11 +80909,11 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 1255,
-      "beauty": 363,
+      "ads": 1256,
+      "beauty": 368,
       "image": 47,
       "record": "survivors",
-      "text": 1208,
+      "text": 1209,
       "video": 0
      }
     }
@@ -80977,11 +81069,11 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 587,
-      "beauty": 193,
+      "ads": 588,
+      "beauty": 196,
       "image": 25,
       "record": "survivors",
-      "text": 562,
+      "text": 563,
       "video": 0
      }
     }
@@ -81198,7 +81290,7 @@
      },
      "campaign_period": {
       "ads": 388,
-      "beauty": 101,
+      "beauty": 102,
       "image": 61,
       "record": "complete",
       "text": 303,
@@ -81295,18 +81387,18 @@
     "search_video": {
      "show_period": {
       "ads": 145,
-      "beauty": 49,
+      "beauty": 47,
       "image": 2,
       "record": "complete",
       "text": 131,
       "video": 12
      },
      "campaign_period": {
-      "ads": 600,
+      "ads": 603,
       "beauty": 173,
       "image": 106,
       "record": "complete",
-      "text": 482,
+      "text": 485,
       "video": 12
      }
     }
@@ -81409,12 +81501,12 @@
       "video": 3
      },
      "campaign_period": {
-      "ads": 6,
-      "beauty": 1,
-      "image": 0,
+      "ads": 10,
+      "beauty": 3,
+      "image": 2,
       "open": true,
       "record": "complete",
-      "text": 6,
+      "text": 8,
       "video": 0
      }
     }
@@ -84075,7 +84167,7 @@
      },
      "campaign_period": {
       "ads": 19,
-      "beauty": 9,
+      "beauty": 8,
       "image": 0,
       "record": "survivors",
       "text": 19,
@@ -85681,25 +85773,26 @@
      "2027-03"
     ],
     "complete": false,
-    "pictures": 4,
+    "pictures": 6,
     "by_kind": {
-     "image": 4
+     "image": 4,
+     "product": 2
     },
     "mix": {
-     "image": 1.0,
-     "product": 0.0,
+     "image": 0.667,
+     "product": 0.333,
      "other": 0.0
     },
-    "mix_shift": 0.208,
+    "mix_shift": 0.125,
     "distinctness": {
      "image": {
-      "value": 0.2479,
+      "value": 0.182,
       "n": 4,
-      "peers": 5,
-      "percentile": 33
+      "peers": 10,
+      "percentile": 0
      },
-     "value": 0.2479,
-     "percentile": 33
+     "value": 0.182,
+     "percentile": 0
     },
     "movement": {
      "image": {
@@ -85718,21 +85811,21 @@
       "2026-12",
       "2027-01"
      ],
-     "pictures": 4,
+     "pictures": 6,
      "mix": {
-      "image": 1.0,
-      "product": 0.0,
+      "image": 0.667,
+      "product": 0.333,
       "other": 0.0
      },
      "distinctness": {
       "image": {
-       "value": 0.2479,
+       "value": 0.182,
        "n": 4,
-       "peers": 5,
-       "percentile": 33
+       "peers": 10,
+       "percentile": 0
       },
-      "value": 0.2479,
-      "percentile": 33
+      "value": 0.182,
+      "percentile": 0
      },
      "movement": {
       "image": {
@@ -92103,7 +92196,7 @@
      },
      "campaign_period": {
       "ads": 214,
-      "beauty": 50,
+      "beauty": 52,
       "image": 102,
       "record": "complete",
       "text": 87,
@@ -92523,11 +92616,11 @@
       "video": 15
      },
      "campaign_period": {
-      "ads": 145,
-      "beauty": 49,
+      "ads": 146,
+      "beauty": 58,
       "image": 29,
       "record": "complete",
-      "text": 110,
+      "text": 111,
       "video": 6
      }
     }
@@ -92840,22 +92933,22 @@
     "mix_shift": 0.312,
     "distinctness": {
      "product": {
-      "value": 0.2466,
+      "value": 0.2438,
       "n": 6,
-      "peers": 9,
-      "percentile": 12
+      "peers": 10,
+      "percentile": 11
      },
-     "value": 0.2466,
-     "percentile": 12
+     "value": 0.2438,
+     "percentile": 11
     },
     "movement": {
      "product": {
       "value": 0.2597,
       "n": 6,
-      "percentile": 25
+      "percentile": 22
      },
      "value": 0.2597,
-     "percentile": 25
+     "percentile": 22
     },
     "previous": "2026-02-25",
     "while_attention": {
@@ -92873,13 +92966,13 @@
      },
      "distinctness": {
       "product": {
-       "value": 0.2466,
+       "value": 0.2438,
        "n": 6,
-       "peers": 9,
-       "percentile": 12
+       "peers": 10,
+       "percentile": 11
       },
-      "value": 0.2466,
-      "percentile": 12
+      "value": 0.2438,
+      "percentile": 11
      },
      "movement": {
       "product": {
@@ -92913,12 +93006,12 @@
       "video": 5
      },
      "campaign_period": {
-      "ads": 7,
-      "beauty": 0,
-      "image": 5,
+      "ads": 10,
+      "beauty": 1,
+      "image": 6,
       "open": true,
       "record": "complete",
-      "text": 0,
+      "text": 2,
       "video": 2
      }
     }
@@ -93111,10 +93204,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
      "accessories": 1,
-     "collection": 1,
+     "collection": 2,
      "other": 1
     }
    },
@@ -93293,8 +93386,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "collection": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -94253,9 +94348,9 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
-     "collection": 1,
+     "collection": 2,
      "other": 1
     }
    },
@@ -96662,7 +96757,7 @@
      },
      "campaign_period": {
       "ads": 25,
-      "beauty": 2,
+      "beauty": 5,
       "image": 0,
       "record": "survivors",
       "text": 25,
@@ -97055,7 +97150,7 @@
     "search_video": {
      "show_period": {
       "ads": 33,
-      "beauty": 6,
+      "beauty": 7,
       "image": 12,
       "record": "partly survivors",
       "text": 17,
@@ -97342,7 +97437,7 @@
      },
      "campaign_period": {
       "ads": 13,
-      "beauty": 1,
+      "beauty": 2,
       "image": 1,
       "record": "complete",
       "text": 12,
@@ -97519,33 +97614,45 @@
      "2027-03"
     ],
     "complete": false,
-    "pictures": 4,
+    "pictures": 7,
     "by_kind": {
-     "product": 4
+     "product": 4,
+     "image": 3
     },
     "mix": {
-     "image": 0.0,
-     "product": 1.0,
+     "image": 0.429,
+     "product": 0.571,
      "other": 0.0
     },
-    "mix_shift": 0.733,
+    "mix_shift": 0.304,
     "distinctness": {
+     "image": {
+      "value": 0.3293,
+      "n": 3,
+      "peers": 10,
+      "percentile": 86
+     },
      "product": {
-      "value": 0.5412,
+      "value": 0.549,
       "n": 4,
-      "peers": 9,
+      "peers": 10,
       "percentile": 100
      },
-     "value": 0.5412,
-     "percentile": 100
+     "value": 0.4548,
+     "percentile": 94
     },
     "movement": {
+     "image": {
+      "value": 0.4505,
+      "n": 3,
+      "percentile": 100
+     },
      "product": {
       "value": 0.5614,
       "n": 4,
       "percentile": 100
      },
-     "value": 0.5614,
+     "value": 0.5139,
      "percentile": 100
     },
     "previous": "2026-03-06",
@@ -97556,29 +97663,40 @@
       "2026-12",
       "2027-01"
      ],
-     "pictures": 4,
+     "pictures": 7,
      "mix": {
-      "image": 0.0,
-      "product": 1.0,
+      "image": 0.429,
+      "product": 0.571,
       "other": 0.0
      },
      "distinctness": {
-      "product": {
-       "value": 0.5412,
-       "n": 4,
-       "peers": 9,
+      "image": {
+       "value": 0.3293,
+       "n": 3,
+       "peers": 10,
        "percentile": 100
       },
-      "value": 0.5412,
+      "product": {
+       "value": 0.549,
+       "n": 4,
+       "peers": 10,
+       "percentile": 100
+      },
+      "value": 0.4548,
       "percentile": 100
      },
      "movement": {
+      "image": {
+       "value": 0.4577,
+       "n": 3,
+       "percentile": 100
+      },
       "product": {
        "value": 0.5844,
        "n": 3,
        "percentile": 100
       },
-      "value": 0.5844,
+      "value": 0.5211,
       "percentile": 100
      }
     }
@@ -97598,7 +97716,7 @@
     "search_video": {
      "show_period": {
       "ads": 2,
-      "beauty": 0,
+      "beauty": 1,
       "image": 0,
       "record": "complete",
       "text": 2,
@@ -103303,7 +103421,7 @@
     "search_video": {
      "show_period": {
       "ads": 395,
-      "beauty": 266,
+      "beauty": 153,
       "image": 0,
       "record": "survivors",
       "text": 395,
@@ -103311,7 +103429,7 @@
      },
      "campaign_period": {
       "ads": 34,
-      "beauty": 21,
+      "beauty": 23,
       "image": 0,
       "record": "survivors",
       "text": 34,
@@ -103715,9 +103833,9 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 129,
-      "beauty": 40,
-      "image": 33,
+      "ads": 131,
+      "beauty": 34,
+      "image": 35,
       "record": "survivors",
       "text": 91,
       "video": 5
@@ -104723,22 +104841,22 @@
     "mix_shift": 0.119,
     "distinctness": {
      "product": {
-      "value": 0.2753,
+      "value": 0.2696,
       "n": 5,
-      "peers": 9,
-      "percentile": 25
+      "peers": 10,
+      "percentile": 33
      },
-     "value": 0.2753,
-     "percentile": 25
+     "value": 0.2696,
+     "percentile": 33
     },
     "movement": {
      "product": {
       "value": 0.3402,
       "n": 5,
-      "percentile": 38
+      "percentile": 44
      },
      "value": 0.3402,
-     "percentile": 38
+     "percentile": 44
     },
     "previous": "2026-03-06",
     "while_attention": {
@@ -104756,13 +104874,13 @@
      },
      "distinctness": {
       "product": {
-       "value": 0.2753,
+       "value": 0.2696,
        "n": 5,
-       "peers": 9,
-       "percentile": 25
+       "peers": 10,
+       "percentile": 33
       },
-      "value": 0.2753,
-      "percentile": 25
+      "value": 0.2696,
+      "percentile": 33
      },
      "movement": {
       "product": {
@@ -104797,12 +104915,12 @@
       "video": 12
      },
      "campaign_period": {
-      "ads": 7,
-      "beauty": 0,
-      "image": 7,
+      "ads": 13,
+      "beauty": 2,
+      "image": 10,
       "open": true,
       "record": "complete",
-      "text": 0,
+      "text": 3,
       "video": 0
      }
     }
@@ -105419,8 +105537,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "accessories": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -105507,9 +105627,9 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
-     "collection": 3
+     "collection": 4
     }
    },
    "advertising": {
@@ -105686,8 +105806,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "collection": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -105952,10 +106074,10 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 7,
     "by_line": {
-     "accessories": 1,
-     "collection": 3
+     "accessories": 3,
+     "collection": 4
     }
    },
    "advertising": {
@@ -106063,9 +106185,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "collection": 1
+     "collection": 2
     }
    },
    "advertising": {
@@ -106202,8 +106324,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 4,
     "by_line": {
+     "collection": 2,
+     "jewellery_watches": 1,
      "other": 1
     }
    },
@@ -106473,8 +106597,11 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 2,
+    "by_line": {
+     "collection": 1,
+     "jewellery_watches": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -107024,9 +107151,11 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 6,
     "by_line": {
-     "jewellery_watches": 1,
+     "beauty": 1,
+     "collection": 2,
+     "jewellery_watches": 2,
      "other": 1
     }
    },
@@ -107356,9 +107485,9 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
-     "collection": 1,
+     "collection": 2,
      "other": 2
     }
    },
@@ -107496,8 +107625,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "other": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -107746,9 +107877,10 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 6,
     "by_line": {
      "accessories": 1,
+     "collection": 2,
      "other": 3
     }
    },
@@ -108020,10 +108152,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 4,
     "by_line": {
-     "collection": 1,
-     "other": 1
+     "collection": 2,
+     "other": 2
     }
    },
    "advertising": {
@@ -108311,11 +108443,11 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 7,
     "by_line": {
      "accessories": 1,
      "capsule": 1,
-     "collection": 1,
+     "collection": 3,
      "jewellery_watches": 1,
      "other": 1
     }
@@ -108336,7 +108468,7 @@
      },
      "campaign_period": {
       "ads": 131,
-      "beauty": 4,
+      "beauty": 5,
       "image": 38,
       "record": "survivors",
       "text": 93,
@@ -108534,8 +108666,11 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 2,
+    "by_line": {
+     "capsule": 1,
+     "other": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -108553,7 +108688,7 @@
      },
      "campaign_period": {
       "ads": 268,
-      "beauty": 35,
+      "beauty": 36,
       "image": 3,
       "record": "survivors",
       "text": 264,
@@ -108758,11 +108893,11 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
      "accessories": 1,
      "capsule": 1,
-     "collection": 1,
+     "collection": 2,
      "jewellery_watches": 1
     }
    },
@@ -108782,7 +108917,7 @@
      },
      "campaign_period": {
       "ads": 215,
-      "beauty": 100,
+      "beauty": 98,
       "image": 86,
       "record": "survivors",
       "text": 103,
@@ -108880,11 +109015,11 @@
       "video": 46
      },
      "campaign_period": {
-      "ads": 943,
+      "ads": 944,
       "beauty": 38,
       "image": 266,
       "record": "complete",
-      "text": 316,
+      "text": 317,
       "video": 361
      }
     }
@@ -109110,7 +109245,7 @@
      },
      "campaign_period": {
       "ads": 734,
-      "beauty": 37,
+      "beauty": 36,
       "image": 336,
       "record": "complete",
       "text": 92,
@@ -109324,25 +109459,25 @@
    "advertising": {
     "paid_social": {
      "show_period": 103,
-     "campaign_period": 12
+     "campaign_period": 63
     },
     "search_video": {
      "show_period": {
-      "ads": 173,
+      "ads": 174,
       "beauty": 0,
       "image": 76,
       "record": "complete",
-      "text": 24,
+      "text": 25,
       "video": 73
      },
      "campaign_period": {
-      "ads": 49,
-      "beauty": 0,
-      "image": 13,
+      "ads": 108,
+      "beauty": 2,
+      "image": 18,
       "open": true,
       "record": "complete",
-      "text": 9,
-      "video": 27
+      "text": 32,
+      "video": 58
      }
     }
    },
@@ -111667,7 +111802,7 @@
      },
      "campaign_period": {
       "ads": 70,
-      "beauty": 7,
+      "beauty": 8,
       "image": 26,
       "record": "complete",
       "text": 40,
@@ -111782,9 +111917,9 @@
       "video": 4
      },
      "campaign_period": {
-      "ads": 1,
+      "ads": 2,
       "beauty": 0,
-      "image": 1,
+      "image": 2,
       "open": true,
       "record": "complete",
       "text": 0,
@@ -115197,16 +115332,16 @@
       "value": 0.2073,
       "n": 8,
       "peers": 25,
-      "percentile": 61
+      "percentile": 57
      },
      "product": {
       "value": 0.242,
       "n": 3,
       "peers": 27,
-      "percentile": 46
+      "percentile": 42
      },
      "value": 0.2168,
-     "percentile": 57
+     "percentile": 53
     },
     "movement": {
      "image": {
@@ -115278,12 +115413,12 @@
       "video": 155
      },
      "campaign_period": {
-      "ads": 3351,
-      "beauty": 71,
+      "ads": 3353,
+      "beauty": 73,
       "image": 1092,
       "record": "complete",
-      "text": 1682,
-      "video": 577
+      "text": 1683,
+      "video": 578
      }
     }
    },
@@ -115337,15 +115472,47 @@
      "2027-03"
     ],
     "complete": false,
-    "pictures": 2,
+    "pictures": 6,
     "by_kind": {
-     "image": 1,
-     "product": 1
+     "image": 3,
+     "product": 3
     },
-    "mix": null,
-    "mix_shift": null,
-    "distinctness": {},
-    "movement": {},
+    "mix": {
+     "image": 0.5,
+     "product": 0.5,
+     "other": 0.0
+    },
+    "mix_shift": 0.227,
+    "distinctness": {
+     "image": {
+      "value": 0.203,
+      "n": 3,
+      "peers": 10,
+      "percentile": 14
+     },
+     "product": {
+      "value": 0.2471,
+      "n": 3,
+      "peers": 10,
+      "percentile": 22
+     },
+     "value": 0.225,
+     "percentile": 18
+    },
+    "movement": {
+     "image": {
+      "value": 0.2377,
+      "n": 3,
+      "percentile": 17
+     },
+     "product": {
+      "value": 0.2705,
+      "n": 3,
+      "percentile": 33
+     },
+     "value": 0.2541,
+     "percentile": 25
+    },
     "previous": "2026-02-26",
     "while_attention": {
      "months": [
@@ -115354,10 +115521,37 @@
       "2026-12",
       "2027-01"
      ],
-     "pictures": 2,
-     "mix": null,
-     "distinctness": {},
-     "movement": {}
+     "pictures": 6,
+     "mix": {
+      "image": 0.5,
+      "product": 0.5,
+      "other": 0.0
+     },
+     "distinctness": {
+      "image": {
+       "value": 0.203,
+       "n": 3,
+       "peers": 10,
+       "percentile": 14
+      },
+      "product": {
+       "value": 0.2471,
+       "n": 3,
+       "peers": 10,
+       "percentile": 22
+      },
+      "value": 0.225,
+      "percentile": 18
+     },
+     "movement": {
+      "image": {
+       "value": 0.247,
+       "n": 3,
+       "percentile": 33
+      },
+      "value": 0.247,
+      "percentile": 33
+     }
     }
    },
    "campaigns": {
@@ -115371,21 +115565,21 @@
     },
     "search_video": {
      "show_period": {
-      "ads": 637,
-      "beauty": 110,
+      "ads": 638,
+      "beauty": 103,
       "image": 232,
       "record": "complete",
-      "text": 279,
+      "text": 280,
       "video": 126
      },
      "campaign_period": {
-      "ads": 352,
-      "beauty": 49,
-      "image": 153,
+      "ads": 669,
+      "beauty": 73,
+      "image": 264,
       "open": true,
       "record": "complete",
-      "text": 48,
-      "video": 151
+      "text": 165,
+      "video": 240
      }
     }
    },
@@ -118535,7 +118729,7 @@
      },
      "campaign_period": {
       "ads": 4,
-      "beauty": 2,
+      "beauty": 1,
       "image": 3,
       "record": "survivors",
       "text": 1,
@@ -120693,22 +120887,22 @@
     "mix_shift": 0.474,
     "distinctness": {
      "product": {
-      "value": 0.3848,
+      "value": 0.3799,
       "n": 3,
-      "peers": 9,
-      "percentile": 62
+      "peers": 10,
+      "percentile": 67
      },
-     "value": 0.3848,
-     "percentile": 62
+     "value": 0.3799,
+     "percentile": 67
     },
     "movement": {
      "product": {
       "value": 0.341,
       "n": 3,
-      "percentile": 50
+      "percentile": 56
      },
      "value": 0.341,
-     "percentile": 50
+     "percentile": 56
     },
     "previous": "2026-03-08",
     "while_attention": {
@@ -120726,13 +120920,13 @@
      },
      "distinctness": {
       "product": {
-       "value": 0.3848,
+       "value": 0.3799,
        "n": 3,
-       "peers": 9,
-       "percentile": 62
+       "peers": 10,
+       "percentile": 67
       },
-      "value": 0.3848,
-      "percentile": 62
+      "value": 0.3799,
+      "percentile": 67
      },
      "movement": {
       "product": {
@@ -121068,9 +121262,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 3,
     "by_line": {
-     "collection": 1
+     "collection": 3
     }
    },
    "advertising": {
@@ -121403,8 +121597,11 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 5,
+    "by_line": {
+     "accessories": 1,
+     "collection": 4
+    }
    },
    "advertising": {
     "paid_social": {
@@ -121493,9 +121690,9 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
-     "collection": 4
+     "collection": 5
     }
    },
    "advertising": {
@@ -121589,8 +121786,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 2,
+    "by_line": {
+     "collection": 2
+    }
    },
    "advertising": {
     "paid_social": {
@@ -121684,9 +121883,9 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
-     "collection": 3,
+     "collection": 4,
      "other": 1
     }
    },
@@ -121804,9 +122003,9 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 9,
     "by_line": {
-     "collection": 2,
+     "collection": 5,
      "other": 4
     }
    },
@@ -121916,9 +122115,9 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
-     "collection": 2,
+     "collection": 3,
      "other": 2
     }
    },
@@ -122042,10 +122241,10 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 6,
     "by_line": {
      "accessories": 1,
-     "collection": 1,
+     "collection": 2,
      "other": 3
     }
    },
@@ -122430,9 +122629,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 3,
     "by_line": {
-     "beauty": 1
+     "beauty": 1,
+     "collection": 2
     }
    },
    "advertising": {
@@ -123265,8 +123465,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "other": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -123776,8 +123978,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
+     "collection": 1,
      "other": 1
     }
    },
@@ -124312,8 +124515,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
+     "collection": 1,
      "other": 1
     }
    },
@@ -124844,7 +125048,7 @@
       "value": 0.207,
       "n": 6,
       "peers": 25,
-      "percentile": 57
+      "percentile": 52
      },
      "product": {
       "value": 0.2715,
@@ -124853,13 +125057,13 @@
       "percentile": 54
      },
      "value": 0.2417,
-     "percentile": 55
+     "percentile": 53
     },
     "movement": {
      "image": {
       "value": 0.2965,
       "n": 5,
-      "percentile": 50
+      "percentile": 44
      },
      "product": {
       "value": 0.2698,
@@ -124867,7 +125071,7 @@
       "percentile": 13
      },
      "value": 0.2809,
-     "percentile": 28
+     "percentile": 26
     },
     "previous": "2025-10-06",
     "while_attention": {
@@ -125135,22 +125339,22 @@
     "mix_shift": 0.212,
     "distinctness": {
      "product": {
-      "value": 0.2299,
+      "value": 0.2297,
       "n": 3,
-      "peers": 9,
+      "peers": 10,
       "percentile": 0
      },
-     "value": 0.2299,
+     "value": 0.2297,
      "percentile": 0
     },
     "movement": {
      "product": {
       "value": 0.3584,
       "n": 3,
-      "percentile": 62
+      "percentile": 67
      },
      "value": 0.3584,
-     "percentile": 62
+     "percentile": 67
     },
     "previous": "2026-03-10",
     "while_attention": {
@@ -125168,12 +125372,12 @@
      },
      "distinctness": {
       "product": {
-       "value": 0.2299,
+       "value": 0.2297,
        "n": 3,
-       "peers": 9,
+       "peers": 10,
        "percentile": 0
       },
-      "value": 0.2299,
+      "value": 0.2297,
       "percentile": 0
      },
      "movement": {
@@ -127005,7 +127209,7 @@
      },
      "campaign_period": {
       "ads": 978,
-      "beauty": 46,
+      "beauty": 47,
       "image": 140,
       "record": "survivors",
       "text": 738,
@@ -127625,7 +127829,7 @@
      "image": {
       "value": 0.3166,
       "n": 5,
-      "percentile": 81
+      "percentile": 69
      },
      "product": {
       "value": 0.3707,
@@ -127633,7 +127837,7 @@
       "percentile": 74
      },
      "value": 0.3461,
-     "percentile": 77
+     "percentile": 72
     },
     "previous": "2025-03-15",
     "while_attention": {
@@ -127682,9 +127886,9 @@
     }
    },
    "campaigns": {
-    "entries": 9,
+    "entries": 10,
     "by_line": {
-     "collection": 7,
+     "collection": 8,
      "other": 2
     }
    },
@@ -127703,11 +127907,11 @@
       "video": 28
      },
      "campaign_period": {
-      "ads": 809,
+      "ads": 814,
       "beauty": 2,
       "image": 149,
       "record": "complete",
-      "text": 660,
+      "text": 665,
       "video": 0
      }
     }
@@ -128201,8 +128405,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 6,
     "by_line": {
+     "accessories": 1,
+     "beauty": 2,
      "collection": 2,
      "other": 1
     }
@@ -128297,8 +128503,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "beauty": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -128698,10 +128906,10 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 6,
     "by_line": {
      "accessories": 1,
-     "collection": 3,
+     "collection": 4,
      "other": 1
     }
    },
@@ -128928,11 +129136,11 @@
     }
    },
    "campaigns": {
-    "entries": 7,
+    "entries": 8,
     "by_line": {
      "accessories": 1,
      "beauty": 1,
-     "collection": 4,
+     "collection": 5,
      "other": 1
     }
    },
@@ -129179,9 +129387,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 4,
     "by_line": {
-     "collection": 1
+     "collection": 4
     }
    },
    "advertising": {
@@ -129451,9 +129659,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 4,
     "by_line": {
-     "collection": 2
+     "collection": 3,
+     "other": 1
     }
    },
    "advertising": {
@@ -129724,10 +129933,11 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 5,
     "by_line": {
      "accessories": 1,
-     "other": 1
+     "collection": 2,
+     "other": 2
     }
    },
    "advertising": {
@@ -129978,9 +130188,9 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
-     "collection": 2,
+     "collection": 3,
      "other": 1
     }
    },
@@ -130209,8 +130419,11 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 2,
+    "by_line": {
+     "accessories": 1,
+     "other": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -130468,10 +130681,10 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
      "accessories": 1,
-     "collection": 3
+     "collection": 4
     }
    },
    "advertising": {
@@ -131003,8 +131216,9 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
+     "accessories": 1,
      "other": 2
     }
    },
@@ -131146,9 +131360,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 3,
     "by_line": {
-     "collection": 1
+     "collection": 1,
+     "other": 2
     }
    },
    "advertising": {
@@ -131291,9 +131506,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 4,
     "by_line": {
-     "collection": 2
+     "accessories": 1,
+     "collection": 3
     }
    },
    "advertising": {
@@ -131447,9 +131663,9 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
-     "accessories": 2
+     "accessories": 3
     }
    },
    "advertising": {
@@ -131467,11 +131683,11 @@
       "video": 17
      },
      "campaign_period": {
-      "ads": 2230,
-      "beauty": 289,
+      "ads": 2231,
+      "beauty": 292,
       "image": 453,
       "record": "complete",
-      "text": 1528,
+      "text": 1529,
       "video": 249
      }
     }
@@ -131723,11 +131939,11 @@
     }
    },
    "campaigns": {
-    "entries": 7,
+    "entries": 9,
     "by_line": {
      "accessories": 1,
-     "collection": 3,
-     "other": 3
+     "collection": 4,
+     "other": 4
     }
    },
    "advertising": {
@@ -131737,9 +131953,9 @@
     },
     "search_video": {
      "show_period": {
-      "ads": 334,
+      "ads": 335,
       "beauty": 9,
-      "image": 49,
+      "image": 50,
       "record": "complete",
       "text": 219,
       "video": 66
@@ -131930,22 +132146,22 @@
     "mix_shift": 0.5,
     "distinctness": {
      "product": {
-      "value": 0.306,
+      "value": 0.3001,
       "n": 3,
-      "peers": 9,
-      "percentile": 50
+      "peers": 10,
+      "percentile": 56
      },
-     "value": 0.306,
-     "percentile": 50
+     "value": 0.3001,
+     "percentile": 56
     },
     "movement": {
      "product": {
       "value": 0.2259,
       "n": 3,
-      "percentile": 12
+      "percentile": 11
      },
      "value": 0.2259,
-     "percentile": 12
+     "percentile": 11
     },
     "previous": "2026-02-26",
     "while_attention": {
@@ -131963,13 +132179,13 @@
      },
      "distinctness": {
       "product": {
-       "value": 0.306,
+       "value": 0.3001,
        "n": 3,
-       "peers": 9,
-       "percentile": 50
+       "peers": 10,
+       "percentile": 56
       },
-      "value": 0.306,
-      "percentile": 50
+      "value": 0.3001,
+      "percentile": 56
      },
      "movement": {
       "product": {
@@ -132004,13 +132220,13 @@
       "video": 61
      },
      "campaign_period": {
-      "ads": 336,
-      "beauty": 45,
-      "image": 62,
+      "ads": 396,
+      "beauty": 41,
+      "image": 80,
       "open": true,
       "record": "complete",
-      "text": 233,
-      "video": 41
+      "text": 260,
+      "video": 56
      }
     }
    },
@@ -133214,9 +133430,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 3,
     "by_line": {
-     "collection": 1
+     "collection": 3
     }
    },
    "advertising": {
@@ -133518,9 +133734,9 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 6,
     "by_line": {
-     "collection": 5
+     "collection": 6
     }
    },
    "advertising": {
@@ -134829,7 +135045,7 @@
      },
      "campaign_period": {
       "ads": 9,
-      "beauty": 3,
+      "beauty": 1,
       "image": 0,
       "record": "survivors",
       "text": 9,
@@ -134981,9 +135197,9 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 6,
     "by_line": {
-     "collection": 5
+     "collection": 6
     }
    },
    "advertising": {
@@ -134994,7 +135210,7 @@
     "search_video": {
      "show_period": {
       "ads": 35,
-      "beauty": 2,
+      "beauty": 16,
       "image": 0,
       "record": "survivors",
       "text": 35,
@@ -135002,7 +135218,7 @@
      },
      "campaign_period": {
       "ads": 1101,
-      "beauty": 104,
+      "beauty": 203,
       "image": 262,
       "record": "survivors",
       "text": 645,
@@ -135285,16 +135501,16 @@
     "search_video": {
      "show_period": {
       "ads": 104,
-      "beauty": 16,
+      "beauty": 35,
       "image": 24,
       "record": "survivors",
       "text": 52,
       "video": 28
      },
      "campaign_period": {
-      "ads": 206,
-      "beauty": 25,
-      "image": 38,
+      "ads": 207,
+      "beauty": 70,
+      "image": 39,
       "record": "survivors",
       "text": 142,
       "video": 26
@@ -135711,7 +135927,7 @@
     "search_video": {
      "show_period": {
       "ads": 213,
-      "beauty": 19,
+      "beauty": 36,
       "image": 115,
       "record": "survivors",
       "text": 98,
@@ -135719,7 +135935,7 @@
      },
      "campaign_period": {
       "ads": 54,
-      "beauty": 17,
+      "beauty": 18,
       "image": 45,
       "record": "survivors",
       "text": 6,
@@ -136141,7 +136357,7 @@
      },
      "campaign_period": {
       "ads": 543,
-      "beauty": 126,
+      "beauty": 130,
       "image": 336,
       "record": "complete",
       "text": 167,
@@ -136483,7 +136699,7 @@
      "image": {
       "value": 0.2954,
       "n": 9,
-      "percentile": 44
+      "percentile": 38
      },
      "product": {
       "value": 0.4007,
@@ -136491,7 +136707,7 @@
       "percentile": 83
      },
      "value": 0.3375,
-     "percentile": 60
+     "percentile": 56
     },
     "previous": "2025-09-29",
     "while_attention": {
@@ -136560,11 +136776,11 @@
       "video": 20
      },
      "campaign_period": {
-      "ads": 860,
+      "ads": 863,
       "beauty": 80,
       "image": 532,
       "record": "complete",
-      "text": 156,
+      "text": 159,
       "video": 172
      }
     }
@@ -136880,12 +137096,35 @@
      "2027-03"
     ],
     "complete": false,
-    "pictures": 0,
-    "by_kind": {},
-    "mix": null,
-    "mix_shift": null,
-    "distinctness": {},
-    "movement": {},
+    "pictures": 4,
+    "by_kind": {
+     "image": 4
+    },
+    "mix": {
+     "image": 1.0,
+     "product": 0.0,
+     "other": 0.0
+    },
+    "mix_shift": 0.368,
+    "distinctness": {
+     "image": {
+      "value": 0.2882,
+      "n": 4,
+      "peers": 10,
+      "percentile": 71
+     },
+     "value": 0.2882,
+     "percentile": 71
+    },
+    "movement": {
+     "image": {
+      "value": 0.2745,
+      "n": 4,
+      "percentile": 50
+     },
+     "value": 0.2745,
+     "percentile": 50
+    },
     "previous": "2026-03-03",
     "while_attention": {
      "months": [
@@ -136894,10 +137133,31 @@
       "2026-12",
       "2027-01"
      ],
-     "pictures": 0,
-     "mix": null,
-     "distinctness": {},
-     "movement": {}
+     "pictures": 4,
+     "mix": {
+      "image": 1.0,
+      "product": 0.0,
+      "other": 0.0
+     },
+     "distinctness": {
+      "image": {
+       "value": 0.2882,
+       "n": 4,
+       "peers": 10,
+       "percentile": 71
+      },
+      "value": 0.2882,
+      "percentile": 71
+     },
+     "movement": {
+      "image": {
+       "value": 0.2458,
+       "n": 4,
+       "percentile": 17
+      },
+      "value": 0.2458,
+      "percentile": 17
+     }
     }
    },
    "campaigns": {
@@ -136911,17 +137171,17 @@
     },
     "search_video": {
      "show_period": {
-      "ads": 100,
+      "ads": 101,
       "beauty": 28,
       "image": 11,
       "record": "complete",
       "text": 4,
-      "video": 85
+      "video": 86
      },
      "campaign_period": {
-      "ads": 49,
-      "beauty": 4,
-      "image": 48,
+      "ads": 63,
+      "beauty": 1,
+      "image": 62,
       "open": true,
       "record": "complete",
       "text": 1,
@@ -140464,35 +140724,35 @@
      "2026-12"
     ],
     "complete": false,
-    "pictures": 10,
+    "pictures": 11,
     "by_kind": {
-     "image": 9,
+     "image": 10,
      "other": 1
     },
     "mix": {
-     "image": 0.9,
+     "image": 0.909,
      "product": 0.0,
-     "other": 0.1
+     "other": 0.091
     },
-    "mix_shift": 0.1,
+    "mix_shift": 0.091,
     "distinctness": {
      "image": {
-      "value": 0.2907,
-      "n": 9,
-      "peers": 18,
+      "value": 0.2805,
+      "n": 10,
+      "peers": 19,
       "percentile": 91
      },
-     "value": 0.2907,
+     "value": 0.2805,
      "percentile": 91
     },
     "movement": {
      "image": {
-      "value": 0.3165,
-      "n": 9,
-      "percentile": 75
+      "value": 0.3205,
+      "n": 10,
+      "percentile": 81
      },
-     "value": 0.3165,
-     "percentile": 75
+     "value": 0.3205,
+     "percentile": 81
     },
     "previous": "2026-01-26",
     "while_attention": {
@@ -145238,7 +145498,7 @@
      },
      "campaign_period": {
       "ads": 49,
-      "beauty": 15,
+      "beauty": 16,
       "image": 6,
       "record": "survivors",
       "text": 39,
@@ -146457,7 +146717,7 @@
      },
      "campaign_period": {
       "ads": 27,
-      "beauty": 8,
+      "beauty": 7,
       "image": 10,
       "record": "complete",
       "text": 15,
@@ -146682,12 +146942,12 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 2,
-      "beauty": 0,
-      "image": 0,
+      "ads": 6,
+      "beauty": 5,
+      "image": 1,
       "open": true,
       "record": "complete",
-      "text": 2,
+      "text": 5,
       "video": 0
      }
     }
@@ -149722,8 +149982,10 @@
      "2027-03"
     ],
     "complete": false,
-    "pictures": 0,
-    "by_kind": {},
+    "pictures": 2,
+    "by_kind": {
+     "image": 2
+    },
     "mix": null,
     "mix_shift": null,
     "distinctness": {},
@@ -149736,7 +149998,7 @@
       "2026-12",
       "2027-01"
      ],
-     "pictures": 0,
+     "pictures": 2,
      "mix": null,
      "distinctness": {},
      "movement": {}
@@ -149972,9 +150234,9 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 7,
     "by_line": {
-     "beauty": 2,
+     "beauty": 3,
      "collection": 4
     }
    },
@@ -150243,11 +150505,11 @@
     }
    },
    "campaigns": {
-    "entries": 8,
+    "entries": 9,
     "by_line": {
      "accessories": 1,
      "beauty": 5,
-     "collection": 2
+     "collection": 3
     }
    },
    "advertising": {
@@ -150426,11 +150688,11 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 7,
     "by_line": {
      "accessories": 1,
      "beauty": 1,
-     "collection": 3
+     "collection": 5
     }
    },
    "advertising": {
@@ -150912,10 +151174,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 5,
     "by_line": {
      "accessories": 1,
-     "collection": 2
+     "collection": 4
     }
    },
    "advertising": {
@@ -151064,9 +151326,9 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 5,
     "by_line": {
-     "collection": 2
+     "collection": 5
     }
    },
    "advertising": {
@@ -151854,9 +152116,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "collection": 1
+     "collection": 2
     }
    },
    "advertising": {
@@ -152111,7 +152373,7 @@
      },
      "campaign_period": {
       "ads": 359,
-      "beauty": 109,
+      "beauty": 111,
       "image": 122,
       "record": "complete",
       "text": 197,
@@ -152182,13 +152444,13 @@
     "mix_shift": 0.625,
     "distinctness": {
      "image": {
-      "value": 0.2347,
+      "value": 0.2216,
       "n": 3,
-      "peers": 5,
-      "percentile": 0
+      "peers": 10,
+      "percentile": 29
      },
-     "value": 0.2347,
-     "percentile": 0
+     "value": 0.2216,
+     "percentile": 29
     },
     "movement": {},
     "previous": "2026-03-04",
@@ -152207,21 +152469,21 @@
      },
      "distinctness": {
       "image": {
-       "value": 0.2347,
+       "value": 0.2216,
        "n": 3,
-       "peers": 5,
-       "percentile": 0
+       "peers": 10,
+       "percentile": 29
       },
-      "value": 0.2347,
-      "percentile": 0
+      "value": 0.2216,
+      "percentile": 29
      },
      "movement": {}
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
-     "collection": 2,
+     "collection": 3,
      "other": 1
     }
    },
@@ -152240,13 +152502,13 @@
       "video": 2
      },
      "campaign_period": {
-      "ads": 0,
+      "ads": 5,
       "beauty": 0,
-      "image": 0,
+      "image": 3,
       "open": true,
       "record": "complete",
       "text": 0,
-      "video": 0
+      "video": 2
      }
     }
    },
@@ -152321,10 +152583,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
      "accessories": 1,
-     "collection": 1
+     "collection": 2
     }
    },
    "advertising": {
@@ -153426,10 +153688,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
      "accessories": 1,
-     "collection": 1,
+     "collection": 2,
      "other": 1
     }
    },
@@ -153712,9 +153974,9 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
-     "collection": 3
+     "collection": 4
     }
    },
    "advertising": {
@@ -154268,10 +154530,10 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 6,
     "by_line": {
      "beauty": 1,
-     "collection": 3
+     "collection": 5
     }
    },
    "advertising": {
@@ -154553,9 +154815,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "beauty": 1
+     "beauty": 1,
+     "other": 1
     }
    },
    "advertising": {
@@ -154831,10 +155094,11 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 4,
     "by_line": {
      "accessories": 1,
-     "collection": 1
+     "collection": 2,
+     "other": 1
     }
    },
    "advertising": {
@@ -155644,10 +155908,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 5,
     "by_line": {
-     "accessories": 1,
-     "collection": 2
+     "accessories": 2,
+     "collection": 3
     }
    },
    "advertising": {
@@ -156068,8 +156332,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "other": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -156784,8 +157050,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "collection": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -157484,9 +157752,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
      "accessories": 1,
+     "collection": 1,
      "other": 1
     }
    },
@@ -157844,16 +158113,16 @@
       "value": 0.2397,
       "n": 4,
       "peers": 27,
-      "percentile": 42
+      "percentile": 38
      },
      "value": 0.2148,
-     "percentile": 35
+     "percentile": 33
     },
     "movement": {
      "image": {
       "value": 0.3121,
       "n": 3,
-      "percentile": 62
+      "percentile": 56
      },
      "product": {
       "value": 0.311,
@@ -157861,7 +158130,7 @@
       "percentile": 30
      },
      "value": 0.3115,
-     "percentile": 44
+     "percentile": 41
     },
     "previous": "2025-10-05",
     "while_attention": {
@@ -157932,7 +158201,7 @@
      },
      "campaign_period": {
       "ads": 1758,
-      "beauty": 272,
+      "beauty": 280,
       "image": 595,
       "record": "complete",
       "text": 937,
@@ -158130,22 +158399,22 @@
     "mix_shift": 0.321,
     "distinctness": {
      "image": {
-      "value": 0.3047,
+      "value": 0.2552,
       "n": 3,
-      "peers": 5,
-      "percentile": 67
+      "peers": 10,
+      "percentile": 57
      },
-     "value": 0.3047,
-     "percentile": 67
+     "value": 0.2552,
+     "percentile": 57
     },
     "movement": {
      "image": {
       "value": 0.3297,
       "n": 3,
-      "percentile": 100
+      "percentile": 67
      },
      "value": 0.3297,
-     "percentile": 100
+     "percentile": 67
     },
     "previous": "2026-03-12",
     "while_attention": {
@@ -158163,22 +158432,22 @@
      },
      "distinctness": {
       "image": {
-       "value": 0.3047,
+       "value": 0.2552,
        "n": 3,
-       "peers": 5,
-       "percentile": 100
+       "peers": 10,
+       "percentile": 57
       },
-      "value": 0.3047,
-      "percentile": 100
+      "value": 0.2552,
+      "percentile": 57
      },
      "movement": {
       "image": {
        "value": 0.3297,
        "n": 3,
-       "percentile": 100
+       "percentile": 67
       },
       "value": 0.3297,
-      "percentile": 100
+      "percentile": 67
      }
     }
    },
@@ -158197,20 +158466,20 @@
     "search_video": {
      "show_period": {
       "ads": 62,
-      "beauty": 6,
+      "beauty": 5,
       "image": 25,
       "record": "complete",
       "text": 32,
       "video": 5
      },
      "campaign_period": {
-      "ads": 0,
-      "beauty": 0,
+      "ads": 18,
+      "beauty": 15,
       "image": 0,
       "open": true,
       "record": "complete",
-      "text": 0,
-      "video": 0
+      "text": 14,
+      "video": 4
      }
     }
    },
@@ -158306,9 +158575,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 3,
     "by_line": {
-     "accessories": 1
+     "accessories": 1,
+     "collection": 2
     }
    },
    "advertising": {
@@ -158511,10 +158781,11 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 5,
     "by_line": {
      "accessories": 2,
-     "beauty": 1
+     "beauty": 1,
+     "collection": 2
     }
    },
    "advertising": {
@@ -158918,8 +159189,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "collection": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -159470,8 +159743,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 2,
+    "by_line": {
+     "collection": 2
+    }
    },
    "advertising": {
     "paid_social": {
@@ -159747,10 +160022,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
      "accessories": 1,
-     "other": 1
+     "other": 2
     }
    },
    "advertising": {
@@ -160015,9 +160290,10 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
      "accessories": 1,
+     "collection": 1,
      "other": 3
     }
    },
@@ -160288,9 +160564,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "collection": 1
+     "collection": 1,
+     "other": 1
     }
    },
    "advertising": {
@@ -160553,9 +160830,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "beauty": 1
+     "beauty": 1,
+     "collection": 1
     }
    },
    "advertising": {
@@ -160826,10 +161104,11 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
      "accessories": 1,
-     "beauty": 1
+     "beauty": 1,
+     "other": 1
     }
    },
    "advertising": {
@@ -161082,10 +161361,12 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 7,
     "by_line": {
      "accessories": 1,
-     "beauty": 2
+     "beauty": 2,
+     "collection": 3,
+     "jewellery_watches": 1
     }
    },
    "advertising": {
@@ -161339,11 +161620,11 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 6,
     "by_line": {
      "accessories": 1,
      "beauty": 2,
-     "other": 1
+     "other": 3
     }
    },
    "advertising": {
@@ -161606,10 +161887,11 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 4,
     "by_line": {
      "accessories": 1,
-     "beauty": 1
+     "beauty": 1,
+     "collection": 2
     }
    },
    "advertising": {
@@ -162160,10 +162442,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 4,
     "by_line": {
      "beauty": 1,
-     "collection": 1
+     "collection": 3
     }
    },
    "advertising": {
@@ -162182,7 +162464,7 @@
      },
      "campaign_period": {
       "ads": 77,
-      "beauty": 35,
+      "beauty": 37,
       "image": 17,
       "record": "survivors",
       "text": 60,
@@ -162437,8 +162719,9 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
+     "collection": 1,
      "other": 2
     }
    },
@@ -162458,7 +162741,7 @@
      },
      "campaign_period": {
       "ads": 451,
-      "beauty": 138,
+      "beauty": 140,
       "image": 65,
       "record": "survivors",
       "text": 369,
@@ -162705,9 +162988,10 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 6,
     "by_line": {
-     "accessories": 4
+     "accessories": 4,
+     "collection": 2
     }
    },
    "advertising": {
@@ -162726,7 +163010,7 @@
      },
      "campaign_period": {
       "ads": 427,
-      "beauty": 240,
+      "beauty": 269,
       "image": 90,
       "record": "survivors",
       "text": 285,
@@ -162943,7 +163227,7 @@
      },
      "campaign_period": {
       "ads": 137,
-      "beauty": 47,
+      "beauty": 50,
       "image": 38,
       "record": "survivors",
       "text": 79,
@@ -163070,7 +163354,7 @@
      },
      "campaign_period": {
       "ads": 220,
-      "beauty": 140,
+      "beauty": 150,
       "image": 116,
       "record": "complete",
       "text": 85,
@@ -167758,7 +168042,7 @@
      "2026-10",
      "2026-11"
     ],
-    "complete": false,
+    "complete": true,
     "pictures": 8,
     "by_kind": {
      "image": 6,
@@ -167784,10 +168068,10 @@
      "image": {
       "value": 0.2668,
       "n": 4,
-      "percentile": 50
+      "percentile": 33
      },
      "value": 0.2668,
-     "percentile": 50
+     "percentile": 33
     },
     "previous": "2026-01-16",
     "while_attention": {
@@ -167808,10 +168092,10 @@
        "value": 0.2916,
        "n": 3,
        "peers": 18,
-       "percentile": 67
+       "percentile": 86
       },
       "value": 0.2916,
-      "percentile": 67
+      "percentile": 86
      },
      "movement": {
       "image": {
