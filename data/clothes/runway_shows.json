@@ -78,7 +78,7 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 5,
+    "indexes": 4,
     "links": 0,
     "opened": 3
    },
@@ -90,7 +90,7 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 5,
+    "indexes": 4,
     "links": 0,
     "opened": 3
    },
@@ -125,7 +125,7 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 5,
+    "indexes": 4,
     "links": 0,
     "opened": 3
    },
@@ -137,7 +137,7 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 5,
+    "indexes": 4,
     "links": 0,
     "opened": 3
    },
@@ -149,7 +149,7 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 5,
+    "indexes": 4,
     "links": 0,
     "opened": 3
    },
@@ -1601,6 +1601,48 @@
   "status": "collected",
   "via": "live"
  },
+ "dior:2016-06-25:men": {
+  "candidates": [
+   "20161002003917 http://www.dior.com:80/couture/fr_fr/mode-femme/pret-a-porter/defile-pret-a-porter-printemps-ete-2017",
+   "20161012192953 http://www.dior.com:80/couture/fr_fr/mode-femme/pret-a-porter/defile-pret-a-porter-printemps-ete-2017/silhouette_52",
+   "20161016092543 http://www.dior.com:80/couture/fr_fr/mode-femme/pret-a-porter/defile-pret-a-porter-printemps-ete-2017/silhouette_57"
+  ],
+  "looks": 0,
+  "status": "no fitting page"
+ },
+ "dior:2016-09-30:rtw": {
+  "candidates": [
+   "20161109060746 http://www.dior.com/couture/fr_fr/mode-femme/pret-a-porter/defile-pret-a-porter-printemps-ete-2017/silhouette_02",
+   "20161109063457 http://www.dior.com/couture/fr_fr/mode-femme/pret-a-porter/defile-pret-a-porter-printemps-ete-2017/silhouette_01",
+   "20161109063818 http://www.dior.com/couture/fr_fr/mode-femme/pret-a-porter/defile-pret-a-porter-printemps-ete-2017/silhouette_03"
+  ],
+  "looks": 0,
+  "status": "no fitting page"
+ },
+ "dior:2017-01-23:couture": {
+  "candidates": [
+   "20170425100305 http://www.dior.com:80/couture/fr_fr/mode-femme/pret-a-porter/defile-pret-a-porter-printemps-ete-2017/silhouette_18",
+   "20170428040259 http://www.dior.com:80/couture/fr_fr/mode-femme/pret-a-porter/defile-pret-a-porter-printemps-ete-2017/silhouette_08",
+   "20170428042029 http://www.dior.com:80/couture/fr_fr/mode-femme/pret-a-porter/defile-pret-a-porter-printemps-ete-2017/silhouette_09"
+  ],
+  "diag": {
+   "captures_tried": 4,
+   "cut": true,
+   "duplicates": 0,
+   "failed": 1,
+   "fetched": 115,
+   "from_live": 0,
+   "from_src": 0,
+   "opened": 3,
+   "pages": 3,
+   "pictures": 261,
+   "refused": 44,
+   "seconds": 1507,
+   "small": 71
+  },
+  "looks": 0,
+  "status": "unread"
+ },
  "dior:2019-01-18:men": {
   "looks": 16,
   "status": "collected"
@@ -3051,7 +3093,7 @@
  },
  "fendi:2017-07-05:couture": {
   "candidates": [
-   "20170807211544 https://www.fendi.com/qa/woman/collections/fall-winter-2017-18"
+   "20170807154131 https://www.fendi.com/us/woman/collections/fall-winter-2017-18"
   ],
   "looks": 0,
   "status": "no fitting page"
@@ -8313,7 +8355,7 @@
     "from_archive": 0,
     "indexes": 5,
     "links": 0,
-    "opened": 0
+    "opened": 2
    },
    "page": null
   },
