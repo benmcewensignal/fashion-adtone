@@ -1,17 +1,5 @@
 {
-  "complete": [
-    "balenciaga",
-    "burberry",
-    "chloe",
-    "givenchy",
-    "gucci",
-    "lanvin",
-    "loro_piana",
-    "miu_miu",
-    "schiaparelli",
-    "valentino",
-    "versace"
-  ],
+  "complete": [],
   "covered": {
     "alaia": "2026-12-04",
     "armani": "2026-12-05",
@@ -54,7 +42,7 @@
     "versace": "2026-12-07",
     "zegna": "2026-12-05"
   },
-  "end": "2026-12-07",
+  "end": "2026-12-08",
   "failed": {},
   "last_error": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
   "queries": {
@@ -100,7 +88,7 @@
     "zegna": "\"Zegna\""
   },
   "rate_limited": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
-  "run": "gh48155928940",
+  "run": "gh48199472692",
   "span": {},
-  "updated_at": "2026-12-08T21:05:22Z"
+  "updated_at": "2026-12-09T01:14:32Z"
 }
