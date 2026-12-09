@@ -78,9 +78,9 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 3,
     "links": 0,
-    "opened": 3
+    "opened": 1
    },
    "page": null
   },
@@ -90,9 +90,9 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 3,
     "links": 0,
-    "opened": 3
+    "opened": 1
    },
    "page": null
   },
@@ -125,9 +125,9 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 3,
     "links": 0,
-    "opened": 3
+    "opened": 1
    },
    "page": null
   },
@@ -137,9 +137,9 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 3,
     "links": 0,
-    "opened": 3
+    "opened": 1
    },
    "page": null
   },
@@ -149,9 +149,9 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 3,
     "links": 0,
-    "opened": 3
+    "opened": 1
    },
    "page": null
   },
@@ -1626,22 +1626,22 @@
    "20170428042029 http://www.dior.com:80/couture/fr_fr/mode-femme/pret-a-porter/defile-pret-a-porter-printemps-ete-2017/silhouette_09"
   ],
   "diag": {
-   "captures_tried": 4,
+   "captures_tried": 3,
    "cut": true,
    "duplicates": 0,
-   "failed": 1,
-   "fetched": 115,
+   "failed": 0,
+   "fetched": 113,
    "from_live": 0,
    "from_src": 0,
    "opened": 3,
    "pages": 3,
    "pictures": 261,
-   "refused": 44,
-   "seconds": 1507,
-   "small": 71
+   "refused": 46,
+   "seconds": 1504,
+   "small": 66
   },
-  "looks": 0,
-  "status": "unread"
+  "looks": 1,
+  "status": "collected"
  },
  "dior:2019-01-18:men": {
   "looks": 16,
@@ -3642,7 +3642,7 @@
    "pages": 1,
    "pictures": 0,
    "refused": 0,
-   "seconds": 8,
+   "seconds": 10,
    "small": 0
   },
   "looks": 0,
