@@ -647,20 +647,11 @@
   },
   "date_form": "year",
   "names_answered": {
-    "alaia": [
-      "Alaia"
-    ],
-    "armani": [
-      "Armani"
-    ],
     "balenciaga": [
       "Balenciaga"
     ],
     "bottega_veneta": [
       "Bottega Veneta"
-    ],
-    "burberry": [
-      "Burberry"
     ],
     "celine": [
       "Celine"
@@ -668,28 +659,18 @@
     "chanel": [
       "Chanel"
     ],
-    "chloe": [
-      "Chloé",
-      "Chloe"
-    ],
     "dior": [
       "Dior"
-    ],
-    "dolce_gabbana": [
-      "Dolce&Gabbana"
     ],
     "fendi": [
       "Fendi"
     ],
-    "givenchy": [
-      "Givenchy"
+    "gucci": [
+      "Gucci"
     ],
     "hermes": [
       "Hermès",
       "Hermes"
-    ],
-    "jacquemus": [
-      "Jacquemus"
     ],
     "loewe": [
       "Loewe"
@@ -697,63 +678,46 @@
     "louis_vuitton": [
       "Louis Vuitton"
     ],
-    "mcqueen": [
-      "McQueen"
-    ],
-    "miu_miu": [
-      "Prada spa"
-    ],
-    "moncler": [
-      "Moncler"
-    ],
     "prada": [
       "Prada"
-    ],
-    "valentino": [
-      "Valentino"
-    ],
-    "versace": [
-      "Versace"
     ]
   },
-  "problems": {
-    "gucci": "ads: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-  },
-  "requests": 623,
-  "run": "gh47059656814",
+  "problems": {},
+  "requests": 475,
+  "run": "gh48496716989",
   "searched": {
     "alaia": "2026-12-03",
     "armani": "2026-12-03",
-    "balenciaga": "2026-12-03",
+    "balenciaga": "2026-12-10",
     "balmain": "2026-12-03",
-    "bottega_veneta": "2026-12-03",
+    "bottega_veneta": "2026-12-10",
     "brunello_cucinelli": "2026-12-03",
     "burberry": "2026-12-03",
-    "celine": "2026-12-03",
-    "chanel": "2026-12-03",
+    "celine": "2026-12-10",
+    "chanel": "2026-12-10",
     "chloe": "2026-12-03",
     "comme_des_garcons": "2026-12-03",
-    "dior": "2026-12-03",
+    "dior": "2026-12-10",
     "dolce_gabbana": "2026-12-03",
     "dries_van_noten": "2026-12-03",
-    "fendi": "2026-12-03",
+    "fendi": "2026-12-10",
     "ferragamo": "2026-12-03",
     "givenchy": "2026-12-03",
-    "gucci": "2026-11-26",
-    "hermes": "2026-12-03",
+    "gucci": "2026-12-10",
+    "hermes": "2026-12-10",
     "issey_miyake": "2026-12-03",
     "jacquemus": "2026-12-03",
-    "jil_sander": "2026-12-03",
+    "jil_sander": "2026-12-10",
     "lanvin": "2026-12-03",
-    "loewe": "2026-12-03",
+    "loewe": "2026-12-10",
     "loro_piana": "2026-12-03",
-    "louis_vuitton": "2026-12-03",
-    "margiela": "2026-12-03",
+    "louis_vuitton": "2026-12-10",
+    "margiela": "2026-12-10",
     "max_mara": "2026-12-03",
     "mcqueen": "2026-12-03",
     "miu_miu": "2026-12-03",
     "moncler": "2026-12-03",
-    "prada": "2026-12-03",
+    "prada": "2026-12-10",
     "saint_laurent": "2026-12-03",
     "schiaparelli": "2026-12-03",
     "stella_mccartney": "2026-12-03",
@@ -839,6 +803,10 @@
     "languages": [
       "str"
     ],
+    "lens_preview": {
+      "icon_url": "str",
+      "preview_image_url": "str"
+    },
     "name": "str",
     "name_searched": "str",
     "paying_advertiser_name": "str",
@@ -864,13 +832,7 @@
           "operation": "str"
         }
       ],
-      "devices": [
-        {
-          "carrier_id": [],
-          "marketing_name": [],
-          "model": []
-        }
-      ],
+      "devices": [],
       "regulated_content": "bool"
     },
     "top_snap_crop_position": "str",
@@ -880,6 +842,6 @@
       "url": "str"
     }
   },
-  "stopped": null,
-  "updated_at": "2026-12-03T08:19:05Z"
+  "stopped": "budget",
+  "updated_at": "2026-12-10T08:39:13Z"
 }
