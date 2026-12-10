@@ -17,7 +17,7 @@ ticked here in the same commit.
 |---|---|---|
 | `reference/designers.csv` | 37 (Elbaz and Meilland's dates filled 17 October 2026; Giornetti, Rigoni, Andrew and Takahashi's show days 18 October 2026; Meilland's last show 20 October 2026) | none |
 | `reference/executives.csv` | 40 (Hecquet's announcement filled 17 October 2026) | none |
-| `reference/shows.csv` | 155, February 2022 on (Comme des Garçons' two Tokyo shows of AW22 added 22 October 2026; three 2022 shows verified from the press 8 December 2026, two more 9 December 2026) | none |
+| `reference/shows.csv` | 155, February 2022 on (Comme des Garçons' two Tokyo shows of AW22 added 22 October 2026; three 2022 shows verified from the press 8 December 2026, two more 9 December 2026, Lanvin's AW22 film 10 December 2026) | none |
 | `data/thread/shows.jsonl` (show listings) | 508; full listings for ferragamo, issey_miyake, balmain, schiaparelli, lanvin and comme_des_garcons | none |
 | `reference/ambassadors.csv` | 27, and a note row where none was found | the_row, schiaparelli, stella_mccartney, comme_des_garcons, issey_miyake (none found) |
 | `reference/credits.csv` | 312, crew only | comme_des_garcons (none found) |
@@ -56,7 +56,7 @@ Identifiers
       On 1 November 2026 the fetcher again could not open nowfashion.com (permission request unanswered), so
       nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 27, 28, 29 and 30 November 2026.
       On 1 December 2026 the fetcher again could not open nowfashion.com (permission request unanswered), so
-      nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8 and 9 December 2026.
+      nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9 and 10 December 2026.
 - [x] YouTube: each house's official channel in `reference/youtube_channels.csv`, with the evidence that it
       is the house's own.
 - [x] Google's ad archive: once the discovery run lists the twelve houses' candidate accounts, confirm each
@@ -110,6 +110,10 @@ Shows (`reference/shows.csv`)
       (2022-01-24; Dazed, 25 January 2022: 'yesterday (January 24)') and The Row's AW22 (2022-03-02;
       FashionUnited, 3 March 2022: 'hier, mercredi 2 mars 2022'). Still unverified: Lanvin's AW22 film
       (Lanvin's own page, Hero and The Hollywood Reporter give no day) and Schiaparelli's AW22 ready-to-wear.
+      On 10 December 2026 Lanvin's AW22 film was verified for 2022-03-05: Design Scene (14 March 2022) says it was
+      'presented on March 5th', and Vogue Singapore and Fucking Young! had published it by 6 March 2022, which rules
+      out Wallpaper's 8 March. Still unverified: Schiaparelli's AW22 ready-to-wear (WWD, 7 March 2022, V Magazine and
+      Whitewall, 8 March 2022, give no day).
 
 People
 - [x] Designers: the founder rows for Simon Porte Jacquemus and Rei Kawakubo, now sourced; first and last
@@ -260,6 +264,8 @@ People
       Lanvin brand's CEO (results only, no page opened).
       On 9 December 2026 a search again found no start date for Mendenhall (The Impression, FashionUnited,
       The Industry, Highxtar, 2025-09-08 and 09; results only, no page opened).
+      On 10 December 2026 a search again surfaced no start date for Mendenhall (The Impression, FashionUnited,
+      Modaes, The Industry, Luxury Tribune, 2025-09-08 and 09; results only, no page opened).
 
 Revenue (`reference/revenue.csv`, published figures only)
 - [x] Ferragamo 2020Q1 to 2026H1 from the company's releases; the Armani Group's net revenues for 2019 to
