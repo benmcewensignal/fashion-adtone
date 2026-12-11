@@ -56,7 +56,7 @@ Identifiers
       On 1 November 2026 the fetcher again could not open nowfashion.com (permission request unanswered), so
       nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 27, 28, 29 and 30 November 2026.
       On 1 December 2026 the fetcher again could not open nowfashion.com (permission request unanswered), so
-      nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9 and 10 December 2026.
+      nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10 and 11 December 2026.
 - [x] YouTube: each house's official channel in `reference/youtube_channels.csv`, with the evidence that it
       is the house's own.
 - [x] Google's ad archive: once the discovery run lists the twelve houses' candidate accounts, confirm each
@@ -114,6 +114,9 @@ Shows (`reference/shows.csv`)
       'presented on March 5th', and Vogue Singapore and Fucking Young! had published it by 6 March 2022, which rules
       out Wallpaper's 8 March. Still unverified: Schiaparelli's AW22 ready-to-wear (WWD, 7 March 2022, V Magazine and
       Whitewall, 8 March 2022, give no day).
+      On 11 December 2026 Mazarine's project page calls it a presentation on place Vendôme (no day), Rain (10 March
+      2022) calls it a look book, Whitewall again gave no day, and a search of the house's news found no page for it,
+      so it stays unverified.
 
 People
 - [x] Designers: the founder rows for Simon Porte Jacquemus and Rei Kawakubo, now sourced; first and last
@@ -266,6 +269,9 @@ People
       The Industry, Highxtar, 2025-09-08 and 09; results only, no page opened).
       On 10 December 2026 a search again surfaced no start date for Mendenhall (The Impression, FashionUnited,
       Modaes, The Industry, Luxury Tribune, 2025-09-08 and 09; results only, no page opened).
+      On 11 December 2026 a search again surfaced no start date for Mendenhall (FashionUnited, The Impression,
+      2025-09-08) and only reports of Lew as Lanvin Group's executive president (January 2025; results only,
+      no page opened).
 
 Revenue (`reference/revenue.csv`, published figures only)
 - [x] Ferragamo 2020Q1 to 2026H1 from the company's releases; the Armani Group's net revenues for 2019 to
