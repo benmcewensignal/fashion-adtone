@@ -1,16 +1,19 @@
 {
   "complete": [
+    "balmain",
     "celine",
     "dior",
     "fendi",
     "hermes",
-    "jil_sander"
+    "jil_sander",
+    "prada",
+    "saint_laurent"
   ],
   "covered": {
     "alaia": "2026-12-08",
     "armani": "2026-12-10",
     "balenciaga": "2026-12-07",
-    "balmain": "2026-12-06",
+    "balmain": "2026-12-11",
     "bottega_veneta": "2026-12-09",
     "brunello_cucinelli": "2026-12-09",
     "burberry": "2026-12-07",
@@ -38,8 +41,8 @@
     "mcqueen": "2026-12-10",
     "miu_miu": "2026-12-07",
     "moncler": "2026-12-10",
-    "prada": "2026-12-06",
-    "saint_laurent": "2026-12-06",
+    "prada": "2026-12-11",
+    "saint_laurent": "2026-12-11",
     "schiaparelli": "2026-12-07",
     "stella_mccartney": "2026-12-08",
     "the_row": "2026-12-10",
@@ -94,7 +97,7 @@
     "zegna": "\"Zegna\""
   },
   "rate_limited": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
-  "run": "gh48953517743",
+  "run": "gh48975623753",
   "span": {},
-  "updated_at": "2026-12-12T09:04:50Z"
+  "updated_at": "2026-12-12T13:22:12Z"
 }
