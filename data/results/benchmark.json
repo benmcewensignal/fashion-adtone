@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T06:55:34Z",
+ "generated_at": "2026-12-15T07:02:40Z",
  "status": "descriptive",
  "windows": {
   "shop_window": "months after the show, to the day before the next main show, 182 days at most",
   "lasting": "30 to 120 days after the show, net of the median brand"
  },
- "pictures": 10094,
+ "pictures": 10112,
  "last_month": "2026-12",
  "seasons": {
   "2015 SS": {
@@ -112,7 +112,7 @@
    "shop_window_complete": 36,
    "distinctness": 23,
    "movement": 16,
-   "campaigns": 22,
+   "campaigns": 23,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 0,
@@ -144,7 +144,7 @@
    "shop_window_complete": 33,
    "distinctness": 22,
    "movement": 19,
-   "campaigns": 27,
+   "campaigns": 28,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 0,
@@ -208,7 +208,7 @@
    "shop_window_complete": 22,
    "distinctness": 17,
    "movement": 15,
-   "campaigns": 15,
+   "campaigns": 16,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 22,
@@ -240,7 +240,7 @@
    "shop_window_complete": 29,
    "distinctness": 21,
    "movement": 19,
-   "campaigns": 20,
+   "campaigns": 22,
    "advertising": 0,
    "advertising_on_record": 0,
    "scene": 29,
@@ -249,35 +249,35 @@
    "own_runway": 3
   },
   "2022 AW": {
-   "brands": 31,
-   "show": 31,
-   "lasting": 31,
-   "shop_window": 31,
-   "shop_window_complete": 31,
-   "distinctness": 27,
-   "movement": 23,
-   "campaigns": 24,
+   "brands": 32,
+   "show": 32,
+   "lasting": 32,
+   "shop_window": 32,
+   "shop_window_complete": 32,
+   "distinctness": 28,
+   "movement": 24,
+   "campaigns": 25,
    "advertising": 0,
    "advertising_on_record": 0,
-   "scene": 31,
+   "scene": 32,
    "runway": 7,
    "clothes_window": 19,
    "own_runway": 5
   },
   "2023 SS": {
-   "brands": 32,
-   "show": 32,
-   "lasting": 32,
-   "shop_window": 30,
-   "shop_window_complete": 32,
-   "distinctness": 28,
-   "movement": 23,
-   "campaigns": 23,
+   "brands": 33,
+   "show": 33,
+   "lasting": 33,
+   "shop_window": 31,
+   "shop_window_complete": 33,
+   "distinctness": 29,
+   "movement": 24,
+   "campaigns": 25,
    "advertising": 0,
    "advertising_on_record": 0,
-   "scene": 32,
+   "scene": 33,
    "runway": 9,
-   "clothes_window": 19,
+   "clothes_window": 20,
    "own_runway": 8
   },
   "2023 AW": {
@@ -396,9 +396,9 @@
    "brands": 32,
    "show": 32,
    "lasting": 3,
-   "shop_window": 23,
+   "shop_window": 25,
    "shop_window_complete": 3,
-   "distinctness": 16,
+   "distinctness": 17,
    "movement": 15,
    "campaigns": 27,
    "advertising": 27,
@@ -452,7 +452,7 @@
   "labellers": {},
   "reader": "qwen3",
   "runways": 144,
-  "windows": 391,
+  "windows": 392,
   "pictures_read": 14343,
   "min": {
    "looks": 8,
@@ -463,7 +463,7 @@
   "told_apart": "random splits of the same pictures as far apart less than 5% of the time"
  },
  "association": {
-  "n": 389,
+  "n": 390,
   "brands": 37,
   "terms": [
    "distinctness",
@@ -476,31 +476,31 @@
   "shop_window_to_day": 120,
   "coefficients": {
    "distinctness": {
-    "estimate": -0.0104,
+    "estimate": -0.0101,
     "interval_90": [
-     -0.0238,
-     0.0039
+     -0.0235,
+     0.0042
     ]
    },
    "movement": {
-    "estimate": 0.0086,
+    "estimate": 0.0088,
     "interval_90": [
      -0.0055,
-     0.0228
+     0.0232
     ]
    },
    "image_share": {
     "estimate": 0.002,
     "interval_90": [
-     -0.0129,
-     0.0158
+     -0.0126,
+     0.0161
     ]
    },
    "momentum": {
     "estimate": -0.0272,
     "interval_90": [
-     -0.0489,
-     -0.0078
+     -0.0492,
+     -0.0083
     ]
    }
   },
@@ -3303,9 +3303,9 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
-     "collection": 3
+     "collection": 4
     }
    },
    "advertising": {
@@ -4246,8 +4246,8 @@
     "press_z": 0.031,
     "tone": 1.049,
     "tone_z": 1.206,
-    "heat_percentile": 27,
-    "lasting_percentile": 47
+    "heat_percentile": 26,
+    "lasting_percentile": 48
    },
    "scene": {
     "appointments": 0,
@@ -4280,7 +4280,7 @@
       "value": 0.2691,
       "n": 11,
       "peers": 28,
-      "percentile": 80
+      "percentile": 76
      },
      "product": {
       "value": 0.2278,
@@ -4289,16 +4289,16 @@
       "percentile": 21
      },
      "value": 0.2603,
-     "percentile": 67
+     "percentile": 64
     },
     "movement": {
      "image": {
       "value": 0.2933,
       "n": 7,
-      "percentile": 38
+      "percentile": 35
      },
      "value": 0.2933,
-     "percentile": 38
+     "percentile": 35
     },
     "previous": "2021-07-06",
     "while_attention": {
@@ -4506,8 +4506,8 @@
     "press_z": -0.323,
     "tone": -0.1958,
     "tone_z": 0.299,
-    "heat_percentile": 10,
-    "lasting_percentile": 42
+    "heat_percentile": 9,
+    "lasting_percentile": 44
    },
    "scene": {
     "appointments": 0,
@@ -4540,7 +4540,7 @@
       "value": 0.2183,
       "n": 7,
       "peers": 26,
-      "percentile": 33
+      "percentile": 32
      },
      "product": {
       "value": 0.3743,
@@ -4549,13 +4549,13 @@
       "percentile": 95
      },
      "value": 0.2833,
-     "percentile": 59
+     "percentile": 58
     },
     "movement": {
      "image": {
       "value": 0.2845,
       "n": 7,
-      "percentile": 11
+      "percentile": 5
      },
      "product": {
       "value": 0.2999,
@@ -4563,7 +4563,7 @@
       "percentile": 15
      },
      "value": 0.2891,
-     "percentile": 12
+     "percentile": 8
     },
     "previous": "2022-07-05",
     "while_attention": {
@@ -4584,7 +4584,7 @@
        "value": 0.2179,
        "n": 5,
        "peers": 24,
-       "percentile": 16
+       "percentile": 15
       },
       "product": {
        "value": 0.3381,
@@ -4593,16 +4593,16 @@
        "percentile": 88
       },
       "value": 0.2713,
-      "percentile": 48
+      "percentile": 47
      },
      "movement": {
       "image": {
        "value": 0.2949,
        "n": 5,
-       "percentile": 27
+       "percentile": 31
       },
       "value": 0.2949,
-      "percentile": 27
+      "percentile": 31
      }
     }
    },
@@ -4754,7 +4754,7 @@
       "value": 0.0191,
       "previous": "2022-07-05",
       "told_apart": false,
-      "percentile": 17
+      "percentile": 16
      },
      "own_runway": {},
      "recognisable": {}
@@ -4832,10 +4832,10 @@
      "product": {
       "value": 0.3768,
       "n": 5,
-      "percentile": 71
+      "percentile": 72
      },
      "value": 0.3343,
-     "percentile": 65
+     "percentile": 66
     },
     "previous": "2023-01-24",
     "while_attention": {
@@ -5033,7 +5033,7 @@
       "value": 0.023,
       "previous": "2023-01-24",
       "told_apart": false,
-      "percentile": 26
+      "percentile": 32
      },
      "own_runway": {},
      "recognisable": {}
@@ -5095,9 +5095,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "other": 1
+     "other": 2
     }
    },
    "advertising": {
@@ -5219,9 +5219,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "accessories": 1
+     "accessories": 1,
+     "collection": 1
     }
    },
    "advertising": {
@@ -6273,18 +6274,18 @@
     "mix_shift": 0.127,
     "distinctness": {
      "image": {
-      "value": 0.2099,
+      "value": 0.2132,
       "n": 8,
-      "peers": 19,
+      "peers": 20,
       "percentile": 61
      },
      "product": {
-      "value": 0.2432,
+      "value": 0.2442,
       "n": 10,
       "peers": 21,
       "percentile": 46
      },
-     "value": 0.2284,
+     "value": 0.2304,
      "percentile": 53
     },
     "movement": {
@@ -6368,13 +6369,13 @@
       "video": 22
      },
      "campaign_period": {
-      "ads": 688,
-      "beauty": 77,
-      "image": 336,
+      "ads": 761,
+      "beauty": 81,
+      "image": 381,
       "open": true,
       "record": "complete",
-      "text": 250,
-      "video": 102
+      "text": 272,
+      "video": 108
      }
     }
    },
@@ -9125,15 +9126,15 @@
    "category": "rtw",
    "show": {
     "heat": 1.0982,
-    "heat_z": 1.587,
+    "heat_z": 1.582,
     "surprise": 0.5126,
     "lasting": 0.0988,
-    "lasting_z": 0.815,
+    "lasting_z": 0.849,
     "momentum": 0.1515,
     "press": 1.6558,
-    "press_z": 0.25,
+    "press_z": 0.18,
     "tone": -1.2866,
-    "tone_z": -0.819,
+    "tone_z": -0.846,
     "heat_percentile": 87,
     "lasting_percentile": 87
    },
@@ -9378,15 +9379,15 @@
    "category": "rtw",
    "show": {
     "heat": 1.7235,
-    "heat_z": 2.073,
+    "heat_z": 2.113,
     "surprise": 1.0984,
     "lasting": 0.8931,
-    "lasting_z": 3.05,
+    "lasting_z": 3.102,
     "momentum": -0.1122,
     "press": 1.7534,
-    "press_z": -0.265,
+    "press_z": -0.284,
     "tone": -0.665,
-    "tone_z": -1.066,
+    "tone_z": -1.062,
     "heat_percentile": 94,
     "lasting_percentile": 100
    },
@@ -9420,13 +9421,13 @@
       "value": 0.2109,
       "n": 9,
       "peers": 24,
-      "percentile": 19
+      "percentile": 18
      },
      "product": {
       "value": 0.3298,
       "n": 11,
       "peers": 25,
-      "percentile": 80
+      "percentile": 81
      },
      "value": 0.2763,
      "percentile": 53
@@ -9459,7 +9460,7 @@
        "value": 0.2467,
        "n": 7,
        "peers": 21,
-       "percentile": 37
+       "percentile": 40
       },
       "product": {
        "value": 0.361,
@@ -9468,7 +9469,7 @@
        "percentile": 94
       },
       "value": 0.311,
-      "percentile": 69
+      "percentile": 70
      },
      "movement": {
       "product": {
@@ -9742,13 +9743,13 @@
       "value": 0.1678,
       "peers": 21,
       "told_apart": 18,
-      "percentile": 39
+      "percentile": 37
      },
      "movement": {
       "value": 0.0256,
       "previous": "2021-10-02",
       "told_apart": false,
-      "percentile": 22
+      "percentile": 21
      },
      "own_runway": {
       "value": 0.7691,
@@ -9826,10 +9827,10 @@
      "product": {
       "value": 0.3134,
       "n": 5,
-      "percentile": 35
+      "percentile": 39
      },
      "value": 0.3134,
-     "percentile": 35
+     "percentile": 39
     },
     "previous": "2022-10-02",
     "while_attention": {
@@ -10149,9 +10150,9 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 10,
+      "ads": 11,
       "beauty": 3,
-      "image": 0,
+      "image": 1,
       "record": "survivors",
       "text": 10,
       "video": 0
@@ -10635,7 +10636,7 @@
     "search_video": {
      "show_period": {
       "ads": 31,
-      "beauty": 2,
+      "beauty": 0,
       "image": 0,
       "record": "survivors",
       "text": 31,
@@ -10643,7 +10644,7 @@
      },
      "campaign_period": {
       "ads": 157,
-      "beauty": 8,
+      "beauty": 5,
       "image": 5,
       "record": "survivors",
       "text": 152,
@@ -10764,7 +10765,7 @@
      },
      "campaign_period": {
       "ads": 129,
-      "beauty": 15,
+      "beauty": 16,
       "image": 51,
       "record": "survivors",
       "text": 58,
@@ -11171,9 +11172,9 @@
       "video": 7
      },
      "campaign_period": {
-      "ads": 86,
+      "ads": 88,
       "beauty": 0,
-      "image": 28,
+      "image": 30,
       "record": "complete",
       "text": 22,
       "video": 36
@@ -11281,13 +11282,13 @@
       "video": 35
      },
      "campaign_period": {
-      "ads": 202,
+      "ads": 238,
       "beauty": 4,
-      "image": 0,
+      "image": 2,
       "open": true,
       "record": "complete",
       "text": 8,
-      "video": 194
+      "video": 228
      }
     }
    },
@@ -14191,17 +14192,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.3943,
-    "heat_z": -0.03,
+    "heat_z": -0.051,
     "surprise": -0.6329,
     "lasting": 0.0732,
-    "lasting_z": 0.584,
+    "lasting_z": 0.62,
     "momentum": -0.448,
     "press": 2.5139,
-    "press_z": 1.544,
+    "press_z": 1.424,
     "tone": -1.5702,
-    "tone_z": -1.149,
-    "heat_percentile": 63,
-    "lasting_percentile": 80
+    "tone_z": -1.181,
+    "heat_percentile": 61,
+    "lasting_percentile": 81
    },
    "scene": {
     "appointments": 0,
@@ -14443,17 +14444,17 @@
    "category": "rtw",
    "show": {
     "heat": 1.489,
-    "heat_z": 1.647,
+    "heat_z": 1.683,
     "surprise": 0.5071,
     "lasting": 0.0192,
-    "lasting_z": 0.15,
+    "lasting_z": 0.156,
     "momentum": 0.0818,
     "press": 3.4728,
-    "press_z": 1.93,
+    "press_z": 1.938,
     "tone": 1.3133,
-    "tone_z": 1.805,
-    "heat_percentile": 90,
-    "lasting_percentile": 58
+    "tone_z": 1.842,
+    "heat_percentile": 91,
+    "lasting_percentile": 59
    },
    "scene": {
     "appointments": 0,
@@ -14676,13 +14677,13 @@
       "value": 0.1736,
       "peers": 21,
       "told_apart": 18,
-      "percentile": 50
+      "percentile": 47
      },
      "movement": {
       "value": 0.0363,
       "previous": "2022-03-02",
       "told_apart": false,
-      "percentile": 33
+      "percentile": 32
      },
      "own_runway": {},
      "recognisable": {}
@@ -16465,11 +16466,11 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 442,
+      "ads": 448,
       "beauty": 8,
       "image": 129,
       "record": "complete",
-      "text": 264,
+      "text": 270,
       "video": 49
      }
     }
@@ -16870,11 +16871,11 @@
       "video": 1
      },
      "campaign_period": {
-      "ads": 391,
-      "beauty": 9,
-      "image": 183,
+      "ads": 394,
+      "beauty": 10,
+      "image": 185,
       "record": "complete",
-      "text": 139,
+      "text": 140,
       "video": 69
      }
     }
@@ -17212,21 +17213,21 @@
     },
     "search_video": {
      "show_period": {
-      "ads": 58,
+      "ads": 59,
       "beauty": 0,
-      "image": 50,
+      "image": 51,
       "record": "complete",
       "text": 3,
       "video": 5
      },
      "campaign_period": {
-      "ads": 81,
+      "ads": 84,
       "beauty": 0,
-      "image": 51,
+      "image": 52,
       "open": true,
       "record": "complete",
       "text": 21,
-      "video": 9
+      "video": 11
      }
     }
    },
@@ -20026,16 +20027,16 @@
    "category": "rtw",
    "show": {
     "heat": 0.4493,
-    "heat_z": 0.097,
+    "heat_z": 0.076,
     "surprise": 0.121,
     "lasting": -0.1311,
-    "lasting_z": -1.255,
+    "lasting_z": -1.212,
     "momentum": 0.2116,
     "press": 1.6064,
-    "press_z": 0.176,
+    "press_z": 0.108,
     "tone": -0.2322,
-    "tone_z": 0.41,
-    "heat_percentile": 73,
+    "tone_z": 0.399,
+    "heat_percentile": 71,
     "lasting_percentile": 10
    },
    "scene": {
@@ -20205,10 +20206,10 @@
      "product": {
       "value": 0.3245,
       "n": 14,
-      "percentile": 47
+      "percentile": 50
      },
      "value": 0.3245,
-     "percentile": 47
+     "percentile": 50
     },
     "previous": "2022-02-26",
     "while_attention": {
@@ -20266,11 +20267,11 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 17,
-      "beauty": 4,
+      "ads": 18,
+      "beauty": 3,
       "image": 0,
       "record": "survivors",
-      "text": 17,
+      "text": 18,
       "video": 0
      }
     }
@@ -20557,7 +20558,7 @@
      },
      "campaign_period": {
       "ads": 15,
-      "beauty": 2,
+      "beauty": 1,
       "image": 0,
       "record": "survivors",
       "text": 15,
@@ -20701,11 +20702,11 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 510,
-      "beauty": 36,
+      "ads": 513,
+      "beauty": 42,
       "image": 98,
       "record": "survivors",
-      "text": 322,
+      "text": 325,
       "video": 90
      }
     }
@@ -21101,10 +21102,10 @@
     }
    },
    "campaigns": {
-    "entries": 10,
+    "entries": 11,
     "by_line": {
      "collection": 6,
-     "other": 4
+     "other": 5
     }
    },
    "advertising": {
@@ -21122,12 +21123,12 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 1145,
-      "beauty": 36,
+      "ads": 1147,
+      "beauty": 39,
       "image": 739,
       "record": "complete",
       "text": 334,
-      "video": 72
+      "video": 74
      }
     }
    },
@@ -21199,12 +21200,12 @@
     "mix_shift": 0.286,
     "distinctness": {
      "product": {
-      "value": 0.4189,
+      "value": 0.4162,
       "n": 3,
       "peers": 10,
       "percentile": 89
      },
-     "value": 0.4189,
+     "value": 0.4162,
      "percentile": 89
     },
     "movement": {
@@ -21232,12 +21233,12 @@
      },
      "distinctness": {
       "product": {
-       "value": 0.4189,
+       "value": 0.4162,
        "n": 3,
        "peers": 10,
        "percentile": 89
       },
-      "value": 0.4189,
+      "value": 0.4162,
       "percentile": 89
      },
      "movement": {
@@ -21252,16 +21253,16 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
      "collection": 1,
-     "other": 1
+     "other": 2
     }
    },
    "advertising": {
     "paid_social": {
      "show_period": 17,
-     "campaign_period": 14
+     "campaign_period": 22
     },
     "search_video": {
      "show_period": {
@@ -21273,13 +21274,13 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 153,
-      "beauty": 24,
-      "image": 147,
+      "ads": 238,
+      "beauty": 6,
+      "image": 225,
       "open": true,
       "record": "complete",
-      "text": 6,
-      "video": 0
+      "text": 11,
+      "video": 2
      }
     }
    },
@@ -21611,11 +21612,11 @@
       "video": 108
      },
      "campaign_period": {
-      "ads": 1691,
-      "beauty": 117,
+      "ads": 1692,
+      "beauty": 118,
       "image": 873,
       "record": "complete",
-      "text": 251,
+      "text": 252,
       "video": 567
      }
     }
@@ -21670,8 +21671,10 @@
      "2026-12"
     ],
     "complete": true,
-    "pictures": 0,
-    "by_kind": {},
+    "pictures": 1,
+    "by_kind": {
+     "image": 1
+    },
     "mix": null,
     "mix_shift": null,
     "distinctness": {},
@@ -21704,19 +21707,19 @@
     "search_video": {
      "show_period": {
       "ads": 380,
-      "beauty": 20,
+      "beauty": 21,
       "image": 169,
       "record": "complete",
       "text": 91,
       "video": 120
      },
      "campaign_period": {
-      "ads": 1676,
-      "beauty": 108,
+      "ads": 1686,
+      "beauty": 113,
       "image": 887,
       "record": "complete",
-      "text": 173,
-      "video": 616
+      "text": 182,
+      "video": 617
      }
     }
    },
@@ -22437,8 +22440,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "other": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -22574,8 +22579,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
+     "collection": 1,
      "other": 1
     }
    },
@@ -22821,9 +22827,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
      "beauty": 1,
+     "collection": 1,
      "other": 1
     }
    },
@@ -22940,10 +22947,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
      "beauty": 1,
-     "collection": 2
+     "collection": 3
     }
    },
    "advertising": {
@@ -23057,9 +23064,10 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 6,
     "by_line": {
      "beauty": 2,
+     "collection": 2,
      "other": 2
     }
    },
@@ -23165,10 +23173,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
      "accessories": 1,
-     "collection": 2
+     "collection": 3
     }
    },
    "advertising": {
@@ -23285,10 +23293,11 @@
     }
    },
    "campaigns": {
-    "entries": 9,
+    "entries": 11,
     "by_line": {
+     "accessories": 1,
      "beauty": 2,
-     "collection": 2,
+     "collection": 3,
      "other": 5
     }
    },
@@ -23329,17 +23338,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.2909,
-    "heat_z": -0.267,
+    "heat_z": -0.291,
     "surprise": -0.3284,
     "lasting": -0.0025,
-    "lasting_z": -0.097,
+    "lasting_z": -0.059,
     "momentum": 0.0441,
     "press": 0.7898,
-    "press_z": -1.055,
+    "press_z": -1.075,
     "tone": -0.4562,
-    "tone_z": 0.149,
-    "heat_percentile": 50,
-    "lasting_percentile": 53
+    "tone_z": 0.135,
+    "heat_percentile": 48,
+    "lasting_percentile": 55
    },
    "scene": {
     "appointments": 0,
@@ -23510,10 +23519,10 @@
      "product": {
       "value": 0.3591,
       "n": 3,
-      "percentile": 59
+      "percentile": 61
      },
      "value": 0.3591,
-     "percentile": 59
+     "percentile": 61
     },
     "previous": "2022-03-11",
     "while_attention": {
@@ -23714,8 +23723,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
+     "collection": 1,
      "other": 1
     }
    },
@@ -23881,9 +23891,9 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
-     "collection": 1,
+     "collection": 2,
      "other": 3
     }
    },
@@ -25111,12 +25121,12 @@
     "mix_shift": 0.364,
     "distinctness": {
      "product": {
-      "value": 0.4024,
+      "value": 0.4033,
       "n": 3,
       "peers": 10,
       "percentile": 78
      },
-     "value": 0.4024,
+     "value": 0.4033,
      "percentile": 78
     },
     "movement": {
@@ -25144,12 +25154,12 @@
      },
      "distinctness": {
       "product": {
-       "value": 0.4024,
+       "value": 0.4033,
        "n": 3,
        "peers": 10,
        "percentile": 78
       },
-      "value": 0.4024,
+      "value": 0.4033,
       "percentile": 78
      },
      "movement": {
@@ -25185,13 +25195,13 @@
       "video": 60
      },
      "campaign_period": {
-      "ads": 216,
+      "ads": 221,
       "beauty": 47,
-      "image": 4,
+      "image": 6,
       "open": true,
       "record": "complete",
       "text": 8,
-      "video": 204
+      "video": 207
      }
     }
    },
@@ -27578,17 +27588,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.0522,
-    "heat_z": -0.815,
+    "heat_z": -0.845,
     "surprise": -0.5632,
     "lasting": 0.0978,
-    "lasting_z": 0.806,
+    "lasting_z": 0.84,
     "momentum": 0.1534,
     "press": 0.2936,
-    "press_z": -1.803,
+    "press_z": -1.794,
     "tone": -1.6155,
-    "tone_z": -1.202,
+    "tone_z": -1.235,
     "heat_percentile": 10,
-    "lasting_percentile": 83
+    "lasting_percentile": 84
    },
    "scene": {
     "appointments": 0,
@@ -27645,7 +27655,7 @@
      },
      "campaign_period": {
       "ads": 703,
-      "beauty": 100,
+      "beauty": 102,
       "image": 41,
       "record": "survivors",
       "text": 662,
@@ -27771,7 +27781,7 @@
      },
      "campaign_period": {
       "ads": 125,
-      "beauty": 8,
+      "beauty": 11,
       "image": 38,
       "record": "complete",
       "text": 43,
@@ -28026,11 +28036,11 @@
       "video": 59
      },
      "campaign_period": {
-      "ads": 53,
+      "ads": 54,
       "beauty": 4,
       "image": 0,
       "record": "complete",
-      "text": 33,
+      "text": 34,
       "video": 20
      }
     }
@@ -31749,17 +31759,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.0633,
-    "heat_z": -0.79,
+    "heat_z": -0.819,
     "surprise": -0.2923,
     "lasting": -0.009,
-    "lasting_z": -0.156,
+    "lasting_z": -0.117,
     "momentum": 0.46,
     "press": 1.1812,
-    "press_z": -0.465,
+    "press_z": -0.508,
     "tone": -0.7916,
-    "tone_z": -0.242,
-    "heat_percentile": 20,
-    "lasting_percentile": 50
+    "tone_z": -0.261,
+    "heat_percentile": 19,
+    "lasting_percentile": 52
    },
    "scene": {
     "appointments": 0,
@@ -31791,19 +31801,19 @@
       "value": 0.2,
       "n": 12,
       "peers": 26,
-      "percentile": 15
+      "percentile": 14
      },
      "value": 0.2,
-     "percentile": 15
+     "percentile": 14
     },
     "movement": {
      "image": {
       "value": 0.3024,
       "n": 10,
-      "percentile": 50
+      "percentile": 47
      },
      "value": 0.3024,
-     "percentile": 50
+     "percentile": 47
     },
     "previous": "2021-10-03",
     "while_attention": {
@@ -32143,15 +32153,15 @@
    "category": "rtw",
    "show": {
     "heat": 0.1419,
-    "heat_z": -0.797,
+    "heat_z": -0.784,
     "surprise": -0.1928,
     "lasting": -0.1228,
-    "lasting_z": -0.321,
+    "lasting_z": -0.323,
     "momentum": 0.0131,
     "press": 0.9006,
-    "press_z": -1.354,
+    "press_z": -1.386,
     "tone": 0.206,
-    "tone_z": 0.198,
+    "tone_z": 0.217,
     "heat_percentile": 16,
     "lasting_percentile": 19
    },
@@ -32185,19 +32195,19 @@
       "value": 0.2076,
       "n": 8,
       "peers": 24,
-      "percentile": 10
+      "percentile": 9
      },
      "value": 0.2076,
-     "percentile": 10
+     "percentile": 9
     },
     "movement": {
      "image": {
       "value": 0.2945,
       "n": 8,
-      "percentile": 28
+      "percentile": 21
      },
      "value": 0.2945,
-     "percentile": 28
+     "percentile": 21
     },
     "previous": "2022-03-08",
     "while_attention": {
@@ -32227,10 +32237,10 @@
       "image": {
        "value": 0.3273,
        "n": 6,
-       "percentile": 53
+       "percentile": 56
       },
       "value": 0.3273,
-      "percentile": 53
+      "percentile": 56
      }
     }
    },
@@ -32499,7 +32509,7 @@
       "value": 0.123,
       "peers": 21,
       "told_apart": 9,
-      "percentile": 6
+      "percentile": 5
      },
      "movement": {
       "value": 0.0019,
@@ -32716,7 +32726,7 @@
     "search_video": {
      "show_period": {
       "ads": 120,
-      "beauty": 77,
+      "beauty": 70,
       "image": 1,
       "record": "survivors",
       "text": 119,
@@ -32724,7 +32734,7 @@
      },
      "campaign_period": {
       "ads": 98,
-      "beauty": 82,
+      "beauty": 81,
       "image": 2,
       "record": "survivors",
       "text": 96,
@@ -33031,9 +33041,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
      "collection": 1,
+     "jewellery_watches": 1,
      "other": 1
     }
    },
@@ -33180,7 +33191,7 @@
     "search_video": {
      "show_period": {
       "ads": 650,
-      "beauty": 568,
+      "beauty": 566,
       "image": 62,
       "record": "partly survivors",
       "text": 581,
@@ -33188,7 +33199,7 @@
      },
      "campaign_period": {
       "ads": 660,
-      "beauty": 510,
+      "beauty": 507,
       "image": 66,
       "record": "complete",
       "text": 443,
@@ -33312,7 +33323,7 @@
     "search_video": {
      "show_period": {
       "ads": 241,
-      "beauty": 131,
+      "beauty": 132,
       "image": 10,
       "record": "complete",
       "text": 195,
@@ -33320,7 +33331,7 @@
      },
      "campaign_period": {
       "ads": 939,
-      "beauty": 687,
+      "beauty": 685,
       "image": 41,
       "record": "complete",
       "text": 662,
@@ -33422,20 +33433,20 @@
     "search_video": {
      "show_period": {
       "ads": 299,
-      "beauty": 236,
+      "beauty": 239,
       "image": 77,
       "record": "complete",
       "text": 210,
       "video": 12
      },
      "campaign_period": {
-      "ads": 51,
-      "beauty": 17,
+      "ads": 166,
+      "beauty": 99,
       "image": 2,
       "open": true,
       "record": "complete",
-      "text": 32,
-      "video": 17
+      "text": 34,
+      "video": 130
      }
     }
    },
@@ -37883,17 +37894,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.3781,
-    "heat_z": -0.067,
+    "heat_z": -0.089,
     "surprise": -0.1316,
     "lasting": 0.0399,
-    "lasting_z": 0.284,
+    "lasting_z": 0.321,
     "momentum": 0.1975,
     "press": 0.8445,
-    "press_z": -0.973,
+    "press_z": -0.996,
     "tone": -0.223,
-    "tone_z": 0.421,
-    "heat_percentile": 60,
-    "lasting_percentile": 70
+    "tone_z": 0.41,
+    "heat_percentile": 58,
+    "lasting_percentile": 71
    },
    "scene": {
     "appointments": 0,
@@ -38111,17 +38122,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.5288,
-    "heat_z": -0.095,
+    "heat_z": -0.075,
     "surprise": 0.0285,
     "lasting": -0.0579,
-    "lasting_z": -0.106,
+    "lasting_z": -0.104,
     "momentum": -0.1241,
     "press": 2.0499,
-    "press_z": 0.113,
+    "press_z": 0.099,
     "tone": 1.901,
-    "tone_z": 2.657,
-    "heat_percentile": 52,
-    "lasting_percentile": 35
+    "tone_z": 2.705,
+    "heat_percentile": 53,
+    "lasting_percentile": 38
    },
    "scene": {
     "appointments": 0,
@@ -38284,10 +38295,10 @@
      "product": {
       "value": 0.4204,
       "n": 3,
-      "percentile": 88
+      "percentile": 89
      },
      "value": 0.4204,
-     "percentile": 88
+     "percentile": 89
     },
     "previous": "2022-09-29",
     "while_attention": {
@@ -40228,13 +40239,13 @@
     "mix_shift": 0.25,
     "distinctness": {
      "product": {
-      "value": 0.2816,
+      "value": 0.2832,
       "n": 3,
       "peers": 10,
-      "percentile": 44
+      "percentile": 33
      },
-     "value": 0.2816,
-     "percentile": 44
+     "value": 0.2832,
+     "percentile": 33
     },
     "movement": {
      "product": {
@@ -40261,13 +40272,13 @@
      },
      "distinctness": {
       "product": {
-       "value": 0.2816,
+       "value": 0.2832,
        "n": 3,
        "peers": 10,
-       "percentile": 44
+       "percentile": 33
       },
-      "value": 0.2816,
-      "percentile": 44
+      "value": 0.2832,
+      "percentile": 33
      },
      "movement": {
       "product": {
@@ -41809,7 +41820,7 @@
     "tone": null,
     "tone_z": null,
     "heat_percentile": 3,
-    "lasting_percentile": 73
+    "lasting_percentile": 74
    },
    "scene": {
     "appointments": 0,
@@ -41905,8 +41916,8 @@
     "press_z": 1.95,
     "tone": -0.359,
     "tone_z": -0.333,
-    "heat_percentile": 13,
-    "lasting_percentile": 10
+    "heat_percentile": 12,
+    "lasting_percentile": 9
    },
    "scene": {
     "appointments": 0,
@@ -46329,16 +46340,16 @@
    "category": "rtw",
    "show": {
     "heat": 0.1607,
-    "heat_z": -0.566,
+    "heat_z": -0.593,
     "surprise": -0.0658,
     "lasting": 0.1213,
-    "lasting_z": 1.017,
-    "momentum": 0.0371,
+    "lasting_z": 1.051,
+    "momentum": 0.0372,
     "press": 1.5481,
-    "press_z": 0.088,
+    "press_z": 0.024,
     "tone": -0.6189,
-    "tone_z": -0.041,
-    "heat_percentile": 40,
+    "tone_z": -0.057,
+    "heat_percentile": 39,
     "lasting_percentile": 97
    },
    "scene": {
@@ -46372,7 +46383,7 @@
       "value": 0.2337,
       "n": 12,
       "peers": 26,
-      "percentile": 40
+      "percentile": 38
      },
      "product": {
       "value": 0.2608,
@@ -46381,7 +46392,7 @@
       "percentile": 53
      },
      "value": 0.2417,
-     "percentile": 44
+     "percentile": 42
     },
     "movement": {
      "image": {
@@ -46736,17 +46747,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.1493,
-    "heat_z": -0.783,
+    "heat_z": -0.77,
     "surprise": -0.0722,
     "lasting": 0.2351,
-    "lasting_z": 0.866,
+    "lasting_z": 0.884,
     "momentum": -0.3363,
     "press": 0.9332,
-    "press_z": -1.313,
+    "press_z": -1.344,
     "tone": -0.3097,
-    "tone_z": -0.551,
+    "tone_z": -0.54,
     "heat_percentile": 19,
-    "lasting_percentile": 90
+    "lasting_percentile": 91
    },
    "scene": {
     "appointments": 0,
@@ -46778,7 +46789,7 @@
       "value": 0.2146,
       "n": 12,
       "peers": 24,
-      "percentile": 29
+      "percentile": 27
      },
      "product": {
       "value": 0.3581,
@@ -46787,13 +46798,13 @@
       "percentile": 90
      },
      "value": 0.2433,
-     "percentile": 41
+     "percentile": 40
     },
     "movement": {
      "image": {
       "value": 0.3534,
       "n": 12,
-      "percentile": 83
+      "percentile": 79
      },
      "product": {
       "value": 0.395,
@@ -46801,7 +46812,7 @@
       "percentile": 85
      },
      "value": 0.3617,
-     "percentile": 83
+     "percentile": 80
     },
     "previous": "2022-03-01",
     "while_attention": {
@@ -46822,19 +46833,19 @@
        "value": 0.2179,
        "n": 11,
        "peers": 21,
-       "percentile": 21
+       "percentile": 20
       },
       "value": 0.2179,
-      "percentile": 21
+      "percentile": 20
      },
      "movement": {
       "image": {
        "value": 0.381,
        "n": 8,
-       "percentile": 80
+       "percentile": 81
       },
       "value": 0.381,
-      "percentile": 80
+      "percentile": 81
      }
     }
    },
@@ -47108,13 +47119,13 @@
       "value": 0.2562,
       "peers": 21,
       "told_apart": 19,
-      "percentile": 94
+      "percentile": 95
      },
      "movement": {
       "value": 0.1272,
       "previous": "2022-03-01",
       "told_apart": true,
-      "percentile": 67
+      "percentile": 63
      },
      "own_runway": {
       "value": 0.8427,
@@ -47203,10 +47214,10 @@
      "product": {
       "value": 0.3836,
       "n": 3,
-      "percentile": 76
+      "percentile": 78
      },
      "value": 0.3174,
-     "percentile": 55
+     "percentile": 56
     },
     "previous": "2022-09-27",
     "while_attention": {
@@ -47273,11 +47284,11 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 269,
+      "ads": 270,
       "beauty": 41,
       "image": 5,
       "record": "survivors",
-      "text": 264,
+      "text": 265,
       "video": 0
      }
     }
@@ -47820,7 +47831,7 @@
     "search_video": {
      "show_period": {
       "ads": 131,
-      "beauty": 29,
+      "beauty": 28,
       "image": 0,
       "record": "survivors",
       "text": 131,
@@ -48535,9 +48546,9 @@
     },
     "search_video": {
      "show_period": {
-      "ads": 157,
+      "ads": 158,
       "beauty": 20,
-      "image": 55,
+      "image": 56,
       "record": "survivors",
       "text": 70,
       "video": 32
@@ -48545,9 +48556,9 @@
      "campaign_period": {
       "ads": 549,
       "beauty": 39,
-      "image": 108,
+      "image": 107,
       "record": "survivors",
-      "text": 393,
+      "text": 394,
       "video": 48
      }
     }
@@ -48962,11 +48973,11 @@
       "video": 1
      },
      "campaign_period": {
-      "ads": 1912,
+      "ads": 1913,
       "beauty": 398,
       "image": 239,
       "record": "complete",
-      "text": 1603,
+      "text": 1604,
       "video": 70
      }
     }
@@ -49184,11 +49195,11 @@
       "video": 9
      },
      "campaign_period": {
-      "ads": 1193,
+      "ads": 1194,
       "beauty": 207,
       "image": 296,
       "record": "complete",
-      "text": 841,
+      "text": 842,
       "video": 56
      }
     }
@@ -49264,9 +49275,9 @@
     }
    },
    "campaigns": {
-    "entries": 9,
+    "entries": 11,
     "by_line": {
-     "collection": 5,
+     "collection": 7,
      "other": 4
     }
    },
@@ -49277,21 +49288,21 @@
     },
     "search_video": {
      "show_period": {
-      "ads": 323,
+      "ads": 325,
       "beauty": 54,
       "image": 0,
       "record": "complete",
-      "text": 320,
+      "text": 322,
       "video": 3
      },
      "campaign_period": {
-      "ads": 57,
-      "beauty": 9,
-      "image": 36,
+      "ads": 97,
+      "beauty": 37,
+      "image": 38,
       "open": true,
       "record": "complete",
-      "text": 8,
-      "video": 13
+      "text": 40,
+      "video": 19
      }
     }
    },
@@ -51689,17 +51700,17 @@
    "category": "rtw",
    "show": {
     "heat": -0.0382,
-    "heat_z": -1.023,
+    "heat_z": -1.055,
     "surprise": -0.3128,
     "lasting": 0.1196,
-    "lasting_z": 1.002,
+    "lasting_z": 1.036,
     "momentum": 0.1976,
     "press": 1.6553,
-    "press_z": 0.25,
+    "press_z": 0.179,
     "tone": 0.9374,
-    "tone_z": 1.773,
+    "tone_z": 1.781,
     "heat_percentile": 0,
-    "lasting_percentile": 93
+    "lasting_percentile": 94
    },
    "scene": {
     "appointments": 0,
@@ -51732,7 +51743,7 @@
       "value": 0.2434,
       "n": 8,
       "peers": 26,
-      "percentile": 70
+      "percentile": 67
      },
      "product": {
       "value": 0.3434,
@@ -51741,13 +51752,13 @@
       "percentile": 84
      },
      "value": 0.3101,
-     "percentile": 79
+     "percentile": 78
     },
     "movement": {
      "image": {
       "value": 0.305,
       "n": 5,
-      "percentile": 56
+      "percentile": 53
      },
      "product": {
       "value": 0.3516,
@@ -51755,7 +51766,7 @@
       "percentile": 46
      },
      "value": 0.3393,
-     "percentile": 49
+     "percentile": 48
     },
     "previous": "2021-09-25",
     "while_attention": {
@@ -51965,16 +51976,16 @@
    "category": "rtw",
    "show": {
     "heat": 1.2786,
-    "heat_z": 1.266,
+    "heat_z": 1.298,
     "surprise": 1.0281,
     "lasting": 0.1773,
-    "lasting_z": 0.675,
+    "lasting_z": 0.689,
     "momentum": -0.1503,
     "press": 3.1714,
-    "press_z": 1.545,
+    "press_z": 1.549,
     "tone": -1.0838,
-    "tone_z": -1.674,
-    "heat_percentile": 87,
+    "tone_z": -1.676,
+    "heat_percentile": 88,
     "lasting_percentile": 84
    },
    "scene": {
@@ -52007,16 +52018,16 @@
       "value": 0.3119,
       "n": 7,
       "peers": 24,
-      "percentile": 90
+      "percentile": 91
      },
      "product": {
       "value": 0.2496,
       "n": 8,
       "peers": 25,
-      "percentile": 55
+      "percentile": 57
      },
      "value": 0.2787,
-     "percentile": 71
+     "percentile": 73
     },
     "movement": {
      "image": {
@@ -52057,10 +52068,10 @@
        "value": 0.2548,
        "n": 6,
        "peers": 20,
-       "percentile": 56
+       "percentile": 59
       },
       "value": 0.2959,
-      "percentile": 74
+      "percentile": 75
      },
      "movement": {
       "image": {
@@ -52213,13 +52224,13 @@
       "value": 0.2143,
       "peers": 21,
       "told_apart": 18,
-      "percentile": 72
+      "percentile": 74
      },
      "movement": {
       "value": 0.2447,
       "previous": "2022-02-26",
       "told_apart": true,
-      "percentile": 83
+      "percentile": 84
      },
      "own_runway": {},
      "recognisable": {}
@@ -52298,7 +52309,7 @@
      "product": {
       "value": 0.4137,
       "n": 6,
-      "percentile": 82
+      "percentile": 83
      },
      "value": 0.4114,
      "percentile": 85
@@ -54066,22 +54077,22 @@
     "mix_shift": 0.417,
     "distinctness": {
      "image": {
-      "value": 0.2522,
+      "value": 0.241,
       "n": 4,
-      "peers": 10,
-      "percentile": 43
+      "peers": 12,
+      "percentile": 44
      },
-     "value": 0.2522,
-     "percentile": 43
+     "value": 0.241,
+     "percentile": 44
     },
     "movement": {
      "image": {
       "value": 0.3618,
       "n": 4,
-      "percentile": 83
+      "percentile": 71
      },
      "value": 0.3618,
-     "percentile": 83
+     "percentile": 71
     },
     "previous": "2026-02-28",
     "while_attention": {
@@ -54099,22 +54110,22 @@
      },
      "distinctness": {
       "image": {
-       "value": 0.2522,
+       "value": 0.241,
        "n": 4,
-       "peers": 10,
-       "percentile": 43
+       "peers": 12,
+       "percentile": 44
       },
-      "value": 0.2522,
-      "percentile": 43
+      "value": 0.241,
+      "percentile": 44
      },
      "movement": {
       "image": {
        "value": 0.3598,
        "n": 3,
-       "percentile": 83
+       "percentile": 71
       },
       "value": 0.3598,
-      "percentile": 83
+      "percentile": 71
      }
     }
    },
@@ -54137,12 +54148,12 @@
       "video": 33
      },
      "campaign_period": {
-      "ads": 118,
-      "beauty": 68,
-      "image": 55,
+      "ads": 130,
+      "beauty": 78,
+      "image": 59,
       "open": true,
       "record": "complete",
-      "text": 30,
+      "text": 38,
       "video": 33
      }
     }
@@ -55690,17 +55701,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.6367,
-    "heat_z": 0.101,
+    "heat_z": 0.122,
     "surprise": 0.0458,
     "lasting": 0.0318,
-    "lasting_z": 0.192,
+    "lasting_z": 0.199,
     "momentum": -0.0286,
     "press": 2.012,
-    "press_z": 0.065,
+    "press_z": 0.05,
     "tone": 0.7254,
-    "tone_z": 0.951,
-    "heat_percentile": 61,
-    "lasting_percentile": 65
+    "tone_z": 0.979,
+    "heat_percentile": 62,
+    "lasting_percentile": 66
    },
    "scene": {
     "appointments": 0,
@@ -60939,17 +60950,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.0599,
-    "heat_z": -0.798,
+    "heat_z": -0.827,
     "surprise": -0.7211,
     "lasting": -0.0346,
-    "lasting_z": -0.386,
+    "lasting_z": -0.347,
     "momentum": 0.33,
     "press": 1.742,
-    "press_z": 0.38,
+    "press_z": 0.305,
     "tone": 0.0176,
-    "tone_z": 0.701,
+    "tone_z": 0.694,
     "heat_percentile": 13,
-    "lasting_percentile": 37
+    "lasting_percentile": 39
    },
    "scene": {
     "appointments": 0,
@@ -61066,17 +61077,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.703,
-    "heat_z": 0.221,
+    "heat_z": 0.244,
     "surprise": -0.0265,
     "lasting": -0.0988,
     "lasting_z": -0.242,
     "momentum": -0.0131,
     "press": 2.3096,
-    "press_z": 0.445,
+    "press_z": 0.435,
     "tone": -0.1912,
-    "tone_z": -0.379,
-    "heat_percentile": 71,
-    "lasting_percentile": 26
+    "tone_z": -0.366,
+    "heat_percentile": 72,
+    "lasting_percentile": 25
    },
    "scene": {
     "appointments": 0,
@@ -62636,7 +62647,7 @@
      },
      "campaign_period": {
       "ads": 500,
-      "beauty": 4,
+      "beauty": 3,
       "image": 192,
       "record": "complete",
       "text": 259,
@@ -63064,16 +63075,16 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
-     "collection": 1,
+     "collection": 2,
      "other": 1
     }
    },
    "advertising": {
     "paid_social": {
      "show_period": 221,
-     "campaign_period": 0
+     "campaign_period": 7
     },
     "search_video": {
      "show_period": {
@@ -63085,13 +63096,13 @@
       "video": 1
      },
      "campaign_period": {
-      "ads": 39,
+      "ads": 46,
       "beauty": 0,
-      "image": 12,
+      "image": 18,
       "open": true,
       "record": "complete",
       "text": 23,
-      "video": 4
+      "video": 5
      }
     }
    },
@@ -65804,16 +65815,16 @@
    "category": "rtw",
    "show": {
     "heat": 0.7746,
-    "heat_z": 0.351,
+    "heat_z": 0.375,
     "surprise": 0.4823,
     "lasting": -0.1289,
-    "lasting_z": -0.342,
+    "lasting_z": -0.343,
     "momentum": -0.0268,
     "press": 3.318,
-    "press_z": 1.733,
+    "press_z": 1.738,
     "tone": -0.9625,
     "tone_z": -1.498,
-    "heat_percentile": 74,
+    "heat_percentile": 75,
     "lasting_percentile": 16
    },
    "scene": {
@@ -65847,16 +65858,16 @@
       "value": 0.2292,
       "n": 5,
       "peers": 24,
-      "percentile": 38
+      "percentile": 41
      },
      "product": {
       "value": 0.215,
       "n": 3,
       "peers": 25,
-      "percentile": 25
+      "percentile": 29
      },
      "value": 0.2239,
-     "percentile": 33
+     "percentile": 36
     },
     "movement": {},
     "previous": "2021-02-27",
@@ -66013,13 +66024,13 @@
       "value": 0.151,
       "peers": 21,
       "told_apart": 16,
-      "percentile": 28
+      "percentile": 26
      },
      "movement": {
       "value": 0.1313,
       "previous": "2020-02-22",
       "told_apart": true,
-      "percentile": 78
+      "percentile": 74
      },
      "own_runway": {},
      "recognisable": {}
@@ -66270,7 +66281,7 @@
       "value": 0.0417,
       "previous": "2022-09-24",
       "told_apart": false,
-      "percentile": 42
+      "percentile": 47
      },
      "own_runway": {},
      "recognisable": {}
@@ -66698,7 +66709,7 @@
      },
      "campaign_period": {
       "ads": 138,
-      "beauty": 23,
+      "beauty": 18,
       "image": 0,
       "record": "survivors",
       "text": 138,
@@ -67084,7 +67095,7 @@
      },
      "campaign_period": {
       "ads": 133,
-      "beauty": 52,
+      "beauty": 51,
       "image": 0,
       "record": "survivors",
       "text": 132,
@@ -67238,7 +67249,7 @@
      },
      "campaign_period": {
       "ads": 903,
-      "beauty": 114,
+      "beauty": 113,
       "image": 384,
       "record": "complete",
       "text": 448,
@@ -67497,7 +67508,7 @@
      },
      "campaign_period": {
       "ads": 604,
-      "beauty": 106,
+      "beauty": 103,
       "image": 195,
       "record": "complete",
       "text": 356,
@@ -67703,20 +67714,20 @@
     "search_video": {
      "show_period": {
       "ads": 182,
-      "beauty": 20,
+      "beauty": 21,
       "image": 30,
       "record": "complete",
       "text": 141,
       "video": 11
      },
      "campaign_period": {
-      "ads": 179,
+      "ads": 191,
       "beauty": 24,
-      "image": 36,
+      "image": 37,
       "open": true,
       "record": "complete",
-      "text": 132,
-      "video": 11
+      "text": 142,
+      "video": 12
      }
     }
    },
@@ -68032,9 +68043,9 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 6,
     "by_line": {
-     "beauty": 1,
+     "beauty": 2,
      "collection": 4
     }
    },
@@ -68130,10 +68141,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
      "accessories": 1,
-     "beauty": 1,
+     "beauty": 2,
      "collection": 1
     }
    },
@@ -68513,9 +68524,9 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
-     "beauty": 1,
+     "beauty": 2,
      "collection": 2
     }
    },
@@ -69862,8 +69873,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "capsule": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -70845,16 +70858,16 @@
    "category": "rtw",
    "show": {
     "heat": 0.5279,
-    "heat_z": 0.277,
+    "heat_z": 0.259,
     "surprise": 0.1266,
     "lasting": 0.1169,
-    "lasting_z": 0.978,
+    "lasting_z": 1.011,
     "momentum": 0.1779,
     "press": 0.8327,
-    "press_z": -0.991,
+    "press_z": -1.013,
     "tone": -1.2463,
-    "tone_z": -0.772,
-    "heat_percentile": 77,
+    "tone_z": -0.799,
+    "heat_percentile": 74,
     "lasting_percentile": 90
    },
    "scene": {
@@ -70960,9 +70973,9 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
-     "beauty": 1,
+     "beauty": 2,
      "collection": 1,
      "other": 1
     }
@@ -71129,17 +71142,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.5987,
-    "heat_z": 0.032,
+    "heat_z": 0.053,
     "surprise": 0.1877,
     "lasting": 0.0274,
-    "lasting_z": 0.177,
+    "lasting_z": 0.184,
     "momentum": -0.0387,
     "press": 1.6074,
-    "press_z": -0.452,
+    "press_z": -0.473,
     "tone": -0.736,
-    "tone_z": -1.169,
-    "heat_percentile": 55,
-    "lasting_percentile": 61
+    "tone_z": -1.166,
+    "heat_percentile": 56,
+    "lasting_percentile": 62
    },
    "scene": {
     "appointments": 0,
@@ -71177,10 +71190,10 @@
       "value": 0.2115,
       "n": 9,
       "peers": 25,
-      "percentile": 20
+      "percentile": 24
      },
      "value": 0.207,
-     "percentile": 12
+     "percentile": 14
     },
     "movement": {
      "image": {
@@ -71221,16 +71234,16 @@
        "value": 0.2059,
        "n": 8,
        "peers": 20,
-       "percentile": 19
+       "percentile": 18
       },
       "value": 0.1992,
-      "percentile": 14
+      "percentile": 13
      },
      "movement": {
       "image": {
        "value": 0.3249,
        "n": 3,
-       "percentile": 47
+       "percentile": 50
       },
       "product": {
        "value": 0.3226,
@@ -71238,7 +71251,7 @@
        "percentile": 33
       },
       "value": 0.3234,
-      "percentile": 38
+      "percentile": 39
      }
     }
    },
@@ -71515,13 +71528,13 @@
       "value": 0.1349,
       "peers": 21,
       "told_apart": 13,
-      "percentile": 17
+      "percentile": 16
      },
      "movement": {
       "value": 0.0608,
       "previous": "2022-03-06",
       "told_apart": false,
-      "percentile": 44
+      "percentile": 42
      },
      "own_runway": {
       "value": 0.9974,
@@ -71610,10 +71623,10 @@
      "product": {
       "value": 0.2957,
       "n": 7,
-      "percentile": 18
+      "percentile": 22
      },
      "value": 0.2944,
-     "percentile": 28
+     "percentile": 30
     },
     "previous": "2022-10-02",
     "while_attention": {
@@ -72479,9 +72492,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "collection": 1
+     "collection": 1,
+     "other": 1
     }
    },
    "advertising": {
@@ -72905,7 +72919,7 @@
      },
      "campaign_period": {
       "ads": 124,
-      "beauty": 36,
+      "beauty": 37,
       "image": 1,
       "record": "survivors",
       "text": 116,
@@ -73769,10 +73783,17 @@
      "2027-03"
     ],
     "complete": false,
-    "pictures": 0,
-    "by_kind": {},
-    "mix": null,
-    "mix_shift": null,
+    "pictures": 4,
+    "by_kind": {
+     "image": 2,
+     "product": 2
+    },
+    "mix": {
+     "image": 0.5,
+     "product": 0.5,
+     "other": 0.0
+    },
+    "mix_shift": 0.125,
     "distinctness": {},
     "movement": {},
     "previous": "2026-03-06",
@@ -73783,8 +73804,12 @@
       "2026-12",
       "2027-01"
      ],
-     "pictures": 0,
-     "mix": null,
+     "pictures": 4,
+     "mix": {
+      "image": 0.5,
+      "product": 0.5,
+      "other": 0.0
+     },
      "distinctness": {},
      "movement": {}
     }
@@ -75311,11 +75336,11 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 7,
     "by_line": {
      "accessories": 1,
      "beauty": 2,
-     "collection": 3
+     "collection": 4
     }
    },
    "advertising": {
@@ -76208,8 +76233,9 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
+     "accessories": 1,
      "beauty": 1,
      "collection": 1,
      "jewellery_watches": 1,
@@ -76301,11 +76327,11 @@
     }
    },
    "campaigns": {
-    "entries": 8,
+    "entries": 10,
     "by_line": {
      "accessories": 1,
      "beauty": 3,
-     "collection": 4
+     "collection": 6
     }
    },
    "advertising": {
@@ -76393,11 +76419,11 @@
     }
    },
    "campaigns": {
-    "entries": 7,
+    "entries": 8,
     "by_line": {
      "accessories": 1,
      "beauty": 2,
-     "collection": 3,
+     "collection": 4,
      "other": 1
     }
    },
@@ -76537,15 +76563,15 @@
    "category": "rtw",
    "show": {
     "heat": 1.1866,
-    "heat_z": 1.79,
+    "heat_z": 1.787,
     "surprise": 0.768,
     "lasting": -0.2973,
-    "lasting_z": -2.752,
+    "lasting_z": -2.702,
     "momentum": 1.7968,
     "press": 1.2215,
-    "press_z": -0.404,
+    "press_z": -0.449,
     "tone": 0.7386,
-    "tone_z": 1.541,
+    "tone_z": 1.546,
     "heat_percentile": 90,
     "lasting_percentile": 3
    },
@@ -76596,9 +76622,9 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 7,
     "by_line": {
-     "collection": 3,
+     "collection": 4,
      "other": 3
     }
    },
@@ -76639,15 +76665,15 @@
    "category": "rtw",
    "show": {
     "heat": -0.0881,
-    "heat_z": -1.214,
+    "heat_z": -1.205,
     "surprise": -0.5765,
     "lasting": -0.8174,
-    "lasting_z": -2.627,
+    "lasting_z": -2.664,
     "momentum": 0.5433,
     "press": 0.2817,
-    "press_z": -2.145,
+    "press_z": -2.186,
     "tone": -0.3524,
-    "tone_z": -0.613,
+    "tone_z": -0.603,
     "heat_percentile": 6,
     "lasting_percentile": 0
    },
@@ -76804,11 +76830,11 @@
     }
    },
    "campaigns": {
-    "entries": 7,
+    "entries": 8,
     "by_line": {
      "accessories": 1,
      "beauty": 1,
-     "collection": 1,
+     "collection": 2,
      "jewellery_watches": 1,
      "other": 3
     }
@@ -77317,10 +77343,10 @@
     }
    },
    "campaigns": {
-    "entries": 7,
+    "entries": 8,
     "by_line": {
      "accessories": 2,
-     "collection": 4,
+     "collection": 5,
      "other": 1
     }
    },
@@ -78272,7 +78298,7 @@
    "advertising": {
     "paid_social": {
      "show_period": 152,
-     "campaign_period": 0
+     "campaign_period": 11
     },
     "search_video": {
      "show_period": {
@@ -79894,17 +79920,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.0725,
-    "heat_z": -0.769,
+    "heat_z": -0.798,
     "surprise": -0.1629,
     "lasting": -0.0778,
-    "lasting_z": -0.775,
+    "lasting_z": -0.734,
     "momentum": 0.0949,
     "press": 1.3203,
-    "press_z": -0.255,
+    "press_z": -0.306,
     "tone": -2.8828,
-    "tone_z": -2.678,
+    "tone_z": -2.732,
     "heat_percentile": 23,
-    "lasting_percentile": 17
+    "lasting_percentile": 19
    },
    "scene": {
     "appointments": 0,
@@ -80018,17 +80044,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.3958,
-    "heat_z": -0.336,
+    "heat_z": -0.319,
     "surprise": 0.172,
     "lasting": 0.0444,
-    "lasting_z": 0.234,
+    "lasting_z": 0.241,
     "momentum": 0.1114,
     "press": 1.9465,
-    "press_z": -0.019,
+    "press_z": -0.035,
     "tone": -0.4922,
-    "tone_z": -0.816,
-    "heat_percentile": 42,
-    "lasting_percentile": 71
+    "tone_z": -0.808,
+    "heat_percentile": 44,
+    "lasting_percentile": 72
    },
    "scene": {
     "appointments": 0,
@@ -80061,10 +80087,10 @@
       "value": 0.3503,
       "n": 5,
       "peers": 25,
-      "percentile": 85
+      "percentile": 86
      },
      "value": 0.3503,
-     "percentile": 85
+     "percentile": 86
     },
     "movement": {
      "product": {
@@ -80187,10 +80213,10 @@
      "product": {
       "value": 0.3404,
       "n": 5,
-      "percentile": 53
+      "percentile": 56
      },
      "value": 0.3404,
-     "percentile": 53
+     "percentile": 56
     },
     "previous": "2022-10-01",
     "while_attention": {
@@ -80902,7 +80928,7 @@
     "search_video": {
      "show_period": {
       "ads": 134,
-      "beauty": 31,
+      "beauty": 30,
       "image": 1,
       "record": "survivors",
       "text": 133,
@@ -80910,7 +80936,7 @@
      },
      "campaign_period": {
       "ads": 1256,
-      "beauty": 368,
+      "beauty": 366,
       "image": 47,
       "record": "survivors",
       "text": 1209,
@@ -81070,7 +81096,7 @@
      },
      "campaign_period": {
       "ads": 588,
-      "beauty": 196,
+      "beauty": 200,
       "image": 25,
       "record": "survivors",
       "text": 563,
@@ -81281,16 +81307,16 @@
     },
     "search_video": {
      "show_period": {
-      "ads": 108,
-      "beauty": 8,
+      "ads": 109,
+      "beauty": 9,
       "image": 53,
       "record": "partly survivors",
-      "text": 55,
+      "text": 56,
       "video": 0
      },
      "campaign_period": {
       "ads": 388,
-      "beauty": 102,
+      "beauty": 103,
       "image": 61,
       "record": "complete",
       "text": 303,
@@ -81387,18 +81413,18 @@
     "search_video": {
      "show_period": {
       "ads": 145,
-      "beauty": 47,
+      "beauty": 48,
       "image": 2,
       "record": "complete",
       "text": 131,
       "video": 12
      },
      "campaign_period": {
-      "ads": 603,
-      "beauty": 173,
+      "ads": 609,
+      "beauty": 178,
       "image": 106,
       "record": "complete",
-      "text": 485,
+      "text": 491,
       "video": 12
      }
     }
@@ -81494,7 +81520,7 @@
     "search_video": {
      "show_period": {
       "ads": 105,
-      "beauty": 9,
+      "beauty": 10,
       "image": 12,
       "record": "complete",
       "text": 90,
@@ -83505,16 +83531,16 @@
    "category": "rtw",
    "show": {
     "heat": 1.5122,
-    "heat_z": 2.538,
+    "heat_z": 2.543,
     "surprise": 1.2402,
     "lasting": 0.0648,
-    "lasting_z": 0.509,
+    "lasting_z": 0.544,
     "momentum": 0.2212,
     "press": 2.7229,
-    "press_z": 1.859,
+    "press_z": 1.726,
     "tone": -1.7737,
-    "tone_z": -1.386,
-    "heat_percentile": 93,
+    "tone_z": -1.422,
+    "heat_percentile": 94,
     "lasting_percentile": 77
    },
    "scene": {
@@ -83623,15 +83649,15 @@
    "category": "rtw",
    "show": {
     "heat": -0.3507,
-    "heat_z": -1.69,
+    "heat_z": -1.686,
     "surprise": -0.7112,
     "lasting": -0.7666,
-    "lasting_z": -2.458,
+    "lasting_z": -2.493,
     "momentum": -0.1239,
     "press": 2.5808,
-    "press_z": 0.791,
+    "press_z": 0.785,
     "tone": 0.6048,
-    "tone_z": 0.776,
+    "tone_z": 0.802,
     "heat_percentile": 0,
     "lasting_percentile": 3
    },
@@ -83674,10 +83700,10 @@
      "image": {
       "value": 0.3051,
       "n": 3,
-      "percentile": 44
+      "percentile": 42
      },
      "value": 0.3051,
-     "percentile": 44
+     "percentile": 42
     },
     "previous": "2022-03-04",
     "while_attention": {
@@ -84167,7 +84193,7 @@
      },
      "campaign_period": {
       "ads": 19,
-      "beauty": 8,
+      "beauty": 5,
       "image": 0,
       "record": "survivors",
       "text": 19,
@@ -85022,7 +85048,7 @@
      },
      "campaign_period": {
       "ads": 13,
-      "beauty": 2,
+      "beauty": 1,
       "image": 8,
       "record": "survivors",
       "text": 5,
@@ -85786,12 +85812,12 @@
     "mix_shift": 0.125,
     "distinctness": {
      "image": {
-      "value": 0.182,
+      "value": 0.1728,
       "n": 4,
-      "peers": 10,
+      "peers": 12,
       "percentile": 0
      },
-     "value": 0.182,
+     "value": 0.1728,
      "percentile": 0
     },
     "movement": {
@@ -85819,12 +85845,12 @@
      },
      "distinctness": {
       "image": {
-       "value": 0.182,
+       "value": 0.1728,
        "n": 4,
-       "peers": 10,
+       "peers": 12,
        "percentile": 0
       },
-      "value": 0.182,
+      "value": 0.1728,
       "percentile": 0
      },
      "movement": {
@@ -87343,15 +87369,15 @@
    "category": "rtw",
    "show": {
     "heat": 1.6216,
-    "heat_z": 2.789,
+    "heat_z": 2.797,
     "surprise": 0.0404,
     "lasting": 0.3434,
-    "lasting_z": 3.017,
+    "lasting_z": 3.042,
     "momentum": -0.4739,
     "press": 1.6093,
-    "press_z": 0.18,
+    "press_z": 0.113,
     "tone": -0.1417,
-    "tone_z": 0.515,
+    "tone_z": 0.506,
     "heat_percentile": 97,
     "lasting_percentile": 100
    },
@@ -87385,7 +87411,7 @@
       "value": 0.2386,
       "n": 7,
       "peers": 24,
-      "percentile": 50
+      "percentile": 48
      },
      "product": {
       "value": 0.2305,
@@ -87394,13 +87420,13 @@
       "percentile": 32
      },
      "value": 0.2337,
-     "percentile": 39
+     "percentile": 38
     },
     "movement": {
      "image": {
       "value": 0.3679,
       "n": 7,
-      "percentile": 75
+      "percentile": 76
      },
      "product": {
       "value": 0.4441,
@@ -87408,7 +87434,7 @@
       "percentile": 100
      },
      "value": 0.3956,
-     "percentile": 84
+     "percentile": 85
     },
     "previous": "2019-09-26",
     "while_attention": {
@@ -87619,17 +87645,17 @@
    "category": "rtw",
    "show": {
     "heat": 2.1542,
-    "heat_z": 2.854,
+    "heat_z": 2.901,
     "surprise": 0.5629,
     "lasting": 0.0113,
-    "lasting_z": 0.124,
+    "lasting_z": 0.129,
     "momentum": 0.5407,
     "press": 2.3055,
-    "press_z": 0.44,
+    "press_z": 0.429,
     "tone": -0.8036,
-    "tone_z": -1.267,
+    "tone_z": -1.265,
     "heat_percentile": 97,
-    "lasting_percentile": 52
+    "lasting_percentile": 53
    },
    "scene": {
     "appointments": 0,
@@ -90174,17 +90200,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.3944,
-    "heat_z": -0.029,
+    "heat_z": -0.051,
     "surprise": -0.2542,
     "lasting": -0.0634,
-    "lasting_z": -0.646,
+    "lasting_z": -0.605,
     "momentum": 0.2293,
     "press": 2.4413,
-    "press_z": 1.435,
+    "press_z": 1.318,
     "tone": -0.536,
-    "tone_z": 0.056,
-    "heat_percentile": 67,
-    "lasting_percentile": 20
+    "tone_z": 0.04,
+    "heat_percentile": 65,
+    "lasting_percentile": 23
    },
    "scene": {
     "appointments": 0,
@@ -90217,7 +90243,7 @@
       "value": 0.2061,
       "n": 9,
       "peers": 26,
-      "percentile": 35
+      "percentile": 33
      },
      "product": {
       "value": 0.2284,
@@ -90226,7 +90252,7 @@
       "percentile": 26
      },
      "value": 0.2159,
-     "percentile": 31
+     "percentile": 30
     },
     "movement": {
      "image": {
@@ -90449,17 +90475,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.6044,
-    "heat_z": 0.042,
+    "heat_z": 0.063,
     "surprise": -0.0246,
     "lasting": -0.0228,
-    "lasting_z": 0.011,
+    "lasting_z": 0.014,
     "momentum": -0.028,
     "press": 2.7665,
-    "press_z": 1.028,
+    "press_z": 1.025,
     "tone": -0.3384,
-    "tone_z": -0.592,
-    "heat_percentile": 58,
-    "lasting_percentile": 45
+    "tone_z": -0.582,
+    "heat_percentile": 59,
+    "lasting_percentile": 47
    },
    "scene": {
     "appointments": 0,
@@ -90491,22 +90517,22 @@
       "value": 0.241,
       "n": 5,
       "peers": 24,
-      "percentile": 52
+      "percentile": 55
      },
      "product": {
       "value": 0.221,
       "n": 7,
       "peers": 25,
-      "percentile": 35
+      "percentile": 38
      },
      "value": 0.2293,
-     "percentile": 42
+     "percentile": 45
     },
     "movement": {
      "image": {
       "value": 0.3166,
       "n": 5,
-      "percentile": 50
+      "percentile": 47
      },
      "product": {
       "value": 0.2854,
@@ -90514,7 +90540,7 @@
       "percentile": 8
      },
      "value": 0.2984,
-     "percentile": 26
+     "percentile": 24
     },
     "previous": "2022-02-26",
     "while_attention": {
@@ -90535,22 +90561,22 @@
        "value": 0.2834,
        "n": 4,
        "peers": 21,
-       "percentile": 74
+       "percentile": 75
       },
       "product": {
        "value": 0.2671,
        "n": 4,
        "peers": 20,
-       "percentile": 69
+       "percentile": 71
       },
       "value": 0.2752,
-      "percentile": 72
+      "percentile": 73
      },
      "movement": {
       "image": {
        "value": 0.3226,
        "n": 4,
-       "percentile": 40
+       "percentile": 44
       },
       "product": {
        "value": 0.3422,
@@ -90558,7 +90584,7 @@
        "percentile": 44
       },
       "value": 0.3324,
-      "percentile": 42
+      "percentile": 44
      }
     }
    },
@@ -90701,13 +90727,13 @@
       "value": 0.1407,
       "peers": 21,
       "told_apart": 16,
-      "percentile": 22
+      "percentile": 21
      },
      "movement": {
       "value": 0.0843,
       "previous": "2022-02-26",
       "told_apart": false,
-      "percentile": 50
+      "percentile": 47
      },
      "own_runway": {},
      "recognisable": {}
@@ -90950,7 +90976,7 @@
       "value": 0.0399,
       "previous": "2022-09-24",
       "told_apart": false,
-      "percentile": 37
+      "percentile": 42
      },
      "own_runway": {},
      "recognisable": {}
@@ -92933,12 +92959,12 @@
     "mix_shift": 0.312,
     "distinctness": {
      "product": {
-      "value": 0.2438,
+      "value": 0.2357,
       "n": 6,
       "peers": 10,
       "percentile": 11
      },
-     "value": 0.2438,
+     "value": 0.2357,
      "percentile": 11
     },
     "movement": {
@@ -92966,12 +92992,12 @@
      },
      "distinctness": {
       "product": {
-       "value": 0.2438,
+       "value": 0.2357,
        "n": 6,
        "peers": 10,
        "percentile": 11
       },
-      "value": 0.2438,
+      "value": 0.2357,
       "percentile": 11
      },
      "movement": {
@@ -93006,9 +93032,9 @@
       "video": 5
      },
      "campaign_period": {
-      "ads": 10,
+      "ads": 11,
       "beauty": 1,
-      "image": 6,
+      "image": 7,
       "open": true,
       "record": "complete",
       "text": 2,
@@ -93204,10 +93230,10 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
      "accessories": 1,
-     "collection": 2,
+     "collection": 3,
      "other": 1
     }
    },
@@ -93386,9 +93412,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "collection": 1
+     "collection": 2
     }
    },
    "advertising": {
@@ -94348,9 +94374,9 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
-     "collection": 2,
+     "collection": 3,
      "other": 1
     }
    },
@@ -95575,8 +95601,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "collection": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -95871,17 +95899,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.0959,
-    "heat_z": -0.715,
+    "heat_z": -0.744,
     "surprise": -0.6963,
     "lasting": 0.033,
-    "lasting_z": 0.222,
+    "lasting_z": 0.259,
     "momentum": -0.1221,
     "press": 1.349,
-    "press_z": -0.212,
+    "press_z": -0.265,
     "tone": -2.1991,
-    "tone_z": -1.882,
-    "heat_percentile": 30,
-    "lasting_percentile": 67
+    "tone_z": -1.924,
+    "heat_percentile": 29,
+    "lasting_percentile": 68
    },
    "scene": {
     "appointments": 0,
@@ -95914,7 +95942,7 @@
       "value": 0.2343,
       "n": 4,
       "peers": 26,
-      "percentile": 45
+      "percentile": 43
      },
      "product": {
       "value": 0.2719,
@@ -95923,13 +95951,13 @@
       "percentile": 58
      },
      "value": 0.2531,
-     "percentile": 52
+     "percentile": 50
     },
     "movement": {
      "image": {
       "value": 0.2662,
       "n": 4,
-      "percentile": 19
+      "percentile": 18
      },
      "product": {
       "value": 0.1826,
@@ -95937,7 +95965,7 @@
       "percentile": 0
      },
      "value": 0.2304,
-     "percentile": 11
+     "percentile": 10
     },
     "previous": "2021-10-03",
     "while_attention": {
@@ -96257,17 +96285,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.3029,
-    "heat_z": -0.505,
+    "heat_z": -0.489,
     "surprise": -0.4313,
     "lasting": 0.0143,
-    "lasting_z": 0.134,
+    "lasting_z": 0.14,
     "momentum": -0.0225,
     "press": 2.1464,
-    "press_z": 0.237,
+    "press_z": 0.224,
     "tone": 0.6942,
-    "tone_z": 0.906,
-    "heat_percentile": 35,
-    "lasting_percentile": 55
+    "tone_z": 0.933,
+    "heat_percentile": 38,
+    "lasting_percentile": 56
    },
    "scene": {
     "appointments": 0,
@@ -96308,10 +96336,10 @@
      "image": {
       "value": 0.2914,
       "n": 4,
-      "percentile": 22
+      "percentile": 16
      },
      "value": 0.2914,
-     "percentile": 22
+     "percentile": 16
     },
     "previous": "2022-03-05",
     "while_attention": {
@@ -96332,10 +96360,10 @@
        "value": 0.298,
        "n": 3,
        "peers": 21,
-       "percentile": 79
+       "percentile": 80
       },
       "value": 0.298,
-      "percentile": 79
+      "percentile": 80
      },
      "movement": {}
     }
@@ -96599,13 +96627,13 @@
       "value": 0.1869,
       "peers": 21,
       "told_apart": 17,
-      "percentile": 56
+      "percentile": 58
      },
      "movement": {
       "value": 0.13,
       "previous": "2022-03-05",
       "told_apart": true,
-      "percentile": 72
+      "percentile": 68
      },
      "own_runway": {
       "value": 0.8459,
@@ -96757,7 +96785,7 @@
      },
      "campaign_period": {
       "ads": 25,
-      "beauty": 5,
+      "beauty": 4,
       "image": 0,
       "record": "survivors",
       "text": 25,
@@ -97415,10 +97443,10 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
      "capsule": 1,
-     "collection": 3
+     "collection": 4
     }
    },
    "advertising": {
@@ -97437,7 +97465,7 @@
      },
      "campaign_period": {
       "ads": 13,
-      "beauty": 2,
+      "beauty": 1,
       "image": 1,
       "record": "complete",
       "text": 12,
@@ -97627,19 +97655,19 @@
     "mix_shift": 0.304,
     "distinctness": {
      "image": {
-      "value": 0.3293,
+      "value": 0.3281,
       "n": 3,
-      "peers": 10,
-      "percentile": 86
+      "peers": 12,
+      "percentile": 89
      },
      "product": {
-      "value": 0.549,
+      "value": 0.554,
       "n": 4,
       "peers": 10,
       "percentile": 100
      },
-     "value": 0.4548,
-     "percentile": 94
+     "value": 0.4572,
+     "percentile": 95
     },
     "movement": {
      "image": {
@@ -97671,18 +97699,18 @@
      },
      "distinctness": {
       "image": {
-       "value": 0.3293,
+       "value": 0.3281,
        "n": 3,
-       "peers": 10,
+       "peers": 12,
        "percentile": 100
       },
       "product": {
-       "value": 0.549,
+       "value": 0.554,
        "n": 4,
        "peers": 10,
        "percentile": 100
       },
-      "value": 0.4548,
+      "value": 0.4572,
       "percentile": 100
      },
      "movement": {
@@ -102066,17 +102094,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.3512,
-    "heat_z": -0.129,
+    "heat_z": -0.151,
     "surprise": -0.2126,
     "lasting": -0.0203,
-    "lasting_z": -0.258,
+    "lasting_z": -0.219,
     "momentum": 0.193,
     "press": 1.4119,
-    "press_z": -0.117,
+    "press_z": -0.173,
     "tone": -0.2685,
-    "tone_z": 0.368,
-    "heat_percentile": 53,
-    "lasting_percentile": 40
+    "tone_z": 0.356,
+    "heat_percentile": 52,
+    "lasting_percentile": 42
    },
    "scene": {
     "appointments": 1,
@@ -102109,7 +102137,7 @@
       "value": 0.2738,
       "n": 6,
       "peers": 26,
-      "percentile": 85
+      "percentile": 81
      },
      "product": {
       "value": 0.3472,
@@ -102118,7 +102146,7 @@
       "percentile": 89
      },
      "value": 0.3133,
-     "percentile": 87
+     "percentile": 85
     },
     "movement": {
      "product": {
@@ -102335,17 +102363,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.8159,
-    "heat_z": 0.426,
+    "heat_z": 0.451,
     "surprise": 0.2673,
     "lasting": -0.0889,
-    "lasting_z": -0.209,
+    "lasting_z": -0.208,
     "momentum": 0.1397,
     "press": 1.8737,
-    "press_z": -0.112,
+    "press_z": -0.129,
     "tone": 0.5557,
-    "tone_z": 0.705,
-    "heat_percentile": 77,
-    "lasting_percentile": 29
+    "tone_z": 0.73,
+    "heat_percentile": 78,
+    "lasting_percentile": 28
    },
    "scene": {
     "appointments": 2,
@@ -102378,10 +102406,10 @@
       "value": 0.3039,
       "n": 3,
       "peers": 25,
-      "percentile": 70
+      "percentile": 71
      },
      "value": 0.3039,
-     "percentile": 70
+     "percentile": 71
     },
     "movement": {
      "product": {
@@ -103421,7 +103449,7 @@
     "search_video": {
      "show_period": {
       "ads": 395,
-      "beauty": 153,
+      "beauty": 120,
       "image": 0,
       "record": "survivors",
       "text": 395,
@@ -103429,7 +103457,7 @@
      },
      "campaign_period": {
       "ads": 34,
-      "beauty": 23,
+      "beauty": 21,
       "image": 0,
       "record": "survivors",
       "text": 34,
@@ -103834,7 +103862,7 @@
      },
      "campaign_period": {
       "ads": 131,
-      "beauty": 34,
+      "beauty": 30,
       "image": 35,
       "record": "survivors",
       "text": 91,
@@ -104507,7 +104535,7 @@
     "search_video": {
      "show_period": {
       "ads": 43,
-      "beauty": 21,
+      "beauty": 22,
       "image": 7,
       "record": "complete",
       "text": 36,
@@ -104828,35 +104856,35 @@
      "2027-03"
     ],
     "complete": false,
-    "pictures": 6,
+    "pictures": 8,
     "by_kind": {
-     "product": 5,
+     "product": 7,
      "image": 1
     },
     "mix": {
-     "image": 0.167,
-     "product": 0.833,
+     "image": 0.125,
+     "product": 0.875,
      "other": 0.0
     },
-    "mix_shift": 0.119,
+    "mix_shift": 0.161,
     "distinctness": {
      "product": {
-      "value": 0.2696,
-      "n": 5,
+      "value": 0.2872,
+      "n": 7,
       "peers": 10,
-      "percentile": 33
+      "percentile": 44
      },
-     "value": 0.2696,
-     "percentile": 33
+     "value": 0.2872,
+     "percentile": 44
     },
     "movement": {
      "product": {
-      "value": 0.3402,
-      "n": 5,
-      "percentile": 44
+      "value": 0.3449,
+      "n": 7,
+      "percentile": 56
      },
-     "value": 0.3402,
-     "percentile": 44
+     "value": 0.3449,
+     "percentile": 56
     },
     "previous": "2026-03-06",
     "while_attention": {
@@ -104866,30 +104894,30 @@
       "2026-12",
       "2027-01"
      ],
-     "pictures": 6,
+     "pictures": 8,
      "mix": {
-      "image": 0.167,
-      "product": 0.833,
+      "image": 0.125,
+      "product": 0.875,
       "other": 0.0
      },
      "distinctness": {
       "product": {
-       "value": 0.2696,
-       "n": 5,
+       "value": 0.2872,
+       "n": 7,
        "peers": 10,
-       "percentile": 33
+       "percentile": 44
       },
-      "value": 0.2696,
-      "percentile": 33
+      "value": 0.2872,
+      "percentile": 44
      },
      "movement": {
       "product": {
-       "value": 0.3526,
-       "n": 5,
-       "percentile": 50
+       "value": 0.3486,
+       "n": 7,
+       "percentile": 38
       },
-      "value": 0.3526,
-      "percentile": 50
+      "value": 0.3486,
+      "percentile": 38
      }
     }
    },
@@ -104915,12 +104943,12 @@
       "video": 12
      },
      "campaign_period": {
-      "ads": 13,
+      "ads": 15,
       "beauty": 2,
       "image": 10,
       "open": true,
       "record": "complete",
-      "text": 3,
+      "text": 5,
       "video": 0
      }
     }
@@ -106873,9 +106901,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "collection": 1
+     "collection": 1,
+     "other": 1
     }
    },
    "advertising": {
@@ -107151,10 +107180,10 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 8,
     "by_line": {
      "beauty": 1,
-     "collection": 2,
+     "collection": 4,
      "jewellery_watches": 2,
      "other": 1
     }
@@ -107377,10 +107406,11 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 7,
     "by_line": {
      "accessories": 2,
-     "collection": 2,
+     "collection": 3,
+     "jewellery_watches": 1,
      "other": 1
     }
    },
@@ -107421,17 +107451,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.0336,
-    "heat_z": -0.858,
+    "heat_z": -0.888,
     "surprise": -0.1617,
     "lasting": 0.0134,
-    "lasting_z": 0.046,
+    "lasting_z": 0.083,
     "momentum": 0.0918,
     "press": 0.6501,
-    "press_z": -1.266,
+    "press_z": -1.277,
     "tone": -1.0552,
-    "tone_z": -0.549,
-    "heat_percentile": 7,
-    "lasting_percentile": 60
+    "tone_z": -0.573,
+    "heat_percentile": 6,
+    "lasting_percentile": 61
    },
    "scene": {
     "appointments": 1,
@@ -107528,16 +107558,16 @@
    "category": "rtw",
    "show": {
     "heat": 0.2668,
-    "heat_z": -0.57,
+    "heat_z": -0.555,
     "surprise": 0.083,
     "lasting": 0.2707,
-    "lasting_z": 0.985,
+    "lasting_z": 1.004,
     "momentum": 0.0293,
     "press": 0.7941,
-    "press_z": -1.49,
+    "press_z": -1.524,
     "tone": 0.5219,
-    "tone_z": 0.656,
-    "heat_percentile": 32,
+    "tone_z": 0.681,
+    "heat_percentile": 34,
     "lasting_percentile": 94
    },
    "scene": {
@@ -107586,10 +107616,10 @@
      "image": {
       "value": 0.417,
       "n": 3,
-      "percentile": 94
+      "percentile": 95
      },
      "value": 0.417,
-     "percentile": 94
+     "percentile": 95
     },
     "previous": "2022-03-07",
     "while_attention": {
@@ -107610,16 +107640,16 @@
        "value": 0.3098,
        "n": 3,
        "peers": 21,
-       "percentile": 84
+       "percentile": 85
       },
       "product": {
        "value": 0.2134,
        "n": 4,
        "peers": 20,
-       "percentile": 25
+       "percentile": 29
       },
       "value": 0.2547,
-      "percentile": 50
+      "percentile": 53
      },
      "movement": {}
     }
@@ -107877,11 +107907,11 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 7,
     "by_line": {
      "accessories": 1,
      "collection": 2,
-     "other": 3
+     "other": 4
     }
    },
    "advertising": {
@@ -108152,9 +108182,10 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
      "collection": 2,
+     "jewellery_watches": 1,
      "other": 2
     }
    },
@@ -108443,13 +108474,14 @@
     }
    },
    "campaigns": {
-    "entries": 7,
+    "entries": 9,
     "by_line": {
      "accessories": 1,
+     "beauty": 1,
      "capsule": 1,
      "collection": 3,
      "jewellery_watches": 1,
-     "other": 1
+     "other": 2
     }
    },
    "advertising": {
@@ -108468,7 +108500,7 @@
      },
      "campaign_period": {
       "ads": 131,
-      "beauty": 5,
+      "beauty": 4,
       "image": 38,
       "record": "survivors",
       "text": 93,
@@ -108688,7 +108720,7 @@
      },
      "campaign_period": {
       "ads": 268,
-      "beauty": 36,
+      "beauty": 34,
       "image": 3,
       "record": "survivors",
       "text": 264,
@@ -108893,12 +108925,13 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 6,
     "by_line": {
      "accessories": 1,
      "capsule": 1,
      "collection": 2,
-     "jewellery_watches": 1
+     "jewellery_watches": 1,
+     "other": 1
     }
    },
    "advertising": {
@@ -108917,7 +108950,7 @@
      },
      "campaign_period": {
       "ads": 215,
-      "beauty": 98,
+      "beauty": 97,
       "image": 86,
       "record": "survivors",
       "text": 103,
@@ -109459,7 +109492,7 @@
    "advertising": {
     "paid_social": {
      "show_period": 103,
-     "campaign_period": 63
+     "campaign_period": 71
     },
     "search_video": {
      "show_period": {
@@ -109471,12 +109504,12 @@
       "video": 73
      },
      "campaign_period": {
-      "ads": 108,
-      "beauty": 2,
-      "image": 18,
+      "ads": 115,
+      "beauty": 3,
+      "image": 19,
       "open": true,
       "record": "complete",
-      "text": 32,
+      "text": 38,
       "video": 58
      }
     }
@@ -111802,7 +111835,7 @@
      },
      "campaign_period": {
       "ads": 70,
-      "beauty": 8,
+      "beauty": 7,
       "image": 26,
       "record": "complete",
       "text": 40,
@@ -111866,19 +111899,28 @@
      "2027-03"
     ],
     "complete": false,
-    "pictures": 4,
+    "pictures": 8,
     "by_kind": {
-     "product": 1,
-     "image": 2,
-     "other": 1
+     "product": 2,
+     "image": 3,
+     "other": 3
     },
     "mix": {
-     "image": 0.5,
+     "image": 0.375,
      "product": 0.25,
-     "other": 0.25
+     "other": 0.375
     },
     "mix_shift": 0.639,
-    "distinctness": {},
+    "distinctness": {
+     "image": {
+      "value": 0.2168,
+      "n": 3,
+      "peers": 12,
+      "percentile": 22
+     },
+     "value": 0.2168,
+     "percentile": 22
+    },
     "movement": {},
     "previous": "2025-10-04",
     "while_attention": {
@@ -111888,13 +111930,22 @@
       "2026-12",
       "2027-01"
      ],
-     "pictures": 4,
+     "pictures": 8,
      "mix": {
-      "image": 0.5,
+      "image": 0.375,
       "product": 0.25,
-      "other": 0.25
+      "other": 0.375
      },
-     "distinctness": {},
+     "distinctness": {
+      "image": {
+       "value": 0.2168,
+       "n": 3,
+       "peers": 12,
+       "percentile": 22
+      },
+      "value": 0.2168,
+      "percentile": 22
+     },
      "movement": {}
     }
    },
@@ -114002,17 +114053,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.0621,
-    "heat_z": -0.793,
+    "heat_z": -0.822,
     "surprise": -0.4297,
     "lasting": -0.1583,
-    "lasting_z": -1.5,
+    "lasting_z": -1.456,
     "momentum": 0.1329,
     "press": 2.0847,
-    "press_z": 0.897,
+    "press_z": 0.802,
     "tone": -0.512,
-    "tone_z": 0.084,
-    "heat_percentile": 17,
-    "lasting_percentile": 7
+    "tone_z": 0.069,
+    "heat_percentile": 16,
+    "lasting_percentile": 6
    },
    "scene": {
     "appointments": 0,
@@ -114045,10 +114096,10 @@
       "value": 0.2047,
       "n": 10,
       "peers": 26,
-      "percentile": 25
+      "percentile": 24
      },
      "value": 0.2047,
-     "percentile": 25
+     "percentile": 24
     },
     "movement": {
      "image": {
@@ -114137,17 +114188,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.5135,
-    "heat_z": -0.123,
+    "heat_z": -0.103,
     "surprise": 0.0524,
     "lasting": -0.086,
     "lasting_z": -0.199,
     "momentum": 0.0665,
     "press": 2.7149,
-    "press_z": 0.962,
+    "press_z": 0.959,
     "tone": 0.6387,
-    "tone_z": 0.826,
-    "heat_percentile": 48,
-    "lasting_percentile": 32
+    "tone_z": 0.852,
+    "heat_percentile": 50,
+    "lasting_percentile": 31
    },
    "scene": {
     "appointments": 0,
@@ -114180,25 +114231,25 @@
       "value": 0.2372,
       "n": 5,
       "peers": 24,
-      "percentile": 43
+      "percentile": 45
      },
      "product": {
       "value": 0.2027,
       "n": 5,
       "peers": 25,
-      "percentile": 15
+      "percentile": 19
      },
      "value": 0.22,
-     "percentile": 29
+     "percentile": 32
     },
     "movement": {
      "image": {
       "value": 0.2852,
       "n": 5,
-      "percentile": 17
+      "percentile": 11
      },
      "value": 0.2852,
-     "percentile": 17
+     "percentile": 11
     },
     "previous": "2022-02-24",
     "while_attention": {
@@ -114219,7 +114270,7 @@
        "value": 0.2649,
        "n": 4,
        "peers": 21,
-       "percentile": 58
+       "percentile": 60
       },
       "product": {
        "value": 0.2052,
@@ -114228,16 +114279,16 @@
        "percentile": 12
       },
       "value": 0.2317,
-      "percentile": 32
+      "percentile": 33
      },
      "movement": {
       "image": {
        "value": 0.2911,
        "n": 4,
-       "percentile": 20
+       "percentile": 25
       },
       "value": 0.2911,
-      "percentile": 20
+      "percentile": 25
      }
     }
    },
@@ -114348,10 +114399,10 @@
      "product": {
       "value": 0.3143,
       "n": 5,
-      "percentile": 41
+      "percentile": 44
      },
      "value": 0.2936,
-     "percentile": 32
+     "percentile": 33
     },
     "previous": "2022-09-22",
     "while_attention": {
@@ -115414,7 +115465,7 @@
      },
      "campaign_period": {
       "ads": 3353,
-      "beauty": 73,
+      "beauty": 68,
       "image": 1092,
       "record": "complete",
       "text": 1683,
@@ -115485,25 +115536,25 @@
     "mix_shift": 0.227,
     "distinctness": {
      "image": {
-      "value": 0.203,
+      "value": 0.1994,
       "n": 3,
-      "peers": 10,
-      "percentile": 14
+      "peers": 12,
+      "percentile": 11
      },
      "product": {
-      "value": 0.2471,
+      "value": 0.2475,
       "n": 3,
       "peers": 10,
       "percentile": 22
      },
-     "value": 0.225,
-     "percentile": 18
+     "value": 0.2235,
+     "percentile": 16
     },
     "movement": {
      "image": {
       "value": 0.2377,
       "n": 3,
-      "percentile": 17
+      "percentile": 14
      },
      "product": {
       "value": 0.2705,
@@ -115511,7 +115562,7 @@
       "percentile": 33
      },
      "value": 0.2541,
-     "percentile": 25
+     "percentile": 24
     },
     "previous": "2026-02-26",
     "while_attention": {
@@ -115529,28 +115580,28 @@
      },
      "distinctness": {
       "image": {
-       "value": 0.203,
+       "value": 0.1994,
        "n": 3,
-       "peers": 10,
-       "percentile": 14
+       "peers": 12,
+       "percentile": 11
       },
       "product": {
-       "value": 0.2471,
+       "value": 0.2475,
        "n": 3,
        "peers": 10,
        "percentile": 22
       },
-      "value": 0.225,
-      "percentile": 18
+      "value": 0.2235,
+      "percentile": 16
      },
      "movement": {
       "image": {
        "value": 0.247,
        "n": 3,
-       "percentile": 33
+       "percentile": 29
       },
       "value": 0.247,
-      "percentile": 33
+      "percentile": 29
      }
     }
    },
@@ -115566,20 +115617,20 @@
     "search_video": {
      "show_period": {
       "ads": 638,
-      "beauty": 103,
+      "beauty": 102,
       "image": 232,
       "record": "complete",
       "text": 280,
       "video": 126
      },
      "campaign_period": {
-      "ads": 669,
-      "beauty": 73,
-      "image": 264,
+      "ads": 834,
+      "beauty": 80,
+      "image": 281,
       "open": true,
       "record": "complete",
-      "text": 165,
-      "video": 240
+      "text": 293,
+      "video": 260
      }
     }
    },
@@ -117946,17 +117997,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.2576,
-    "heat_z": -0.344,
+    "heat_z": -0.369,
     "surprise": -0.0409,
     "lasting": -0.0149,
-    "lasting_z": -0.209,
+    "lasting_z": -0.17,
     "momentum": -0.1711,
     "press": 2.1489,
-    "press_z": 0.994,
+    "press_z": 0.895,
     "tone": 0.0183,
-    "tone_z": 0.702,
-    "heat_percentile": 43,
-    "lasting_percentile": 43
+    "tone_z": 0.695,
+    "heat_percentile": 42,
+    "lasting_percentile": 45
    },
    "scene": {
     "appointments": 0,
@@ -117997,10 +118048,10 @@
      "image": {
       "value": 0.2819,
       "n": 5,
-      "percentile": 31
+      "percentile": 29
      },
      "value": 0.2819,
-     "percentile": 31
+     "percentile": 29
     },
     "previous": "2021-09-09",
     "while_attention": {
@@ -118189,6 +118240,269 @@
    }
   },
   {
+   "id": "mcqueen:2023:SS:rtw",
+   "house": "mcqueen",
+   "season": "2023 SS",
+   "date": "2022-10-11",
+   "category": "rtw",
+   "show": {
+    "heat": 0.2218,
+    "heat_z": -0.637,
+    "surprise": -0.0733,
+    "lasting": -0.0618,
+    "lasting_z": -0.117,
+    "momentum": 0.1329,
+    "press": 2.347,
+    "press_z": 0.483,
+    "tone": -0.2991,
+    "tone_z": -0.525,
+    "heat_percentile": 25,
+    "lasting_percentile": 34
+   },
+   "scene": {
+    "appointments": 0,
+    "covered": true,
+    "verified": 0
+   },
+   "shop_window": {
+    "months": [
+     "2022-10",
+     "2022-11",
+     "2022-12",
+     "2023-01",
+     "2023-02"
+    ],
+    "complete": true,
+    "pictures": 14,
+    "by_kind": {
+     "image": 11,
+     "product": 3
+    },
+    "mix": {
+     "image": 0.786,
+     "product": 0.214,
+     "other": 0.0
+    },
+    "mix_shift": 0.047,
+    "distinctness": {
+     "image": {
+      "value": 0.2268,
+      "n": 11,
+      "peers": 24,
+      "percentile": 36
+     },
+     "product": {
+      "value": 0.2015,
+      "n": 3,
+      "peers": 25,
+      "percentile": 14
+     },
+     "value": 0.2214,
+     "percentile": 31
+    },
+    "movement": {
+     "image": {
+      "value": 0.3023,
+      "n": 5,
+      "percentile": 32
+     },
+     "value": 0.3023,
+     "percentile": 32
+    },
+    "previous": "2022-03-15",
+    "while_attention": {
+     "months": [
+      "2022-10",
+      "2022-11",
+      "2022-12",
+      "2023-01"
+     ],
+     "pictures": 10,
+     "mix": {
+      "image": 0.7,
+      "product": 0.3,
+      "other": 0.0
+     },
+     "distinctness": {
+      "image": {
+       "value": 0.2192,
+       "n": 7,
+       "peers": 21,
+       "percentile": 25
+      },
+      "product": {
+       "value": 0.2131,
+       "n": 3,
+       "peers": 20,
+       "percentile": 24
+      },
+      "value": 0.2174,
+      "percentile": 25
+     },
+     "movement": {
+      "image": {
+       "value": 0.282,
+       "n": 3,
+       "percentile": 19
+      },
+      "value": 0.282,
+      "percentile": 19
+     }
+    }
+   },
+   "campaigns": {
+    "entries": 8,
+    "by_line": {
+     "accessories": 1,
+     "collection": 7
+    }
+   },
+   "advertising": {
+    "paid_social": {
+     "show_period": 0,
+     "campaign_period": 0
+    },
+    "search_video": {
+     "show_period": {
+      "record": "before the dataset"
+     },
+     "campaign_period": {
+      "record": "before the dataset"
+     }
+    }
+   },
+   "clothes": {
+    "status": "provisional",
+    "runway": null,
+    "shop_window": {
+     "read": 14,
+     "worn": 13,
+     "reach": 0.929,
+     "profile": {
+      "accessories": {
+       "n": 13,
+       "shares": {
+        "shoes": 0.692,
+        "jewellery": 0.692,
+        "bag": 0.308
+       }
+      },
+      "colour_main": {
+       "n": 13,
+       "shares": {
+        "black": 0.538,
+        "pink": 0.154,
+        "green": 0.077
+       }
+      },
+      "colour_second": {
+       "n": 13,
+       "shares": {
+        "white_ivory": 0.385,
+        "black": 0.231,
+        "none": 0.231
+       }
+      },
+      "construction": {
+       "n": 12,
+       "shares": {
+        "tailored": 0.917,
+        "draped": 0.083
+       }
+      },
+      "finishing": {
+       "n": 12,
+       "shares": {
+        "none": 0.5,
+        "beaded": 0.25,
+        "pleated": 0.25
+       }
+      },
+      "formality": {
+       "n": 13,
+       "shares": {
+        "formal_tailored": 0.769,
+        "eveningwear": 0.231
+       }
+      },
+      "garments": {
+       "n": 13,
+       "shares": {
+        "jacket": 0.923,
+        "trousers": 0.538,
+        "dress": 0.385
+       }
+      },
+      "hemline": {
+       "n": 10,
+       "shares": {
+        "ankle_floor": 0.9,
+        "knee": 0.1
+       }
+      },
+      "layers": {
+       "n": 13,
+       "shares": {
+        "two": 0.692,
+        "one": 0.308
+       }
+      },
+      "materials": {
+       "n": 13,
+       "shares": {
+        "plain_woven": 0.615,
+        "leather": 0.308,
+        "satin_silk": 0.231
+       }
+      },
+      "pattern": {
+       "n": 13,
+       "shares": {
+        "plain": 0.538,
+        "graphic": 0.385,
+        "mixed": 0.077
+       }
+      },
+      "silhouette": {
+       "n": 12,
+       "shares": {
+        "fitted": 0.5,
+        "mixed": 0.25,
+        "straight": 0.167
+       }
+      },
+      "skin_shown": {
+       "n": 13,
+       "shares": {
+        "some": 0.692,
+        "covered": 0.308
+       }
+      },
+      "street_couture_axis": {
+       "n": 13,
+       "shares": {
+        "5": 1.0
+       }
+      }
+     },
+     "distinctness": {
+      "value": 0.1849,
+      "peers": 21,
+      "told_apart": 18,
+      "percentile": 53
+     },
+     "movement": {
+      "value": 0.1542,
+      "previous": "2022-03-15",
+      "told_apart": true,
+      "percentile": 79
+     },
+     "own_runway": {},
+     "recognisable": {}
+    }
+   }
+  },
+  {
    "id": "mcqueen:2023:AW:rtw",
    "house": "mcqueen",
    "season": "2023 AW",
@@ -118197,7 +118511,7 @@
    "show": {
     "heat": 1.4283,
     "heat_z": 3.436,
-    "surprise": 1.1332,
+    "surprise": 1.1389,
     "lasting": -0.3283,
     "lasting_z": -1.632,
     "momentum": 0.201,
@@ -118234,7 +118548,7 @@
      "product": 0.211,
      "other": 0.053
     },
-    "mix_shift": 0.096,
+    "mix_shift": 0.053,
     "distinctness": {
      "image": {
       "value": 0.2064,
@@ -118253,14 +118567,19 @@
     },
     "movement": {
      "image": {
-      "value": 0.2896,
-      "n": 5,
+      "value": 0.2777,
+      "n": 11,
       "percentile": 28
      },
-     "value": 0.2896,
-     "percentile": 28
+     "product": {
+      "value": 0.278,
+      "n": 3,
+      "percentile": 17
+     },
+     "value": 0.2778,
+     "percentile": 26
     },
-    "previous": "2022-03-15",
+    "previous": "2022-10-11",
     "while_attention": {
      "months": [
       "2023-03",
@@ -118286,11 +118605,11 @@
      },
      "movement": {
       "image": {
-       "value": 0.2893,
-       "n": 3,
+       "value": 0.2831,
+       "n": 7,
        "percentile": 23
       },
-      "value": 0.2893,
+      "value": 0.2831,
       "percentile": 23
      }
     }
@@ -118574,10 +118893,10 @@
       "percentile": 53
      },
      "movement": {
-      "value": 0.0523,
-      "previous": "2022-03-15",
+      "value": 0.0095,
+      "previous": "2022-10-11",
       "told_apart": false,
-      "percentile": 47
+      "percentile": 26
      },
      "own_runway": {
       "value": 0.9147,
@@ -118604,7 +118923,7 @@
    "show": {
     "heat": 1.6777,
     "heat_z": 3.202,
-    "surprise": 1.2955,
+    "surprise": 1.3069,
     "lasting": -0.0208,
     "lasting_z": -0.344,
     "momentum": -0.4064,
@@ -119014,7 +119333,7 @@
    "show": {
     "heat": 1.0552,
     "heat_z": 1.446,
-    "surprise": 0.5804,
+    "surprise": 0.5973,
     "lasting": -0.0396,
     "lasting_z": -0.393,
     "momentum": -0.0,
@@ -119424,7 +119743,7 @@
    "show": {
     "heat": 0.4747,
     "heat_z": -0.284,
-    "surprise": -0.0388,
+    "surprise": -0.0205,
     "lasting": 0.0808,
     "lasting_z": 0.5,
     "momentum": -0.3176,
@@ -119711,7 +120030,7 @@
    "show": {
     "heat": 1.0816,
     "heat_z": 1.381,
-    "surprise": 0.5706,
+    "surprise": 0.5876,
     "lasting": -0.0419,
     "lasting_z": -0.403,
     "momentum": 0.0087,
@@ -120004,7 +120323,7 @@
    "show": {
     "heat": 1.0308,
     "heat_z": 1.412,
-    "surprise": 0.4862,
+    "surprise": 0.5041,
     "lasting": -0.2785,
     "lasting_z": -1.056,
     "momentum": 0.4021,
@@ -120426,7 +120745,7 @@
    "show": {
     "heat": 0.084,
     "heat_z": -0.356,
-    "surprise": -0.4876,
+    "surprise": -0.4692,
     "lasting": -0.2206,
     "lasting_z": -0.774,
     "momentum": 0.0053,
@@ -120561,11 +120880,11 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 63,
+      "ads": 64,
       "beauty": 9,
       "image": 16,
       "record": "complete",
-      "text": 10,
+      "text": 11,
       "video": 37
      }
     }
@@ -120849,7 +121168,7 @@
    "show": {
     "heat": 0.6287,
     "heat_z": 0.786,
-    "surprise": 0.0828,
+    "surprise": 0.099,
     "lasting": null,
     "lasting_z": null,
     "momentum": -0.047,
@@ -120887,22 +121206,22 @@
     "mix_shift": 0.474,
     "distinctness": {
      "product": {
-      "value": 0.3799,
+      "value": 0.3805,
       "n": 3,
       "peers": 10,
       "percentile": 67
      },
-     "value": 0.3799,
+     "value": 0.3805,
      "percentile": 67
     },
     "movement": {
      "product": {
       "value": 0.341,
       "n": 3,
-      "percentile": 56
+      "percentile": 44
      },
      "value": 0.341,
-     "percentile": 56
+     "percentile": 44
     },
     "previous": "2026-03-08",
     "while_attention": {
@@ -120920,22 +121239,22 @@
      },
      "distinctness": {
       "product": {
-       "value": 0.3799,
+       "value": 0.3805,
        "n": 3,
        "peers": 10,
        "percentile": 67
       },
-      "value": 0.3799,
+      "value": 0.3805,
       "percentile": 67
      },
      "movement": {
       "product": {
        "value": 0.3533,
        "n": 3,
-       "percentile": 62
+       "percentile": 50
       },
       "value": 0.3533,
-      "percentile": 62
+      "percentile": 50
      }
     }
    },
@@ -122241,10 +122560,10 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 7,
     "by_line": {
      "accessories": 1,
-     "collection": 2,
+     "collection": 3,
      "other": 3
     }
    },
@@ -122377,9 +122696,10 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 6,
     "by_line": {
      "accessories": 1,
+     "capsule": 1,
      "collection": 3,
      "other": 1
     }
@@ -122629,10 +122949,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 5,
     "by_line": {
      "beauty": 1,
-     "collection": 2
+     "collection": 4
     }
    },
    "advertising": {
@@ -122911,8 +123231,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 2,
+    "by_line": {
+     "collection": 2
+    }
    },
    "advertising": {
     "paid_social": {
@@ -123076,17 +123398,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.8769,
-    "heat_z": 1.079,
+    "heat_z": 1.069,
     "surprise": 0.2627,
     "lasting": -0.0572,
-    "lasting_z": -0.59,
+    "lasting_z": -0.55,
     "momentum": 0.1704,
     "press": 2.7315,
-    "press_z": 1.872,
+    "press_z": 1.739,
     "tone": -0.2238,
-    "tone_z": 0.42,
-    "heat_percentile": 83,
-    "lasting_percentile": 27
+    "tone_z": 0.409,
+    "heat_percentile": 84,
+    "lasting_percentile": 29
    },
    "scene": {
     "appointments": 1,
@@ -123120,7 +123442,7 @@
       "value": 0.2055,
       "n": 14,
       "peers": 26,
-      "percentile": 30
+      "percentile": 29
      },
      "product": {
       "value": 0.3316,
@@ -123129,13 +123451,13 @@
       "percentile": 79
      },
      "value": 0.2335,
-     "percentile": 41
+     "percentile": 40
     },
     "movement": {
      "image": {
       "value": 0.2768,
       "n": 5,
-      "percentile": 25
+      "percentile": 24
      },
      "product": {
       "value": 0.4324,
@@ -123143,7 +123465,7 @@
       "percentile": 85
      },
      "value": 0.346,
-     "percentile": 52
+     "percentile": 51
     },
     "previous": "2021-10-03",
     "while_attention": {
@@ -123350,17 +123672,17 @@
    "category": "rtw",
    "show": {
     "heat": 1.2491,
-    "heat_z": 1.212,
+    "heat_z": 1.244,
     "surprise": 0.6162,
     "lasting": -0.0224,
-    "lasting_z": 0.012,
+    "lasting_z": 0.016,
     "momentum": -0.1714,
     "press": 2.0285,
-    "press_z": 0.086,
+    "press_z": 0.071,
     "tone": -0.336,
-    "tone_z": -0.589,
+    "tone_z": -0.579,
     "heat_percentile": 84,
-    "lasting_percentile": 48
+    "lasting_percentile": 50
    },
    "scene": {
     "appointments": 0,
@@ -123393,22 +123715,22 @@
       "value": 0.2789,
       "n": 4,
       "peers": 24,
-      "percentile": 81
+      "percentile": 82
      },
      "product": {
       "value": 0.2261,
       "n": 6,
       "peers": 25,
-      "percentile": 40
+      "percentile": 43
      },
      "value": 0.2472,
-     "percentile": 56
+     "percentile": 59
     },
     "movement": {
      "image": {
       "value": 0.2946,
       "n": 4,
-      "percentile": 33
+      "percentile": 26
      },
      "product": {
       "value": 0.3507,
@@ -123416,7 +123738,7 @@
       "percentile": 54
      },
      "value": 0.3226,
-     "percentile": 44
+     "percentile": 40
     },
     "previous": "2022-03-08",
     "while_attention": {
@@ -123437,22 +123759,22 @@
        "value": 0.267,
        "n": 4,
        "peers": 21,
-       "percentile": 63
+       "percentile": 65
       },
       "product": {
        "value": 0.2325,
        "n": 6,
        "peers": 20,
-       "percentile": 38
+       "percentile": 41
       },
       "value": 0.2463,
-      "percentile": 48
+      "percentile": 51
      },
      "movement": {
       "image": {
        "value": 0.2795,
        "n": 4,
-       "percentile": 13
+       "percentile": 12
       },
       "product": {
        "value": 0.3507,
@@ -123465,8 +123787,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 3,
     "by_line": {
+     "collection": 2,
      "other": 1
     }
    },
@@ -123611,13 +123934,13 @@
       "value": 0.1936,
       "peers": 21,
       "told_apart": 13,
-      "percentile": 61
+      "percentile": 63
      },
      "movement": {
       "value": 0.1056,
       "previous": "2022-03-08",
       "told_apart": false,
-      "percentile": 61
+      "percentile": 58
      },
      "own_runway": {},
      "recognisable": {}
@@ -123685,10 +124008,10 @@
      "product": {
       "value": 0.2637,
       "n": 6,
-      "percentile": 12
+      "percentile": 11
      },
      "value": 0.2637,
-     "percentile": 12
+     "percentile": 11
     },
     "previous": "2022-10-04",
     "while_attention": {
@@ -123726,10 +124049,10 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
      "collection": 2,
-     "other": 2
+     "other": 3
     }
    },
    "advertising": {
@@ -123978,10 +124301,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 5,
     "by_line": {
-     "collection": 1,
-     "other": 1
+     "collection": 3,
+     "other": 2
     }
    },
    "advertising": {
@@ -124364,11 +124687,11 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 6,
     "by_line": {
      "accessories": 1,
      "collection": 2,
-     "other": 2
+     "other": 3
     }
    },
    "advertising": {
@@ -124515,9 +124838,9 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
-     "collection": 1,
+     "collection": 2,
      "other": 1
     }
    },
@@ -124788,11 +125111,11 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 8,
     "by_line": {
      "beauty": 2,
      "collection": 2,
-     "other": 2
+     "other": 4
     }
    },
    "advertising": {
@@ -124946,9 +125269,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
      "accessories": 1,
+     "collection": 1,
      "other": 1
     }
    },
@@ -125326,34 +125650,34 @@
      "2027-03"
     ],
     "complete": false,
-    "pictures": 4,
+    "pictures": 7,
     "by_kind": {
-     "product": 3,
-     "image": 1
+     "product": 5,
+     "image": 2
     },
     "mix": {
-     "image": 0.25,
-     "product": 0.75,
+     "image": 0.286,
+     "product": 0.714,
      "other": 0.0
     },
-    "mix_shift": 0.212,
+    "mix_shift": 0.176,
     "distinctness": {
      "product": {
-      "value": 0.2297,
-      "n": 3,
+      "value": 0.2342,
+      "n": 5,
       "peers": 10,
       "percentile": 0
      },
-     "value": 0.2297,
+     "value": 0.2342,
      "percentile": 0
     },
     "movement": {
      "product": {
-      "value": 0.3584,
-      "n": 3,
+      "value": 0.3555,
+      "n": 5,
       "percentile": 67
      },
-     "value": 0.3584,
+     "value": 0.3555,
      "percentile": 67
     },
     "previous": "2026-03-10",
@@ -125364,30 +125688,30 @@
       "2026-12",
       "2027-01"
      ],
-     "pictures": 4,
+     "pictures": 7,
      "mix": {
-      "image": 0.25,
-      "product": 0.75,
+      "image": 0.286,
+      "product": 0.714,
       "other": 0.0
      },
      "distinctness": {
       "product": {
-       "value": 0.2297,
-       "n": 3,
+       "value": 0.2342,
+       "n": 5,
        "peers": 10,
        "percentile": 0
       },
-      "value": 0.2297,
+      "value": 0.2342,
       "percentile": 0
      },
      "movement": {
       "product": {
-       "value": 0.3454,
-       "n": 3,
-       "percentile": 25
+       "value": 0.3623,
+       "n": 4,
+       "percentile": 62
       },
-      "value": 0.3454,
-      "percentile": 25
+      "value": 0.3623,
+      "percentile": 62
      }
     }
    },
@@ -127086,15 +127410,15 @@
    "category": "rtw",
    "show": {
     "heat": 1.1917,
-    "heat_z": 1.108,
+    "heat_z": 1.139,
     "surprise": 0.9425,
     "lasting": 0.4291,
-    "lasting_z": 1.51,
+    "lasting_z": 1.538,
     "momentum": 0.1266,
     "press": 1.2448,
-    "press_z": -0.915,
+    "press_z": -0.941,
     "tone": 0.0,
-    "tone_z": -0.101,
+    "tone_z": -0.086,
     "heat_percentile": 81,
     "lasting_percentile": 97
    },
@@ -127136,19 +127460,19 @@
       "value": 0.2506,
       "n": 8,
       "peers": 27,
-      "percentile": 60
+      "percentile": 62
      },
      "value": 0.2703,
-     "percentile": 75
+     "percentile": 76
     },
     "movement": {
      "image": {
       "value": 0.3341,
       "n": 11,
-      "percentile": 72
+      "percentile": 68
      },
      "value": 0.3341,
-     "percentile": 72
+     "percentile": 68
     },
     "previous": "2020-02-19",
     "while_attention": {
@@ -127169,25 +127493,25 @@
        "value": 0.2775,
        "n": 11,
        "peers": 21,
-       "percentile": 68
+       "percentile": 70
       },
       "product": {
        "value": 0.2554,
        "n": 5,
        "peers": 20,
-       "percentile": 62
+       "percentile": 65
       },
       "value": 0.2706,
-      "percentile": 66
+      "percentile": 68
      },
      "movement": {
       "image": {
        "value": 0.3571,
        "n": 7,
-       "percentile": 67
+       "percentile": 69
       },
       "value": 0.3571,
-      "percentile": 67
+      "percentile": 69
      }
     }
    },
@@ -127209,7 +127533,7 @@
      },
      "campaign_period": {
       "ads": 978,
-      "beauty": 47,
+      "beauty": 46,
       "image": 140,
       "record": "survivors",
       "text": 738,
@@ -127336,13 +127660,13 @@
       "value": 0.2214,
       "peers": 24,
       "told_apart": 24,
-      "percentile": 78
+      "percentile": 79
      },
      "movement": {
       "value": 0.04,
       "previous": "2020-02-19",
       "told_apart": false,
-      "percentile": 39
+      "percentile": 37
      },
      "own_runway": {},
      "recognisable": {}
@@ -127900,18 +128224,18 @@
     "search_video": {
      "show_period": {
       "ads": 66,
-      "beauty": 0,
+      "beauty": 1,
       "image": 22,
       "record": "complete",
       "text": 16,
       "video": 28
      },
      "campaign_period": {
-      "ads": 814,
+      "ads": 815,
       "beauty": 2,
       "image": 149,
       "record": "complete",
-      "text": 665,
+      "text": 666,
       "video": 0
      }
     }
@@ -128106,8 +128430,9 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
+     "accessories": 1,
      "beauty": 1,
      "collection": 2
     }
@@ -128906,10 +129231,10 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 7,
     "by_line": {
      "accessories": 1,
-     "collection": 4,
+     "collection": 5,
      "other": 1
     }
    },
@@ -129387,8 +129712,9 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
+     "beauty": 1,
      "collection": 4
     }
    },
@@ -129659,9 +129985,9 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
-     "collection": 3,
+     "collection": 4,
      "other": 1
     }
    },
@@ -130095,17 +130421,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.3587,
-    "heat_z": -0.111,
+    "heat_z": -0.134,
     "surprise": 0.0281,
     "lasting": -0.0604,
-    "lasting_z": -0.619,
+    "lasting_z": -0.578,
     "momentum": 0.2518,
     "press": 0.964,
-    "press_z": -0.793,
+    "press_z": -0.823,
     "tone": -0.039,
-    "tone_z": 0.635,
-    "heat_percentile": 57,
-    "lasting_percentile": 23
+    "tone_z": 0.628,
+    "heat_percentile": 55,
+    "lasting_percentile": 26
    },
    "scene": {
     "appointments": 0,
@@ -130343,16 +130669,16 @@
    "category": "rtw",
    "show": {
     "heat": 0.3755,
-    "heat_z": -0.373,
+    "heat_z": -0.356,
     "surprise": 0.0425,
     "lasting": 0.126,
-    "lasting_z": 0.504,
+    "lasting_z": 0.516,
     "momentum": -0.1188,
     "press": 0.9356,
-    "press_z": -1.31,
+    "press_z": -1.341,
     "tone": 0.2659,
-    "tone_z": 0.285,
-    "heat_percentile": 39,
+    "tone_z": 0.305,
+    "heat_percentile": 41,
     "lasting_percentile": 81
    },
    "scene": {
@@ -130385,10 +130711,10 @@
       "value": 0.2499,
       "n": 6,
       "peers": 24,
-      "percentile": 57
+      "percentile": 59
      },
      "value": 0.2499,
-     "percentile": 57
+     "percentile": 59
     },
     "movement": {},
     "previous": "2022-02-24",
@@ -130410,19 +130736,20 @@
        "value": 0.2175,
        "n": 4,
        "peers": 21,
-       "percentile": 11
+       "percentile": 10
       },
       "value": 0.2175,
-      "percentile": 11
+      "percentile": 10
      },
      "movement": {}
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 4,
     "by_line": {
      "accessories": 1,
-     "other": 1
+     "collection": 1,
+     "other": 2
     }
    },
    "advertising": {
@@ -130555,7 +130882,7 @@
       "value": 0.1671,
       "peers": 21,
       "told_apart": 12,
-      "percentile": 33
+      "percentile": 32
      },
      "movement": {
       "value": 0.254,
@@ -130681,10 +131008,11 @@
     }
    },
    "campaigns": {
-    "entries": 5,
+    "entries": 6,
     "by_line": {
      "accessories": 1,
-     "collection": 4
+     "collection": 4,
+     "other": 1
     }
    },
    "advertising": {
@@ -130957,10 +131285,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 4,
     "by_line": {
      "collection": 1,
-     "other": 1
+     "other": 3
     }
    },
    "advertising": {
@@ -131216,10 +131544,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
      "accessories": 1,
-     "other": 2
+     "other": 3
     }
    },
    "advertising": {
@@ -131360,10 +131688,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
      "collection": 1,
-     "other": 2
+     "other": 3
     }
    },
    "advertising": {
@@ -131683,11 +132011,11 @@
       "video": 17
      },
      "campaign_period": {
-      "ads": 2231,
-      "beauty": 292,
+      "ads": 2232,
+      "beauty": 291,
       "image": 453,
       "record": "complete",
-      "text": 1529,
+      "text": 1530,
       "video": 249
      }
     }
@@ -132134,34 +132462,46 @@
      "2027-03"
     ],
     "complete": false,
-    "pictures": 3,
+    "pictures": 7,
     "by_kind": {
-     "product": 3
+     "product": 3,
+     "image": 4
     },
     "mix": {
-     "image": 0.0,
-     "product": 1.0,
+     "image": 0.571,
+     "product": 0.429,
      "other": 0.0
     },
-    "mix_shift": 0.5,
+    "mix_shift": 0.071,
     "distinctness": {
+     "image": {
+      "value": 0.3237,
+      "n": 4,
+      "peers": 12,
+      "percentile": 78
+     },
      "product": {
-      "value": 0.3001,
+      "value": 0.3011,
       "n": 3,
       "peers": 10,
       "percentile": 56
      },
-     "value": 0.3001,
-     "percentile": 56
+     "value": 0.314,
+     "percentile": 69
     },
     "movement": {
+     "image": {
+      "value": 0.3684,
+      "n": 4,
+      "percentile": 86
+     },
      "product": {
       "value": 0.2259,
       "n": 3,
       "percentile": 11
      },
-     "value": 0.2259,
-     "percentile": 11
+     "value": 0.3073,
+     "percentile": 54
     },
     "previous": "2026-02-26",
     "while_attention": {
@@ -132171,30 +132511,41 @@
       "2026-12",
       "2027-01"
      ],
-     "pictures": 3,
+     "pictures": 7,
      "mix": {
-      "image": 0.0,
-      "product": 1.0,
+      "image": 0.571,
+      "product": 0.429,
       "other": 0.0
      },
      "distinctness": {
+      "image": {
+       "value": 0.3237,
+       "n": 4,
+       "peers": 12,
+       "percentile": 89
+      },
       "product": {
-       "value": 0.3001,
+       "value": 0.3011,
        "n": 3,
        "peers": 10,
        "percentile": 56
       },
-      "value": 0.3001,
-      "percentile": 56
+      "value": 0.314,
+      "percentile": 75
      },
      "movement": {
+      "image": {
+       "value": 0.385,
+       "n": 4,
+       "percentile": 86
+      },
       "product": {
        "value": 0.3484,
        "n": 3,
-       "percentile": 38
+       "percentile": 25
       },
-      "value": 0.3484,
-      "percentile": 38
+      "value": 0.3693,
+      "percentile": 60
      }
     }
    },
@@ -132208,7 +132559,7 @@
    "advertising": {
     "paid_social": {
      "show_period": 240,
-     "campaign_period": 18
+     "campaign_period": 22
     },
     "search_video": {
      "show_period": {
@@ -132220,13 +132571,13 @@
       "video": 61
      },
      "campaign_period": {
-      "ads": 396,
-      "beauty": 41,
-      "image": 80,
+      "ads": 416,
+      "beauty": 44,
+      "image": 82,
       "open": true,
       "record": "complete",
-      "text": 260,
-      "video": 56
+      "text": 267,
+      "video": 67
      }
     }
    },
@@ -134014,17 +134365,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.2773,
-    "heat_z": -0.298,
+    "heat_z": -0.323,
     "surprise": -0.0999,
     "lasting": 0.0094,
-    "lasting_z": 0.01,
+    "lasting_z": 0.048,
     "momentum": 0.4116,
     "press": 1.598,
-    "press_z": 0.163,
+    "press_z": 0.096,
     "tone": -0.3928,
-    "tone_z": 0.223,
-    "heat_percentile": 47,
-    "lasting_percentile": 57
+    "tone_z": 0.21,
+    "heat_percentile": 45,
+    "lasting_percentile": 58
    },
    "scene": {
     "appointments": 0,
@@ -134057,19 +134408,19 @@
       "value": 0.2399,
       "n": 7,
       "peers": 26,
-      "percentile": 55
+      "percentile": 52
      },
      "value": 0.2399,
-     "percentile": 55
+     "percentile": 52
     },
     "movement": {
      "image": {
       "value": 0.3685,
       "n": 7,
-      "percentile": 81
+      "percentile": 82
      },
      "value": 0.3685,
-     "percentile": 81
+     "percentile": 82
     },
     "previous": "2021-09-28",
     "while_attention": {
@@ -134270,17 +134621,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.2545,
-    "heat_z": -0.592,
+    "heat_z": -0.577,
     "surprise": -0.1144,
     "lasting": 0.0354,
-    "lasting_z": 0.204,
+    "lasting_z": 0.211,
     "momentum": -0.2562,
     "press": 2.0287,
-    "press_z": 0.086,
+    "press_z": 0.072,
     "tone": 0.0957,
-    "tone_z": 0.038,
-    "heat_percentile": 29,
-    "lasting_percentile": 68
+    "tone_z": 0.055,
+    "heat_percentile": 31,
+    "lasting_percentile": 69
    },
    "scene": {
     "appointments": 0,
@@ -134312,19 +134663,19 @@
       "value": 0.2527,
       "n": 8,
       "peers": 24,
-      "percentile": 62
+      "percentile": 64
      },
      "value": 0.2527,
-     "percentile": 62
+     "percentile": 64
     },
     "movement": {
      "image": {
       "value": 0.3245,
       "n": 7,
-      "percentile": 56
+      "percentile": 53
      },
      "value": 0.3245,
-     "percentile": 56
+     "percentile": 53
     },
     "previous": "2022-03-01",
     "while_attention": {
@@ -134345,19 +134696,19 @@
        "value": 0.249,
        "n": 8,
        "peers": 21,
-       "percentile": 42
+       "percentile": 45
       },
       "value": 0.249,
-      "percentile": 42
+      "percentile": 45
      },
      "movement": {
       "image": {
        "value": 0.38,
        "n": 4,
-       "percentile": 73
+       "percentile": 75
       },
       "value": 0.38,
-      "percentile": 73
+      "percentile": 75
      }
     }
    },
@@ -134616,7 +134967,7 @@
       "value": 0.2943,
       "previous": "2022-03-01",
       "told_apart": true,
-      "percentile": 94
+      "percentile": 95
      },
      "own_runway": {
       "value": 0.8541,
@@ -135210,7 +135561,7 @@
     "search_video": {
      "show_period": {
       "ads": 35,
-      "beauty": 16,
+      "beauty": 0,
       "image": 0,
       "record": "survivors",
       "text": 35,
@@ -135218,7 +135569,7 @@
      },
      "campaign_period": {
       "ads": 1101,
-      "beauty": 203,
+      "beauty": 59,
       "image": 262,
       "record": "survivors",
       "text": 645,
@@ -135501,19 +135852,19 @@
     "search_video": {
      "show_period": {
       "ads": 104,
-      "beauty": 35,
+      "beauty": 9,
       "image": 24,
       "record": "survivors",
       "text": 52,
       "video": 28
      },
      "campaign_period": {
-      "ads": 207,
-      "beauty": 70,
+      "ads": 209,
+      "beauty": 7,
       "image": 39,
       "record": "survivors",
-      "text": 142,
-      "video": 26
+      "text": 143,
+      "video": 27
      }
     }
    },
@@ -135926,16 +136277,16 @@
     },
     "search_video": {
      "show_period": {
-      "ads": 213,
-      "beauty": 36,
+      "ads": 215,
+      "beauty": 7,
       "image": 115,
       "record": "survivors",
-      "text": 98,
-      "video": 0
+      "text": 99,
+      "video": 1
      },
      "campaign_period": {
       "ads": 54,
-      "beauty": 18,
+      "beauty": 16,
       "image": 45,
       "record": "survivors",
       "text": 6,
@@ -136349,7 +136700,7 @@
     "search_video": {
      "show_period": {
       "ads": 33,
-      "beauty": 2,
+      "beauty": 0,
       "image": 23,
       "record": "partly survivors",
       "text": 7,
@@ -136357,7 +136708,7 @@
      },
      "campaign_period": {
       "ads": 543,
-      "beauty": 130,
+      "beauty": 80,
       "image": 336,
       "record": "complete",
       "text": 167,
@@ -136776,11 +137127,11 @@
       "video": 20
      },
      "campaign_period": {
-      "ads": 863,
+      "ads": 864,
       "beauty": 80,
       "image": 532,
       "record": "complete",
-      "text": 159,
+      "text": 160,
       "video": 172
      }
     }
@@ -137108,22 +137459,22 @@
     "mix_shift": 0.368,
     "distinctness": {
      "image": {
-      "value": 0.2882,
+      "value": 0.2835,
       "n": 4,
-      "peers": 10,
-      "percentile": 71
+      "peers": 12,
+      "percentile": 67
      },
-     "value": 0.2882,
-     "percentile": 71
+     "value": 0.2835,
+     "percentile": 67
     },
     "movement": {
      "image": {
       "value": 0.2745,
       "n": 4,
-      "percentile": 50
+      "percentile": 43
      },
      "value": 0.2745,
-     "percentile": 50
+     "percentile": 43
     },
     "previous": "2026-03-03",
     "while_attention": {
@@ -137141,22 +137492,22 @@
      },
      "distinctness": {
       "image": {
-       "value": 0.2882,
+       "value": 0.2835,
        "n": 4,
-       "peers": 10,
-       "percentile": 71
+       "peers": 12,
+       "percentile": 67
       },
-      "value": 0.2882,
-      "percentile": 71
+      "value": 0.2835,
+      "percentile": 67
      },
      "movement": {
       "image": {
        "value": 0.2458,
        "n": 4,
-       "percentile": 17
+       "percentile": 14
       },
       "value": 0.2458,
-      "percentile": 17
+      "percentile": 14
      }
     }
    },
@@ -137172,20 +137523,20 @@
     "search_video": {
      "show_period": {
       "ads": 101,
-      "beauty": 28,
+      "beauty": 29,
       "image": 11,
       "record": "complete",
       "text": 4,
       "video": 86
      },
      "campaign_period": {
-      "ads": 63,
-      "beauty": 1,
-      "image": 62,
+      "ads": 191,
+      "beauty": 18,
+      "image": 148,
       "open": true,
       "record": "complete",
-      "text": 1,
-      "video": 0
+      "text": 19,
+      "video": 24
      }
     }
    },
@@ -138984,10 +139335,10 @@
       "value": 0.241,
       "n": 5,
       "peers": 28,
-      "percentile": 60
+      "percentile": 57
      },
      "value": 0.241,
-     "percentile": 60
+     "percentile": 57
     },
     "movement": {
      "image": {
@@ -139317,7 +139668,7 @@
     "tone": -1.4091,
     "tone_z": -1.551,
     "heat_percentile": 100,
-    "lasting_percentile": 87
+    "lasting_percentile": 88
    },
    "scene": {
     "appointments": 0,
@@ -139348,19 +139699,19 @@
       "value": 0.2394,
       "n": 4,
       "peers": 26,
-      "percentile": 48
+      "percentile": 50
      },
      "value": 0.2394,
-     "percentile": 48
+     "percentile": 50
     },
     "movement": {
      "image": {
       "value": 0.3039,
       "n": 4,
-      "percentile": 39
+      "percentile": 37
      },
      "value": 0.3039,
-     "percentile": 39
+     "percentile": 37
     },
     "previous": "2022-07-04",
     "while_attention": {
@@ -139381,19 +139732,19 @@
        "value": 0.2375,
        "n": 4,
        "peers": 24,
-       "percentile": 32
+       "percentile": 35
       },
       "value": 0.2375,
-      "percentile": 32
+      "percentile": 35
      },
      "movement": {
       "image": {
        "value": 0.3039,
        "n": 4,
-       "percentile": 33
+       "percentile": 38
       },
       "value": 0.3039,
-      "percentile": 33
+      "percentile": 38
      }
     }
    },
@@ -140737,12 +141088,12 @@
     "mix_shift": 0.091,
     "distinctness": {
      "image": {
-      "value": 0.2805,
+      "value": 0.2808,
       "n": 10,
-      "peers": 19,
+      "peers": 20,
       "percentile": 91
      },
-     "value": 0.2805,
+     "value": 0.2808,
      "percentile": 91
     },
     "movement": {
@@ -144119,17 +144470,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.4065,
-    "heat_z": -0.002,
+    "heat_z": -0.023,
     "surprise": -0.0943,
     "lasting": -0.05,
-    "lasting_z": -0.525,
+    "lasting_z": -0.485,
     "momentum": 0.7834,
     "press": 2.0803,
-    "press_z": 0.89,
+    "press_z": 0.795,
     "tone": 0.5599,
-    "tone_z": 1.333,
-    "heat_percentile": 70,
-    "lasting_percentile": 30
+    "tone_z": 1.335,
+    "heat_percentile": 68,
+    "lasting_percentile": 32
    },
    "scene": {
     "appointments": 0,
@@ -144178,7 +144529,7 @@
      "image": {
       "value": 0.3145,
       "n": 6,
-      "percentile": 62
+      "percentile": 59
      },
      "product": {
       "value": 0.3506,
@@ -144186,7 +144537,7 @@
       "percentile": 38
      },
      "value": 0.3371,
-     "percentile": 47
+     "percentile": 46
     },
     "previous": "2021-10-04",
     "while_attention": {
@@ -144404,17 +144755,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.4996,
-    "heat_z": -0.148,
+    "heat_z": -0.129,
     "surprise": 0.0074,
     "lasting": 0.1065,
-    "lasting_z": 0.44,
+    "lasting_z": 0.45,
     "momentum": -0.0497,
     "press": 2.4179,
-    "press_z": 0.583,
+    "press_z": 0.575,
     "tone": -0.3833,
-    "tone_z": -0.658,
-    "heat_percentile": 45,
-    "lasting_percentile": 77
+    "tone_z": -0.648,
+    "heat_percentile": 47,
+    "lasting_percentile": 78
    },
    "scene": {
     "appointments": 0,
@@ -144447,22 +144798,22 @@
       "value": 0.2628,
       "n": 3,
       "peers": 24,
-      "percentile": 76
+      "percentile": 77
      },
      "product": {
       "value": 0.2425,
       "n": 9,
       "peers": 25,
-      "percentile": 45
+      "percentile": 48
      },
      "value": 0.2476,
-     "percentile": 53
+     "percentile": 55
     },
     "movement": {
      "image": {
       "value": 0.3335,
       "n": 3,
-      "percentile": 67
+      "percentile": 63
      },
      "product": {
       "value": 0.3266,
@@ -144470,7 +144821,7 @@
       "percentile": 38
      },
      "value": 0.3283,
-     "percentile": 45
+     "percentile": 44
     },
     "previous": "2022-03-07",
     "while_attention": {
@@ -144491,22 +144842,22 @@
        "value": 0.2602,
        "n": 3,
        "peers": 21,
-       "percentile": 53
+       "percentile": 55
       },
       "product": {
        "value": 0.2417,
        "n": 7,
        "peers": 20,
-       "percentile": 44
+       "percentile": 47
       },
       "value": 0.2473,
-      "percentile": 47
+      "percentile": 49
      },
      "movement": {
       "image": {
        "value": 0.342,
        "n": 3,
-       "percentile": 60
+       "percentile": 62
       },
       "product": {
        "value": 0.3107,
@@ -144514,7 +144865,7 @@
        "percentile": 22
       },
       "value": 0.3201,
-      "percentile": 33
+      "percentile": 34
      }
     }
    },
@@ -144788,13 +145139,13 @@
       "value": 0.1729,
       "peers": 21,
       "told_apart": 16,
-      "percentile": 44
+      "percentile": 42
      },
      "movement": {
       "value": 0.036,
       "previous": "2022-03-07",
       "told_apart": false,
-      "percentile": 28
+      "percentile": 26
      },
      "own_runway": {
       "value": 0.8973,
@@ -144883,10 +145234,10 @@
      "product": {
       "value": 0.3024,
       "n": 9,
-      "percentile": 29
+      "percentile": 33
      },
      "value": 0.2927,
-     "percentile": 26
+     "percentile": 29
     },
     "previous": "2022-10-03",
     "while_attention": {
@@ -146448,7 +146799,7 @@
      },
      "campaign_period": {
       "ads": 93,
-      "beauty": 28,
+      "beauty": 27,
       "image": 31,
       "record": "complete",
       "text": 57,
@@ -146694,10 +147045,10 @@
     }
    },
    "campaigns": {
-    "entries": 9,
+    "entries": 10,
     "by_line": {
      "accessories": 1,
-     "collection": 3,
+     "collection": 4,
      "other": 5
     }
    },
@@ -146717,7 +147068,7 @@
      },
      "campaign_period": {
       "ads": 27,
-      "beauty": 7,
+      "beauty": 8,
       "image": 10,
       "record": "complete",
       "text": 15,
@@ -146921,9 +147272,9 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
-     "collection": 2,
+     "collection": 3,
      "other": 1
     }
    },
@@ -146942,12 +147293,12 @@
       "video": 0
      },
      "campaign_period": {
-      "ads": 6,
-      "beauty": 5,
+      "ads": 9,
+      "beauty": 6,
       "image": 1,
       "open": true,
       "record": "complete",
-      "text": 5,
+      "text": 8,
       "video": 0
      }
     }
@@ -147537,6 +147888,120 @@
    }
   },
   {
+   "id": "the_row:2022:AW:rtw",
+   "house": "the_row",
+   "season": "2022 AW",
+   "date": "2022-03-02",
+   "category": "rtw",
+   "show": {
+    "heat": 0.6837,
+    "heat_z": 0.62,
+    "surprise": 0.1455,
+    "lasting": -0.1182,
+    "lasting_z": -1.096,
+    "momentum": 0.0439,
+    "press": 2.7456,
+    "press_z": 1.759,
+    "tone": -0.1837,
+    "tone_z": 0.457,
+    "heat_percentile": 81,
+    "lasting_percentile": 13
+   },
+   "scene": {
+    "appointments": 0,
+    "covered": true,
+    "verified": 0
+   },
+   "shop_window": {
+    "months": [
+     "2022-03",
+     "2022-04",
+     "2022-05",
+     "2022-06",
+     "2022-07",
+     "2022-08"
+    ],
+    "complete": true,
+    "pictures": 5,
+    "by_kind": {
+     "image": 4,
+     "product": 1
+    },
+    "mix": {
+     "image": 0.8,
+     "product": 0.2,
+     "other": 0.0
+    },
+    "mix_shift": 0.175,
+    "distinctness": {
+     "image": {
+      "value": 0.2975,
+      "n": 4,
+      "peers": 26,
+      "percentile": 86
+     },
+     "value": 0.2975,
+     "percentile": 86
+    },
+    "movement": {
+     "image": {
+      "value": 0.3591,
+      "n": 4,
+      "percentile": 71
+     },
+     "value": 0.3591,
+     "percentile": 71
+    },
+    "previous": "2019-09-09",
+    "while_attention": {
+     "months": [
+      "2022-03",
+      "2022-04",
+      "2022-05",
+      "2022-06"
+     ],
+     "pictures": 2,
+     "mix": null,
+     "distinctness": {},
+     "movement": {}
+    }
+   },
+   "campaigns": {
+    "entries": 4,
+    "by_line": {
+     "collection": 4
+    }
+   },
+   "advertising": {
+    "paid_social": {
+     "show_period": 0,
+     "campaign_period": 0
+    },
+    "search_video": {
+     "show_period": {
+      "record": "before the dataset"
+     },
+     "campaign_period": {
+      "record": "before the dataset"
+     }
+    }
+   },
+   "clothes": {
+    "status": "provisional",
+    "runway": null,
+    "shop_window": {
+     "read": 5,
+     "worn": 4,
+     "reach": 0.8,
+     "profile": null,
+     "distinctness": {},
+     "movement": {},
+     "own_runway": {},
+     "recognisable": {}
+    }
+   }
+  },
+  {
    "id": "the_row:2023:SS:rtw",
    "house": "the_row",
    "season": "2023 SS",
@@ -147544,17 +148009,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.6641,
-    "heat_z": 0.151,
-    "surprise": 0.1259,
+    "heat_z": 0.173,
+    "surprise": 0.0774,
     "lasting": -0.1479,
-    "lasting_z": -0.405,
+    "lasting_z": -0.407,
     "momentum": -0.3744,
     "press": 1.1319,
-    "press_z": -1.059,
+    "press_z": -1.087,
     "tone": 0.6418,
-    "tone_z": 0.83,
-    "heat_percentile": 65,
-    "lasting_percentile": 13
+    "tone_z": 0.857,
+    "heat_percentile": 66,
+    "lasting_percentile": 12
    },
    "scene": {
     "appointments": 0,
@@ -147580,7 +148045,7 @@
      "product": 0.2,
      "other": 0.0
     },
-    "mix_shift": 0.175,
+    "mix_shift": 0.0,
     "distinctness": {
      "image": {
       "value": 0.2059,
@@ -147593,14 +148058,14 @@
     },
     "movement": {
      "image": {
-      "value": 0.2607,
+      "value": 0.3565,
       "n": 4,
-      "percentile": 0
+      "percentile": 84
      },
-     "value": 0.2607,
-     "percentile": 0
+     "value": 0.3565,
+     "percentile": 84
     },
-    "previous": "2019-09-09",
+    "previous": "2022-03-02",
     "while_attention": {
      "months": [
       "2022-10",
@@ -147662,7 +148127,7 @@
    "show": {
     "heat": 0.3137,
     "heat_z": 0.065,
-    "surprise": -0.2665,
+    "surprise": -0.2923,
     "lasting": 0.4041,
     "lasting_z": 1.947,
     "momentum": -0.1706,
@@ -148011,7 +148476,7 @@
       "value": 0.031,
       "previous": "2016-02-15",
       "told_apart": false,
-      "percentile": 32
+      "percentile": 37
      },
      "own_runway": {
       "value": 0.9408,
@@ -148038,7 +148503,7 @@
    "show": {
     "heat": 0.1727,
     "heat_z": -0.797,
-    "surprise": -0.3408,
+    "surprise": -0.3749,
     "lasting": -0.0778,
     "lasting_z": -0.817,
     "momentum": -0.3443,
@@ -148308,7 +148773,7 @@
    "show": {
     "heat": 0.7755,
     "heat_z": 0.814,
-    "surprise": 0.3301,
+    "surprise": 0.2904,
     "lasting": -0.0923,
     "lasting_z": -0.63,
     "momentum": -0.0309,
@@ -148703,7 +149168,7 @@
    "show": {
     "heat": 1.0759,
     "heat_z": 1.256,
-    "surprise": 0.5755,
+    "surprise": 0.5493,
     "lasting": 0.1558,
     "lasting_z": 0.985,
     "momentum": -0.1304,
@@ -148946,7 +149411,7 @@
    "show": {
     "heat": 1.0364,
     "heat_z": 1.263,
-    "surprise": 0.4538,
+    "surprise": 0.4412,
     "lasting": 0.3418,
     "lasting_z": 1.539,
     "momentum": -0.043,
@@ -149330,7 +149795,7 @@
    "show": {
     "heat": -0.2415,
     "heat_z": -1.951,
-    "surprise": -0.8808,
+    "surprise": -0.8858,
     "lasting": 0.1351,
     "lasting_z": 1.032,
     "momentum": -0.0574,
@@ -149588,7 +150053,7 @@
    "show": {
     "heat": -0.1076,
     "heat_z": -0.845,
-    "surprise": -0.6491,
+    "surprise": -0.6633,
     "lasting": -0.039,
     "lasting_z": -0.057,
     "momentum": 0.4175,
@@ -149956,7 +150421,7 @@
    "show": {
     "heat": -0.0412,
     "heat_z": -1.368,
-    "surprise": -0.5178,
+    "surprise": -0.5366,
     "lasting": null,
     "lasting_z": null,
     "momentum": -0.0295,
@@ -151097,15 +151562,15 @@
    "category": "rtw",
    "show": {
     "heat": -0.1908,
-    "heat_z": -1.4,
+    "heat_z": -1.393,
     "surprise": null,
     "lasting": -0.5203,
-    "lasting_z": -1.641,
+    "lasting_z": -1.663,
     "momentum": 0.002,
     "press": 3.2554,
-    "press_z": 1.653,
+    "press_z": 1.657,
     "tone": -0.3681,
-    "tone_z": -0.635,
+    "tone_z": -0.626,
     "heat_percentile": 3,
     "lasting_percentile": 6
    },
@@ -151140,10 +151605,10 @@
       "value": 0.2155,
       "n": 4,
       "peers": 27,
-      "percentile": 30
+      "percentile": 33
      },
      "value": 0.2155,
-     "percentile": 30
+     "percentile": 33
     },
     "movement": {},
     "previous": "2015-02-23",
@@ -151165,10 +151630,10 @@
        "value": 0.2192,
        "n": 4,
        "peers": 18,
-       "percentile": 31
+       "percentile": 35
       },
       "value": 0.2192,
-      "percentile": 31
+      "percentile": 35
      },
      "movement": {}
     }
@@ -152373,7 +152838,7 @@
      },
      "campaign_period": {
       "ads": 359,
-      "beauty": 111,
+      "beauty": 109,
       "image": 122,
       "record": "complete",
       "text": 197,
@@ -152444,13 +152909,13 @@
     "mix_shift": 0.625,
     "distinctness": {
      "image": {
-      "value": 0.2216,
+      "value": 0.2212,
       "n": 3,
-      "peers": 10,
-      "percentile": 29
+      "peers": 12,
+      "percentile": 33
      },
-     "value": 0.2216,
-     "percentile": 29
+     "value": 0.2212,
+     "percentile": 33
     },
     "movement": {},
     "previous": "2026-03-04",
@@ -152469,20 +152934,21 @@
      },
      "distinctness": {
       "image": {
-       "value": 0.2216,
+       "value": 0.2212,
        "n": 3,
-       "peers": 10,
-       "percentile": 29
+       "peers": 12,
+       "percentile": 33
       },
-      "value": 0.2216,
-      "percentile": 29
+      "value": 0.2212,
+      "percentile": 33
      },
      "movement": {}
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
+     "accessories": 1,
      "collection": 3,
      "other": 1
     }
@@ -152502,12 +152968,12 @@
       "video": 2
      },
      "campaign_period": {
-      "ads": 5,
-      "beauty": 0,
-      "image": 3,
+      "ads": 10,
+      "beauty": 1,
+      "image": 6,
       "open": true,
       "record": "complete",
-      "text": 0,
+      "text": 2,
       "video": 2
      }
     }
@@ -152763,9 +153229,9 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
-     "collection": 2,
+     "collection": 3,
      "other": 1
     }
    },
@@ -152945,9 +153411,9 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
-     "collection": 2
+     "collection": 3
     }
    },
    "advertising": {
@@ -153034,9 +153500,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "beauty": 1
+     "beauty": 1,
+     "collection": 1
     }
    },
    "advertising": {
@@ -153264,8 +153731,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "collection": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -153409,10 +153878,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
      "beauty": 1,
-     "collection": 2
+     "collection": 3
     }
    },
    "advertising": {
@@ -153688,10 +154157,10 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
      "accessories": 1,
-     "collection": 2,
+     "collection": 3,
      "other": 1
     }
    },
@@ -153974,9 +154443,9 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
-     "collection": 4
+     "collection": 5
     }
    },
    "advertising": {
@@ -154251,10 +154720,11 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
      "accessories": 1,
-     "beauty": 1
+     "beauty": 1,
+     "collection": 1
     }
    },
    "advertising": {
@@ -154815,9 +155285,10 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 6,
     "by_line": {
      "beauty": 1,
+     "collection": 4,
      "other": 1
     }
    },
@@ -154978,17 +155449,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.5796,
-    "heat_z": 0.396,
+    "heat_z": 0.379,
     "surprise": 0.1535,
     "lasting": 0.0158,
-    "lasting_z": 0.067,
+    "lasting_z": 0.105,
     "momentum": 0.1905,
     "press": 1.2905,
-    "press_z": -0.3,
+    "press_z": -0.349,
     "tone": 0.0126,
-    "tone_z": 0.695,
-    "heat_percentile": 80,
-    "lasting_percentile": 63
+    "tone_z": 0.689,
+    "heat_percentile": 77,
+    "lasting_percentile": 65
    },
    "scene": {
     "appointments": 0,
@@ -155022,7 +155493,7 @@
       "value": 0.2018,
       "n": 5,
       "peers": 26,
-      "percentile": 20
+      "percentile": 19
      },
      "product": {
       "value": 0.2498,
@@ -155037,7 +155508,7 @@
      "image": {
       "value": 0.3017,
       "n": 5,
-      "percentile": 44
+      "percentile": 41
      },
      "product": {
       "value": 0.2553,
@@ -155045,7 +155516,7 @@
       "percentile": 8
      },
      "value": 0.2708,
-     "percentile": 20
+     "percentile": 19
     },
     "previous": "2021-10-01",
     "while_attention": {
@@ -155390,17 +155861,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.685,
-    "heat_z": 0.189,
+    "heat_z": 0.211,
     "surprise": 0.2479,
     "lasting": 0.0518,
-    "lasting_z": 0.258,
+    "lasting_z": 0.266,
     "momentum": 0.0322,
     "press": 1.178,
-    "press_z": -1.0,
+    "press_z": -1.028,
     "tone": -0.3671,
-    "tone_z": -0.634,
-    "heat_percentile": 68,
-    "lasting_percentile": 74
+    "tone_z": -0.624,
+    "heat_percentile": 69,
+    "lasting_percentile": 75
    },
    "scene": {
     "appointments": 0,
@@ -155433,22 +155904,22 @@
       "value": 0.257,
       "n": 8,
       "peers": 24,
-      "percentile": 67
+      "percentile": 68
      },
      "product": {
       "value": 0.3144,
       "n": 10,
       "peers": 25,
-      "percentile": 75
+      "percentile": 76
      },
      "value": 0.2889,
-     "percentile": 71
+     "percentile": 72
     },
     "movement": {
      "image": {
       "value": 0.3484,
       "n": 5,
-      "percentile": 78
+      "percentile": 74
      },
      "product": {
       "value": 0.3379,
@@ -155456,7 +155927,7 @@
       "percentile": 46
      },
      "value": 0.3414,
-     "percentile": 57
+     "percentile": 55
     },
     "previous": "2022-03-06",
     "while_attention": {
@@ -155477,22 +155948,22 @@
        "value": 0.3297,
        "n": 4,
        "peers": 21,
-       "percentile": 89
+       "percentile": 90
       },
       "product": {
        "value": 0.3285,
        "n": 10,
        "peers": 20,
-       "percentile": 81
+       "percentile": 82
       },
       "value": 0.3288,
-      "percentile": 83
+      "percentile": 84
      },
      "movement": {
       "image": {
        "value": 0.4181,
        "n": 4,
-       "percentile": 93
+       "percentile": 94
       },
       "product": {
        "value": 0.3727,
@@ -155505,8 +155976,10 @@
     }
    },
    "campaigns": {
-    "entries": 0,
-    "by_line": {}
+    "entries": 1,
+    "by_line": {
+     "collection": 1
+    }
    },
    "advertising": {
     "paid_social": {
@@ -156626,9 +157099,9 @@
     }
    },
    "campaigns": {
-    "entries": 2,
+    "entries": 3,
     "by_line": {
-     "collection": 1,
+     "collection": 2,
      "other": 1
     }
    },
@@ -157775,7 +158248,7 @@
      },
      "campaign_period": {
       "ads": 2030,
-      "beauty": 180,
+      "beauty": 182,
       "image": 833,
       "record": "complete",
       "text": 809,
@@ -158201,7 +158674,7 @@
      },
      "campaign_period": {
       "ads": 1758,
-      "beauty": 280,
+      "beauty": 279,
       "image": 595,
       "record": "complete",
       "text": 937,
@@ -158399,22 +158872,22 @@
     "mix_shift": 0.321,
     "distinctness": {
      "image": {
-      "value": 0.2552,
+      "value": 0.2484,
       "n": 3,
-      "peers": 10,
-      "percentile": 57
+      "peers": 12,
+      "percentile": 56
      },
-     "value": 0.2552,
-     "percentile": 57
+     "value": 0.2484,
+     "percentile": 56
     },
     "movement": {
      "image": {
       "value": 0.3297,
       "n": 3,
-      "percentile": 67
+      "percentile": 57
      },
      "value": 0.3297,
-     "percentile": 67
+     "percentile": 57
     },
     "previous": "2026-03-12",
     "while_attention": {
@@ -158432,22 +158905,22 @@
      },
      "distinctness": {
       "image": {
-       "value": 0.2552,
+       "value": 0.2484,
        "n": 3,
-       "peers": 10,
-       "percentile": 57
+       "peers": 12,
+       "percentile": 56
       },
-      "value": 0.2552,
-      "percentile": 57
+      "value": 0.2484,
+      "percentile": 56
      },
      "movement": {
       "image": {
        "value": 0.3297,
        "n": 3,
-       "percentile": 67
+       "percentile": 57
       },
       "value": 0.3297,
-      "percentile": 67
+      "percentile": 57
      }
     }
    },
@@ -158466,19 +158939,19 @@
     "search_video": {
      "show_period": {
       "ads": 62,
-      "beauty": 5,
+      "beauty": 4,
       "image": 25,
       "record": "complete",
       "text": 32,
       "video": 5
      },
      "campaign_period": {
-      "ads": 18,
-      "beauty": 15,
-      "image": 0,
+      "ads": 65,
+      "beauty": 21,
+      "image": 16,
       "open": true,
       "record": "complete",
-      "text": 14,
+      "text": 45,
       "video": 4
      }
     }
@@ -158575,10 +159048,10 @@
     }
    },
    "campaigns": {
-    "entries": 3,
+    "entries": 4,
     "by_line": {
      "accessories": 1,
-     "collection": 2
+     "collection": 3
     }
    },
    "advertising": {
@@ -158688,8 +159161,9 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
+     "collection": 1,
      "other": 1
     }
    },
@@ -161620,10 +162094,11 @@
     }
    },
    "campaigns": {
-    "entries": 6,
+    "entries": 8,
     "by_line": {
-     "accessories": 1,
+     "accessories": 2,
      "beauty": 2,
+     "collection": 1,
      "other": 3
     }
    },
@@ -161781,17 +162256,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.102,
-    "heat_z": -0.701,
+    "heat_z": -0.73,
     "surprise": -0.401,
     "lasting": -0.0398,
-    "lasting_z": -0.433,
+    "lasting_z": -0.394,
     "momentum": 0.2823,
     "press": 1.1383,
-    "press_z": -0.53,
+    "press_z": -0.57,
     "tone": 0.1689,
-    "tone_z": 0.877,
-    "heat_percentile": 33,
-    "lasting_percentile": 33
+    "tone_z": 0.873,
+    "heat_percentile": 32,
+    "lasting_percentile": 35
    },
    "scene": {
     "appointments": 0,
@@ -161825,7 +162300,7 @@
       "value": 0.2663,
       "n": 6,
       "peers": 26,
-      "percentile": 75
+      "percentile": 71
      },
      "product": {
       "value": 0.2909,
@@ -161834,16 +162309,16 @@
       "percentile": 63
      },
      "value": 0.2786,
-     "percentile": 69
+     "percentile": 67
     },
     "movement": {
      "image": {
       "value": 0.3451,
       "n": 6,
-      "percentile": 69
+      "percentile": 65
      },
      "value": 0.3451,
-     "percentile": 69
+     "percentile": 65
     },
     "previous": "2021-09-24",
     "while_attention": {
@@ -161887,11 +162362,12 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
      "accessories": 1,
      "beauty": 1,
-     "collection": 2
+     "collection": 2,
+     "other": 1
     }
    },
    "advertising": {
@@ -162053,17 +162529,17 @@
    "category": "rtw",
    "show": {
     "heat": 0.2139,
-    "heat_z": -0.666,
+    "heat_z": -0.652,
     "surprise": -0.2605,
     "lasting": -0.0485,
-    "lasting_z": -0.075,
+    "lasting_z": -0.072,
     "momentum": -0.173,
     "press": 1.5647,
-    "press_z": -0.506,
+    "press_z": -0.528,
     "tone": 0.2467,
-    "tone_z": 0.257,
-    "heat_percentile": 23,
-    "lasting_percentile": 39
+    "tone_z": 0.277,
+    "heat_percentile": 22,
+    "lasting_percentile": 41
    },
    "scene": {
     "appointments": 0,
@@ -162095,13 +162571,13 @@
       "value": 0.2129,
       "n": 11,
       "peers": 24,
-      "percentile": 24
+      "percentile": 23
      },
      "product": {
       "value": 0.2722,
       "n": 7,
       "peers": 25,
-      "percentile": 65
+      "percentile": 67
      },
      "value": 0.236,
      "percentile": 40
@@ -162110,7 +162586,7 @@
      "image": {
       "value": 0.3256,
       "n": 6,
-      "percentile": 61
+      "percentile": 58
      },
      "product": {
       "value": 0.3799,
@@ -162118,7 +162594,7 @@
       "percentile": 77
      },
      "value": 0.3527,
-     "percentile": 69
+     "percentile": 68
     },
     "previous": "2022-02-25",
     "while_attention": {
@@ -162139,22 +162615,22 @@
        "value": 0.2215,
        "n": 9,
        "peers": 21,
-       "percentile": 26
+       "percentile": 30
       },
       "product": {
        "value": 0.2954,
        "n": 5,
        "peers": 20,
-       "percentile": 75
+       "percentile": 76
       },
       "value": 0.2479,
-      "percentile": 44
+      "percentile": 46
      },
      "movement": {
       "image": {
        "value": 0.4092,
        "n": 4,
-       "percentile": 87
+       "percentile": 88
       },
       "product": {
        "value": 0.4701,
@@ -162306,13 +162782,13 @@
       "value": 0.2056,
       "peers": 21,
       "told_apart": 17,
-      "percentile": 67
+      "percentile": 68
      },
      "movement": {
       "value": 0.0858,
       "previous": "2022-02-25",
       "told_apart": false,
-      "percentile": 56
+      "percentile": 53
      },
      "own_runway": {},
      "recognisable": {}
@@ -162390,10 +162866,10 @@
      "product": {
       "value": 0.3734,
       "n": 7,
-      "percentile": 65
+      "percentile": 67
      },
      "value": 0.306,
-     "percentile": 32
+     "percentile": 33
     },
     "previous": "2022-09-23",
     "while_attention": {
@@ -162442,10 +162918,11 @@
     }
    },
    "campaigns": {
-    "entries": 4,
+    "entries": 5,
     "by_line": {
      "beauty": 1,
-     "collection": 3
+     "collection": 3,
+     "other": 1
     }
    },
    "advertising": {
@@ -162464,7 +162941,7 @@
      },
      "campaign_period": {
       "ads": 77,
-      "beauty": 37,
+      "beauty": 36,
       "image": 17,
       "record": "survivors",
       "text": 60,
@@ -162741,7 +163218,7 @@
      },
      "campaign_period": {
       "ads": 451,
-      "beauty": 140,
+      "beauty": 139,
       "image": 65,
       "record": "survivors",
       "text": 369,
@@ -163010,7 +163487,7 @@
      },
      "campaign_period": {
       "ads": 427,
-      "beauty": 269,
+      "beauty": 198,
       "image": 90,
       "record": "survivors",
       "text": 285,
@@ -163206,9 +163683,10 @@
     }
    },
    "campaigns": {
-    "entries": 1,
+    "entries": 2,
     "by_line": {
-     "collection": 1
+     "collection": 1,
+     "other": 1
     }
    },
    "advertising": {
@@ -163227,7 +163705,7 @@
      },
      "campaign_period": {
       "ads": 137,
-      "beauty": 50,
+      "beauty": 44,
       "image": 38,
       "record": "survivors",
       "text": 79,
@@ -163354,7 +163832,7 @@
      },
      "campaign_period": {
       "ads": 220,
-      "beauty": 150,
+      "beauty": 139,
       "image": 116,
       "record": "complete",
       "text": 85,
@@ -165752,8 +166230,8 @@
     "press_z": 0.621,
     "tone": -1.6177,
     "tone_z": -1.907,
-    "heat_percentile": 37,
-    "lasting_percentile": 13
+    "heat_percentile": 35,
+    "lasting_percentile": 16
    },
    "scene": {
     "appointments": 0,
@@ -165786,7 +166264,7 @@
       "value": 0.2421,
       "n": 16,
       "peers": 26,
-      "percentile": 65
+      "percentile": 62
      },
      "product": {
       "value": 0.2122,
@@ -165795,7 +166273,7 @@
       "percentile": 5
      },
      "value": 0.2339,
-     "percentile": 49
+     "percentile": 46
     },
     "movement": {},
     "previous": "2021-06-18",
@@ -165998,8 +166476,8 @@
     "press_z": -0.248,
     "tone": 0.5792,
     "tone_z": 0.905,
-    "heat_percentile": 26,
-    "lasting_percentile": 23
+    "heat_percentile": 28,
+    "lasting_percentile": 22
    },
    "scene": {
     "appointments": 0,
@@ -166032,22 +166510,22 @@
       "value": 0.2619,
       "n": 10,
       "peers": 28,
-      "percentile": 71
+      "percentile": 73
      },
      "product": {
       "value": 0.2486,
       "n": 7,
       "peers": 21,
-      "percentile": 50
+      "percentile": 52
      },
      "value": 0.2564,
-     "percentile": 62
+     "percentile": 64
     },
     "movement": {
      "image": {
       "value": 0.2629,
       "n": 10,
-      "percentile": 6
+      "percentile": 0
      },
      "product": {
       "value": 0.2186,
@@ -166055,7 +166533,7 @@
       "percentile": 0
      },
      "value": 0.2463,
-     "percentile": 4
+     "percentile": 0
     },
     "previous": "2022-01-14",
     "while_attention": {
@@ -166076,22 +166554,22 @@
        "value": 0.2564,
        "n": 8,
        "peers": 22,
-       "percentile": 47
+       "percentile": 50
       },
       "product": {
        "value": 0.2486,
        "n": 6,
        "peers": 15,
-       "percentile": 50
+       "percentile": 53
       },
       "value": 0.2531,
-      "percentile": 48
+      "percentile": 51
      },
      "movement": {
       "image": {
        "value": 0.2676,
        "n": 8,
-       "percentile": 7
+       "percentile": 6
       },
       "product": {
        "value": 0.1989,
@@ -166242,13 +166720,13 @@
       "value": 0.2358,
       "peers": 21,
       "told_apart": 21,
-      "percentile": 83
+      "percentile": 84
      },
      "movement": {
       "value": -0.0025,
       "previous": "2022-01-14",
       "told_apart": false,
-      "percentile": 6
+      "percentile": 5
      },
      "own_runway": {},
      "recognisable": {}
@@ -166325,10 +166803,10 @@
      "product": {
       "value": 0.2965,
       "n": 6,
-      "percentile": 24
+      "percentile": 28
      },
      "value": 0.2934,
-     "percentile": 29
+     "percentile": 31
     },
     "previous": "2022-06-20",
     "while_attention": {
@@ -168068,10 +168546,10 @@
      "image": {
       "value": 0.2668,
       "n": 4,
-      "percentile": 33
+      "percentile": 29
      },
      "value": 0.2668,
-     "percentile": 33
+     "percentile": 29
     },
     "previous": "2026-01-16",
     "while_attention": {
@@ -168092,19 +168570,19 @@
        "value": 0.2916,
        "n": 3,
        "peers": 18,
-       "percentile": 86
+       "percentile": 78
       },
       "value": 0.2916,
-      "percentile": 86
+      "percentile": 78
      },
      "movement": {
       "image": {
        "value": 0.2686,
        "n": 3,
-       "percentile": 50
+       "percentile": 43
       },
       "value": 0.2686,
-      "percentile": 50
+      "percentile": 43
      }
     }
    },
