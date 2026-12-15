@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-08T06:43:45Z",
+ "generated_at": "2026-12-15T06:50:52Z",
  "source": "homepages",
  "period": "half",
  "types": [
   "brand_image",
   "product_on_model"
  ],
- "images": 12455,
+ "images": 12479,
  "identity": {
   "brands": 35,
   "split": "2025-07",
   "answers_hits": 4,
-  "answers_mean_rank": 8.91,
+  "answers_mean_rank": 8.8,
   "fingerprint_hits": 21,
-  "fingerprint_mean_rank": 5.14
+  "fingerprint_mean_rank": 5.0
  },
  "houses": {
   "alaia": {
@@ -2842,70 +2842,75 @@
      "street_couture": 3.0
     },
     "2026H2": {
-     "n": 13,
+     "n": 16,
      "light": {
-      "high_key": 0.923,
-      "low_key": 0.077
+      "high_key": 0.875,
+      "low_key": 0.125
      },
      "colour_temperature": {
-      "warm": 0.077,
-      "cool": 0.077,
-      "neutral": 0.846
+      "warm": 0.062,
+      "cool": 0.125,
+      "neutral": 0.812
      },
      "saturation": {
       "vivid": 1.0
      },
      "setting": {
-      "studio_plain": 0.308,
-      "studio_set": 0.692
+      "studio_plain": 0.25,
+      "studio_set": 0.625,
+      "interior": 0.062,
+      "landscape_nature": 0.062
      },
      "people": {
-      "none": 0.154,
-      "one": 0.538,
-      "two": 0.231,
-      "group": 0.077
+      "none": 0.188,
+      "one": 0.562,
+      "two": 0.188,
+      "group": 0.062
      },
      "gaze": {
-      "to_camera": 0.846,
-      "not_applicable": 0.154
+      "to_camera": 0.812,
+      "not_applicable": 0.188
      },
      "expression": {
-      "neutral": 0.923,
-      "not_applicable": 0.077
+      "neutral": 0.875,
+      "not_applicable": 0.125
      },
      "pose": {
-      "posed_static": 0.923,
-      "not_applicable": 0.077
+      "posed_static": 0.875,
+      "not_applicable": 0.125
      },
      "framing": {
-      "close_up": 0.154,
-      "medium": 0.308,
-      "full_length": 0.538
+      "close_up": 0.125,
+      "medium": 0.25,
+      "full_length": 0.625
      },
      "primary_subject": {
-      "garment": 0.846,
-      "footwear": 0.077,
-      "accessory": 0.077
+      "garment": 0.812,
+      "footwear": 0.062,
+      "accessory": 0.062,
+      "scene": 0.062
      },
      "styling_register": {
-      "formal_tailored": 0.615,
-      "casual": 0.385
+      "formal_tailored": 0.562,
+      "casual": 0.375,
+      "not_applicable": 0.062
      },
      "production": {
       "polished_commercial": 1.0
      },
      "text_in_image": {
-      "none": 0.538,
-      "logo_only": 0.385,
-      "headline": 0.077
+      "none": 0.625,
+      "logo_only": 0.312,
+      "headline": 0.062
      },
      "mood": {
-      "serene": 0.462,
-      "intimate": 0.846,
-      "sensual": 0.769,
-      "playful": 0.077,
-      "opulent": 0.385,
-      "romantic": 0.308
+      "austere": 0.062,
+      "serene": 0.5,
+      "intimate": 0.875,
+      "sensual": 0.75,
+      "playful": 0.062,
+      "opulent": 0.375,
+      "romantic": 0.25
      },
      "street_couture": 3.0
     }
@@ -3637,37 +3642,37 @@
      "from": "2026H1",
      "to": "2026H2",
      "n0": 18,
-     "n1": 13,
+     "n1": 16,
      "months0": 6,
-     "months1": 5,
-     "rubric": 0.1479,
-     "rubric_p": 0.0693,
-     "rubric_chance": 0.1138,
+     "months1": 6,
+     "rubric": 0.1556,
+     "rubric_p": 0.0476,
+     "rubric_chance": 0.115,
      "null": "months",
-     "splits": 462,
-     "fingerprint": 0.0876,
-     "fingerprint_p": 0.5693,
-     "fingerprint_chance": 0.0898,
+     "splits": 924,
+     "fingerprint": 0.0912,
+     "fingerprint_p": 0.3268,
+     "fingerprint_chance": 0.0853,
      "moved": [
       {
        "question": "framing",
        "answer": "medium",
-       "change": -0.415
-      },
-      {
-       "question": "styling_register",
-       "answer": "formal_tailored",
-       "change": 0.393
+       "change": -0.472
       },
       {
        "question": "framing",
        "answer": "full_length",
-       "change": 0.316
+       "change": 0.403
       },
       {
        "question": "styling_register",
-       "answer": "casual",
-       "change": -0.282
+       "answer": "formal_tailored",
+       "change": 0.34
+      },
+      {
+       "question": "people",
+       "answer": "two",
+       "change": -0.312
       }
      ]
     }
@@ -3695,7 +3700,7 @@
     "2020H1": 0.1015,
     "2023H1": 0.192,
     "2023H2": 0.1727,
-    "2026H2": 0.1183
+    "2026H2": 0.112
    }
   },
   "balenciaga": {
@@ -8032,7 +8037,7 @@
     "2019H1": 0.2361,
     "2023H1": 0.0912,
     "2023H2": 0.1554,
-    "2026H2": 0.1027,
+    "2026H2": 0.1048,
     "2018H1": 0.125,
     "2018H2": 0.1603
    }
@@ -10516,7 +10521,7 @@
     "2020H1": 0.1407,
     "2023H1": 0.2993,
     "2023H2": 0.2368,
-    "2026H2": 0.2276,
+    "2026H2": 0.2307,
     "2018H1": 0.1373,
     "2018H2": 0.1389
    }
@@ -12087,68 +12092,70 @@
      "street_couture": 3.4
     },
     "2026H2": {
-     "n": 3,
+     "n": 4,
      "light": {
-      "high_key": 0.667,
-      "natural_daylight": 0.333
+      "high_key": 0.5,
+      "natural_daylight": 0.5
      },
      "colour_temperature": {
-      "warm": 0.333,
-      "neutral": 0.667
+      "warm": 0.25,
+      "neutral": 0.75
      },
      "saturation": {
-      "muted": 0.333,
-      "vivid": 0.667
+      "muted": 0.25,
+      "vivid": 0.75
      },
      "setting": {
-      "studio_set": 0.333,
-      "landscape_nature": 0.667
+      "studio_set": 0.5,
+      "landscape_nature": 0.5
      },
      "people": {
-      "none": 0.333,
-      "one": 0.333,
-      "group": 0.333
+      "none": 0.25,
+      "one": 0.25,
+      "two": 0.25,
+      "group": 0.25
      },
      "gaze": {
-      "to_camera": 0.333,
-      "not_applicable": 0.667
+      "to_camera": 0.5,
+      "not_applicable": 0.5
      },
      "expression": {
-      "neutral": 0.333,
-      "not_applicable": 0.667
+      "neutral": 0.5,
+      "not_applicable": 0.5
      },
      "pose": {
-      "posed_static": 0.667,
-      "not_applicable": 0.333
+      "posed_static": 0.75,
+      "not_applicable": 0.25
      },
      "framing": {
-      "medium": 0.333,
-      "full_length": 0.333,
-      "wide_scene": 0.333
+      "medium": 0.25,
+      "full_length": 0.5,
+      "wide_scene": 0.25
      },
      "primary_subject": {
-      "garment": 0.667,
-      "scene": 0.333
+      "garment": 0.75,
+      "scene": 0.25
      },
      "styling_register": {
-      "formal_tailored": 0.333,
-      "casual": 0.333,
-      "not_applicable": 0.333
+      "formal_tailored": 0.5,
+      "casual": 0.25,
+      "not_applicable": 0.25
      },
      "production": {
-      "polished_commercial": 0.333,
-      "editorial_art": 0.667
+      "polished_commercial": 0.5,
+      "editorial_art": 0.5
      },
      "text_in_image": {
-      "none": 0.333,
-      "logo_only": 0.667
+      "none": 0.5,
+      "logo_only": 0.5
      },
      "mood": {
-      "austere": 0.333,
-      "serene": 0.667,
+      "austere": 0.25,
+      "serene": 0.75,
       "intimate": 1.0,
-      "sensual": 0.667,
-      "playful": 0.333
+      "sensual": 0.5,
+      "playful": 0.25,
+      "romantic": 0.25
      },
      "street_couture": 3.0
     }
@@ -20390,7 +20397,7 @@
     "2020H1": 0.1299,
     "2023H1": 0.3149,
     "2023H2": 0.1237,
-    "2026H2": 0.1127,
+    "2026H2": 0.1123,
     "2018H1": 0.1755,
     "2018H2": 0.1079
    }
@@ -21247,6 +21254,61 @@
       "intimate": 1.0,
       "sensual": 0.667,
       "opulent": 0.333
+     },
+     "street_couture": 3.0
+    },
+    "2026H2": {
+     "n": 2,
+     "light": {
+      "high_key": 0.5,
+      "low_key": 0.5
+     },
+     "colour_temperature": {
+      "neutral": 1.0
+     },
+     "saturation": {
+      "vivid": 1.0
+     },
+     "setting": {
+      "studio_set": 0.5,
+      "landscape_nature": 0.5
+     },
+     "people": {
+      "two": 1.0
+     },
+     "gaze": {
+      "to_camera": 1.0
+     },
+     "expression": {
+      "neutral": 1.0
+     },
+     "pose": {
+      "posed_static": 1.0
+     },
+     "framing": {
+      "medium": 0.5,
+      "full_length": 0.5
+     },
+     "primary_subject": {
+      "garment": 0.5,
+      "face": 0.5
+     },
+     "styling_register": {
+      "eveningwear": 0.5,
+      "casual": 0.5
+     },
+     "production": {
+      "editorial_art": 1.0
+     },
+     "text_in_image": {
+      "logo_only": 0.5,
+      "headline": 0.5
+     },
+     "mood": {
+      "serene": 0.5,
+      "intimate": 1.0,
+      "sensual": 1.0,
+      "playful": 0.5
      },
      "street_couture": 3.0
     }
@@ -25170,19 +25232,20 @@
      "street_couture": 3.0
     },
     "2026H2": {
-     "n": 10,
+     "n": 12,
      "light": {
       "high_key": 1.0
      },
      "colour_temperature": {
-      "neutral": 1.0
+      "warm": 0.167,
+      "neutral": 0.833
      },
      "saturation": {
       "vivid": 1.0
      },
      "setting": {
-      "studio_plain": 0.1,
-      "studio_set": 0.9
+      "studio_plain": 0.083,
+      "studio_set": 0.917
      },
      "people": {
       "one": 1.0
@@ -25197,29 +25260,30 @@
       "posed_static": 1.0
      },
      "framing": {
-      "full_length": 1.0
+      "medium": 0.167,
+      "full_length": 0.833
      },
      "primary_subject": {
       "garment": 1.0
      },
      "styling_register": {
-      "formal_tailored": 0.2,
-      "eveningwear": 0.3,
-      "casual": 0.5
+      "formal_tailored": 0.167,
+      "eveningwear": 0.417,
+      "casual": 0.417
      },
      "production": {
       "polished_commercial": 1.0
      },
      "text_in_image": {
-      "none": 0.6,
-      "logo_only": 0.4
+      "none": 0.5,
+      "logo_only": 0.5
      },
      "mood": {
-      "serene": 0.4,
+      "serene": 0.333,
       "intimate": 1.0,
-      "sensual": 0.7,
-      "opulent": 0.8,
-      "romantic": 0.1
+      "sensual": 0.75,
+      "opulent": 0.833,
+      "romantic": 0.083
      },
      "street_couture": 3.0
     }
@@ -25647,37 +25711,37 @@
      "from": "2026H1",
      "to": "2026H2",
      "n0": 7,
-     "n1": 10,
+     "n1": 12,
      "months0": 2,
-     "months1": 3,
-     "rubric": 0.0454,
-     "rubric_p": 0.9,
-     "rubric_chance": 0.059,
+     "months1": 4,
+     "rubric": 0.059,
+     "rubric_p": 0.9333,
+     "rubric_chance": 0.0806,
      "null": "months",
-     "splits": 10,
-     "fingerprint": 0.1225,
-     "fingerprint_p": 1.0,
-     "fingerprint_chance": 0.1331,
+     "splits": 15,
+     "fingerprint": 0.123,
+     "fingerprint_p": 0.9333,
+     "fingerprint_chance": 0.1483,
      "moved": [
       {
        "question": "mood",
        "answer": "romantic",
-       "change": -0.471
+       "change": -0.488
       },
       {
        "question": "mood",
        "answer": "opulent",
-       "change": 0.371
-      },
-      {
-       "question": "mood",
-       "answer": "sensual",
-       "change": -0.3
+       "change": 0.405
       },
       {
        "question": "mood",
        "answer": "intimate",
        "change": 0.286
+      },
+      {
+       "question": "mood",
+       "answer": "sensual",
+       "change": -0.25
       }
      ]
     }
@@ -25699,7 +25763,7 @@
     "2020H1": 0.0833,
     "2023H1": 0.152,
     "2023H2": 0.1323,
-    "2026H2": 0.2046
+    "2026H2": 0.2055
    }
   },
   "dries_van_noten": {
@@ -27235,7 +27299,7 @@
     "2026H1": 0.1519,
     "2017H1": 0.2114,
     "2020H1": 0.214,
-    "2026H2": 0.1312,
+    "2026H2": 0.1281,
     "2018H2": 0.1555
    }
   },
@@ -31005,7 +31069,7 @@
     "2020H1": 0.1332,
     "2023H1": 0.145,
     "2023H2": 0.1087,
-    "2026H2": 0.1806,
+    "2026H2": 0.1837,
     "2018H1": 0.1649,
     "2018H2": 0.1504
    }
@@ -32529,10 +32593,10 @@
      "street_couture": 3.22
     },
     "2026H2": {
-     "n": 11,
+     "n": 13,
      "light": {
-      "high_key": 0.636,
-      "natural_daylight": 0.364
+      "high_key": 0.692,
+      "natural_daylight": 0.308
      },
      "colour_temperature": {
       "neutral": 1.0
@@ -32541,59 +32605,59 @@
       "vivid": 1.0
      },
      "setting": {
-      "studio_plain": 0.273,
-      "studio_set": 0.364,
-      "urban_exterior": 0.091,
-      "landscape_nature": 0.273
+      "studio_plain": 0.231,
+      "studio_set": 0.462,
+      "urban_exterior": 0.077,
+      "landscape_nature": 0.231
      },
      "people": {
-      "none": 0.091,
-      "one": 0.909
+      "none": 0.077,
+      "one": 0.923
      },
      "gaze": {
-      "to_camera": 0.727,
-      "away": 0.091,
-      "not_applicable": 0.182
+      "to_camera": 0.769,
+      "away": 0.077,
+      "not_applicable": 0.154
      },
      "expression": {
-      "neutral": 0.909,
-      "smiling": 0.091
+      "neutral": 0.923,
+      "smiling": 0.077
      },
      "pose": {
       "posed_static": 1.0
      },
      "framing": {
-      "close_up": 0.182,
-      "medium": 0.091,
-      "full_length": 0.636,
-      "product_only": 0.091
+      "close_up": 0.154,
+      "medium": 0.154,
+      "full_length": 0.615,
+      "product_only": 0.077
      },
      "primary_subject": {
-      "garment": 0.727,
-      "footwear": 0.182,
-      "accessory": 0.091
+      "garment": 0.769,
+      "footwear": 0.154,
+      "accessory": 0.077
      },
      "styling_register": {
-      "formal_tailored": 0.364,
-      "eveningwear": 0.364,
-      "casual": 0.273
+      "formal_tailored": 0.308,
+      "eveningwear": 0.385,
+      "casual": 0.308
      },
      "production": {
       "polished_commercial": 1.0
      },
      "text_in_image": {
-      "none": 0.636,
-      "logo_only": 0.364
+      "none": 0.692,
+      "logo_only": 0.308
      },
      "mood": {
-      "serene": 0.273,
-      "intimate": 0.909,
-      "sensual": 0.727,
-      "playful": 0.091,
-      "opulent": 0.455,
-      "romantic": 0.545
+      "serene": 0.231,
+      "intimate": 0.923,
+      "sensual": 0.769,
+      "playful": 0.077,
+      "opulent": 0.538,
+      "romantic": 0.462
      },
-     "street_couture": 3.18
+     "street_couture": 3.15
     }
    },
    "shifts": [
@@ -33247,27 +33311,27 @@
      "from": "2026H1",
      "to": "2026H2",
      "n0": 9,
-     "n1": 11,
+     "n1": 13,
      "months0": 4,
-     "months1": 3,
-     "rubric": 0.3067,
-     "rubric_p": 0.0571,
-     "rubric_chance": 0.2026,
+     "months1": 4,
+     "rubric": 0.3114,
+     "rubric_p": 0.0286,
+     "rubric_chance": 0.1811,
      "null": "months",
-     "splits": 35,
-     "fingerprint": 0.3345,
-     "fingerprint_p": 0.0857,
-     "fingerprint_chance": 0.1608,
+     "splits": 70,
+     "fingerprint": 0.321,
+     "fingerprint_p": 0.0286,
+     "fingerprint_chance": 0.1309,
      "moved": [
       {
        "question": "people",
-       "answer": "one",
-       "change": 0.798
+       "answer": "none",
+       "change": -0.812
       },
       {
        "question": "people",
-       "answer": "none",
-       "change": -0.798
+       "answer": "one",
+       "change": 0.812
       },
       {
        "question": "expression",
@@ -33277,7 +33341,7 @@
       {
        "question": "gaze",
        "answer": "not_applicable",
-       "change": -0.707
+       "change": -0.735
       }
      ]
     }
@@ -33299,7 +33363,7 @@
     "2020H1": 0.1176,
     "2023H1": 0.104,
     "2023H2": 0.1332,
-    "2026H2": 0.1444,
+    "2026H2": 0.1315,
     "2018H1": 0.1178,
     "2018H2": 0.1021
    }
@@ -37865,7 +37929,7 @@
     "2020H1": 0.243,
     "2023H1": 0.1393,
     "2023H2": 0.1621,
-    "2026H2": 0.1839,
+    "2026H2": 0.1808,
     "2018H1": 0.1935,
     "2018H2": 0.1973
    }
@@ -41283,7 +41347,7 @@
     "2026H1": 0.1168,
     "2023H1": 0.1761,
     "2023H2": 0.1559,
-    "2026H2": 0.2217,
+    "2026H2": 0.225,
     "2018H1": 0.1758,
     "2018H2": 0.2099
    }
@@ -42301,9 +42365,10 @@
      "street_couture": 3.12
     },
     "2026H2": {
-     "n": 11,
+     "n": 14,
      "light": {
-      "high_key": 1.0
+      "high_key": 0.857,
+      "natural_daylight": 0.143
      },
      "colour_temperature": {
       "neutral": 1.0
@@ -42312,37 +42377,38 @@
       "vivid": 1.0
      },
      "setting": {
-      "studio_plain": 0.818,
-      "studio_set": 0.182
+      "studio_plain": 0.643,
+      "studio_set": 0.357
      },
      "people": {
-      "none": 0.545,
-      "one": 0.273,
-      "two": 0.182
+      "none": 0.429,
+      "one": 0.357,
+      "two": 0.214
      },
      "gaze": {
-      "to_camera": 0.455,
-      "not_applicable": 0.545
+      "to_camera": 0.571,
+      "not_applicable": 0.429
      },
      "expression": {
-      "neutral": 0.818,
-      "not_applicable": 0.182
+      "neutral": 0.857,
+      "not_applicable": 0.143
      },
      "pose": {
       "posed_static": 1.0
      },
      "framing": {
-      "close_up": 0.364,
-      "medium": 0.364,
-      "full_length": 0.273
+      "close_up": 0.286,
+      "medium": 0.357,
+      "full_length": 0.357
      },
      "primary_subject": {
-      "garment": 0.455,
-      "footwear": 0.545
+      "garment": 0.571,
+      "footwear": 0.429
      },
      "styling_register": {
-      "formal_tailored": 0.273,
-      "casual": 0.727
+      "formal_tailored": 0.286,
+      "eveningwear": 0.143,
+      "casual": 0.571
      },
      "production": {
       "polished_commercial": 1.0
@@ -42351,12 +42417,12 @@
       "none": 1.0
      },
      "mood": {
-      "serene": 0.364,
-      "intimate": 0.909,
-      "sensual": 0.909,
-      "playful": 0.091,
-      "opulent": 0.455,
-      "romantic": 0.182
+      "serene": 0.357,
+      "intimate": 0.929,
+      "sensual": 0.929,
+      "playful": 0.071,
+      "opulent": 0.429,
+      "romantic": 0.214
      },
      "street_couture": 3.0
     }
@@ -42822,37 +42888,37 @@
      "from": "2026H1",
      "to": "2026H2",
      "n0": 16,
-     "n1": 11,
+     "n1": 14,
      "months0": 6,
-     "months1": 4,
-     "rubric": 0.1906,
-     "rubric_p": 0.2524,
-     "rubric_chance": 0.1495,
+     "months1": 5,
+     "rubric": 0.1465,
+     "rubric_p": 0.4481,
+     "rubric_chance": 0.1405,
      "null": "months",
-     "splits": 210,
-     "fingerprint": 0.2334,
-     "fingerprint_p": 0.1095,
-     "fingerprint_chance": 0.1607,
+     "splits": 462,
+     "fingerprint": 0.1933,
+     "fingerprint_p": 0.1775,
+     "fingerprint_chance": 0.1529,
      "moved": [
       {
        "question": "setting",
        "answer": "studio_plain",
-       "change": 0.568
-      },
-      {
-       "question": "setting",
-       "answer": "studio_set",
-       "change": -0.506
+       "change": 0.393
       },
       {
        "question": "people",
        "answer": "one",
-       "change": -0.477
+       "change": -0.393
       },
       {
-       "question": "people",
-       "answer": "none",
-       "change": 0.358
+       "question": "setting",
+       "answer": "studio_set",
+       "change": -0.33
+      },
+      {
+       "question": "mood",
+       "answer": "sensual",
+       "change": 0.304
       }
      ]
     }
@@ -42871,7 +42937,7 @@
     "2020H1": 0.1276,
     "2023H1": 0.1086,
     "2023H2": 0.1125,
-    "2026H2": 0.1779,
+    "2026H2": 0.1276,
     "2018H2": 0.1259
    }
   },
@@ -44536,67 +44602,68 @@
      "street_couture": 3.0
     },
     "2026H2": {
-     "n": 12,
+     "n": 13,
      "light": {
-      "high_key": 0.833,
-      "natural_daylight": 0.167
+      "high_key": 0.769,
+      "natural_daylight": 0.231
      },
      "colour_temperature": {
-      "cool": 0.083,
-      "neutral": 0.917
+      "cool": 0.077,
+      "neutral": 0.923
      },
      "saturation": {
       "vivid": 1.0
      },
      "setting": {
-      "studio_set": 0.583,
-      "urban_exterior": 0.083,
-      "landscape_nature": 0.25,
-      "unclear": 0.083
+      "studio_set": 0.615,
+      "urban_exterior": 0.077,
+      "landscape_nature": 0.231,
+      "unclear": 0.077
      },
      "people": {
-      "none": 0.583,
-      "one": 0.417
+      "none": 0.615,
+      "one": 0.385
      },
      "gaze": {
-      "to_camera": 0.417,
-      "not_applicable": 0.583
+      "to_camera": 0.385,
+      "not_applicable": 0.615
      },
      "expression": {
-      "neutral": 0.5,
-      "not_applicable": 0.5
+      "neutral": 0.462,
+      "not_applicable": 0.538
      },
      "pose": {
-      "posed_static": 0.833,
-      "not_applicable": 0.167
+      "posed_static": 0.846,
+      "not_applicable": 0.154
      },
      "framing": {
-      "close_up": 0.5,
-      "medium": 0.417,
-      "full_length": 0.083
+      "close_up": 0.462,
+      "medium": 0.462,
+      "full_length": 0.077
      },
      "primary_subject": {
-      "garment": 0.75,
-      "footwear": 0.25
+      "garment": 0.769,
+      "footwear": 0.231
      },
      "styling_register": {
-      "formal_tailored": 0.417,
-      "casual": 0.583
+      "formal_tailored": 0.385,
+      "casual": 0.615
      },
      "production": {
       "polished_commercial": 1.0
      },
      "text_in_image": {
-      "none": 0.5,
-      "logo_only": 0.5
+      "none": 0.538,
+      "logo_only": 0.462
      },
      "mood": {
-      "serene": 0.25,
-      "intimate": 0.75,
-      "sensual": 0.667,
-      "playful": 0.25,
-      "opulent": 0.583,
-      "romantic": 0.25
+      "austere": 0.077,
+      "serene": 0.308,
+      "intimate": 0.769,
+      "sensual": 0.615,
+      "playful": 0.231,
+      "opulent": 0.538,
+      "romantic": 0.231
      },
      "street_couture": 3.0
     }
@@ -45436,17 +45503,17 @@
      "from": "2026H1",
      "to": "2026H2",
      "n0": 20,
-     "n1": 12,
+     "n1": 13,
      "months0": 6,
-     "months1": 5,
-     "rubric": 0.1069,
-     "rubric_p": 0.5368,
-     "rubric_chance": 0.1089,
+     "months1": 6,
+     "rubric": 0.1147,
+     "rubric_p": 0.4048,
+     "rubric_chance": 0.1086,
      "null": "months",
-     "splits": 462,
-     "fingerprint": 0.0913,
-     "fingerprint_p": 0.4069,
-     "fingerprint_chance": 0.088,
+     "splits": 924,
+     "fingerprint": 0.0907,
+     "fingerprint_p": 0.3333,
+     "fingerprint_chance": 0.0846,
      "moved": [
       {
        "question": "setting",
@@ -45456,17 +45523,17 @@
       {
        "question": "mood",
        "answer": "sensual",
-       "change": -0.283
-      },
-      {
-       "question": "setting",
-       "answer": "landscape_nature",
-       "change": 0.25
+       "change": -0.335
       },
       {
        "question": "light",
        "answer": "natural_daylight",
-       "change": 0.167
+       "change": 0.231
+      },
+      {
+       "question": "setting",
+       "answer": "landscape_nature",
+       "change": 0.231
       }
      ]
     }
@@ -45494,7 +45561,7 @@
     "2020H1": 0.2202,
     "2023H1": 0.1412,
     "2023H2": 0.1562,
-    "2026H2": 0.1603,
+    "2026H2": 0.1701,
     "2018H1": 0.1525,
     "2018H2": 0.1552
    }
@@ -49824,72 +49891,72 @@
      "street_couture": 3.0
     },
     "2026H2": {
-     "n": 13,
+     "n": 14,
      "light": {
-      "high_key": 0.846,
-      "natural_daylight": 0.154
+      "high_key": 0.857,
+      "natural_daylight": 0.143
      },
      "colour_temperature": {
-      "cool": 0.077,
-      "neutral": 0.923
+      "cool": 0.071,
+      "neutral": 0.929
      },
      "saturation": {
       "vivid": 1.0
      },
      "setting": {
-      "studio_plain": 0.077,
-      "studio_set": 0.692,
-      "urban_exterior": 0.154,
-      "landscape_nature": 0.077
+      "studio_plain": 0.071,
+      "studio_set": 0.714,
+      "urban_exterior": 0.143,
+      "landscape_nature": 0.071
      },
      "people": {
-      "none": 0.385,
-      "one": 0.462,
-      "two": 0.154
+      "none": 0.429,
+      "one": 0.429,
+      "two": 0.143
      },
      "gaze": {
-      "to_camera": 0.385,
-      "away": 0.154,
-      "not_applicable": 0.462
+      "to_camera": 0.357,
+      "away": 0.143,
+      "not_applicable": 0.5
      },
      "expression": {
-      "neutral": 0.769,
-      "not_applicable": 0.231
+      "neutral": 0.714,
+      "not_applicable": 0.286
      },
      "pose": {
-      "posed_static": 0.923,
-      "not_applicable": 0.077
+      "posed_static": 0.929,
+      "not_applicable": 0.071
      },
      "framing": {
-      "close_up": 0.462,
-      "medium": 0.077,
-      "full_length": 0.462
+      "close_up": 0.429,
+      "medium": 0.143,
+      "full_length": 0.429
      },
      "primary_subject": {
-      "garment": 0.615,
-      "footwear": 0.385
+      "garment": 0.643,
+      "footwear": 0.357
      },
      "styling_register": {
-      "formal_tailored": 0.538,
-      "eveningwear": 0.077,
-      "casual": 0.385
+      "formal_tailored": 0.571,
+      "eveningwear": 0.071,
+      "casual": 0.357
      },
      "production": {
       "polished_commercial": 1.0
      },
      "text_in_image": {
-      "none": 0.923,
-      "logo_only": 0.077
+      "none": 0.857,
+      "logo_only": 0.143
      },
      "mood": {
-      "serene": 0.385,
-      "intimate": 0.846,
-      "sensual": 0.692,
-      "opulent": 0.769,
-      "aggressive": 0.077,
-      "romantic": 0.231
+      "serene": 0.357,
+      "intimate": 0.857,
+      "sensual": 0.714,
+      "opulent": 0.786,
+      "aggressive": 0.071,
+      "romantic": 0.214
      },
-     "street_couture": 3.46
+     "street_couture": 3.43
     }
    },
    "shifts": [
@@ -50315,37 +50382,37 @@
      "from": "2026H1",
      "to": "2026H2",
      "n0": 12,
-     "n1": 13,
+     "n1": 14,
      "months0": 5,
-     "months1": 4,
-     "rubric": 0.0867,
-     "rubric_p": 0.9127,
-     "rubric_chance": 0.122,
+     "months1": 5,
+     "rubric": 0.0848,
+     "rubric_p": 0.9048,
+     "rubric_chance": 0.12,
      "null": "months",
-     "splits": 126,
-     "fingerprint": 0.0976,
-     "fingerprint_p": 0.8095,
-     "fingerprint_chance": 0.1111,
+     "splits": 252,
+     "fingerprint": 0.0915,
+     "fingerprint_p": 0.8968,
+     "fingerprint_chance": 0.1105,
      "moved": [
       {
        "question": "mood",
        "answer": "opulent",
-       "change": 0.436
+       "change": 0.452
       },
       {
        "question": "mood",
        "answer": "sensual",
-       "change": -0.308
+       "change": -0.286
       },
       {
        "question": "setting",
        "answer": "studio_plain",
-       "change": -0.256
+       "change": -0.262
       },
       {
        "question": "mood",
        "answer": "serene",
-       "change": 0.218
+       "change": 0.19
       }
      ]
     }
@@ -50366,7 +50433,7 @@
     "2020H1": 0.1394,
     "2023H1": 0.1193,
     "2023H2": 0.1496,
-    "2026H2": 0.1268
+    "2026H2": 0.1251
    }
   },
   "max_mara": {
@@ -52797,7 +52864,7 @@
     "2020H1": 0.1467,
     "2023H1": 0.1322,
     "2023H2": 0.127,
-    "2026H2": 0.1671,
+    "2026H2": 0.1657,
     "2018H1": 0.1722,
     "2018H2": 0.1409
    }
@@ -55053,7 +55120,7 @@
     "2020H1": 0.2076,
     "2023H1": 0.2044,
     "2023H2": 0.1527,
-    "2026H2": 0.1684,
+    "2026H2": 0.1728,
     "2018H1": 0.2481,
     "2018H2": 0.1691
    }
@@ -56365,67 +56432,70 @@
      "street_couture": 3.0
     },
     "2026H2": {
-     "n": 7,
+     "n": 9,
      "light": {
-      "high_key": 1.0
+      "high_key": 0.889,
+      "natural_daylight": 0.111
      },
      "colour_temperature": {
-      "warm": 0.143,
-      "cool": 0.286,
-      "neutral": 0.571
+      "warm": 0.111,
+      "cool": 0.222,
+      "neutral": 0.667
      },
      "saturation": {
       "vivid": 1.0
      },
      "setting": {
-      "studio_plain": 0.571,
-      "studio_set": 0.286,
-      "urban_exterior": 0.143
+      "studio_plain": 0.444,
+      "studio_set": 0.333,
+      "interior": 0.111,
+      "urban_exterior": 0.111
      },
      "people": {
-      "none": 0.571,
-      "one": 0.286,
-      "two": 0.143
+      "none": 0.444,
+      "one": 0.444,
+      "two": 0.111
      },
      "gaze": {
-      "to_camera": 0.286,
-      "away": 0.143,
-      "not_applicable": 0.571
+      "to_camera": 0.333,
+      "away": 0.222,
+      "not_applicable": 0.444
      },
      "expression": {
-      "neutral": 0.714,
-      "not_applicable": 0.286
+      "neutral": 0.778,
+      "not_applicable": 0.222
      },
      "pose": {
       "posed_static": 1.0
      },
      "framing": {
-      "close_up": 0.286,
-      "medium": 0.571,
-      "product_only": 0.143
+      "close_up": 0.222,
+      "medium": 0.667,
+      "product_only": 0.111
      },
      "primary_subject": {
-      "garment": 1.0
+      "garment": 0.889,
+      "accessory": 0.111
      },
      "styling_register": {
-      "formal_tailored": 0.143,
-      "eveningwear": 0.143,
-      "casual": 0.714
+      "formal_tailored": 0.222,
+      "eveningwear": 0.111,
+      "casual": 0.667
      },
      "production": {
       "polished_commercial": 1.0
      },
      "text_in_image": {
-      "none": 0.286,
-      "logo_only": 0.714
+      "none": 0.333,
+      "logo_only": 0.667
      },
      "mood": {
-      "serene": 0.286,
-      "intimate": 0.714,
-      "sensual": 0.714,
-      "playful": 0.143,
-      "opulent": 0.143,
-      "romantic": 0.429
+      "serene": 0.333,
+      "intimate": 0.778,
+      "sensual": 0.667,
+      "playful": 0.111,
+      "opulent": 0.111,
+      "romantic": 0.556
      },
      "street_couture": 3.0
     }
@@ -57005,22 +57075,27 @@
      "from": "2026H1",
      "to": "2026H2",
      "n0": 13,
-     "n1": 7,
+     "n1": 9,
      "months0": 5,
-     "months1": 2,
-     "rubric": 0.1491,
-     "rubric_p": 0.9048,
-     "rubric_chance": 0.1758,
+     "months1": 3,
+     "rubric": 0.1247,
+     "rubric_p": 0.8929,
+     "rubric_chance": 0.1698,
      "null": "months",
-     "splits": 21,
-     "fingerprint": 0.1545,
-     "fingerprint_p": 0.6667,
-     "fingerprint_chance": 0.1678,
+     "splits": 56,
+     "fingerprint": 0.1435,
+     "fingerprint_p": 0.4821,
+     "fingerprint_chance": 0.142,
      "moved": [
       {
+       "question": "framing",
+       "answer": "medium",
+       "change": 0.436
+      },
+      {
        "question": "mood",
-       "answer": "serene",
-       "change": -0.407
+       "answer": "romantic",
+       "change": 0.402
       },
       {
        "question": "framing",
@@ -57028,14 +57103,9 @@
        "change": -0.385
       },
       {
-       "question": "framing",
-       "answer": "medium",
-       "change": 0.341
-      },
-      {
        "question": "mood",
-       "answer": "sensual",
-       "change": 0.33
+       "answer": "serene",
+       "change": -0.359
       }
      ]
     }
@@ -57058,7 +57128,7 @@
     "2020H1": 0.1926,
     "2023H1": 0.2308,
     "2023H2": 0.1613,
-    "2026H2": 0.2137
+    "2026H2": 0.1749
    }
   },
   "moncler": {
@@ -59670,7 +59740,7 @@
     "2020H1": 0.1905,
     "2023H1": 0.1804,
     "2023H2": 0.1447,
-    "2026H2": 0.2043,
+    "2026H2": 0.2016,
     "2018H1": 0.1651,
     "2018H2": 0.1207
    }
@@ -60708,65 +60778,69 @@
      "street_couture": 3.0
     },
     "2026H2": {
-     "n": 10,
+     "n": 14,
      "light": {
-      "high_key": 0.9,
-      "natural_daylight": 0.1
+      "high_key": 0.857,
+      "low_key": 0.071,
+      "natural_daylight": 0.071
      },
      "colour_temperature": {
-      "neutral": 1.0
+      "cool": 0.143,
+      "neutral": 0.857
      },
      "saturation": {
       "vivid": 1.0
      },
      "setting": {
-      "studio_plain": 0.3,
-      "studio_set": 0.4,
-      "urban_exterior": 0.3
+      "studio_plain": 0.214,
+      "studio_set": 0.357,
+      "urban_exterior": 0.214,
+      "landscape_nature": 0.214
      },
      "people": {
-      "none": 0.6,
-      "one": 0.4
+      "none": 0.5,
+      "one": 0.5
      },
      "gaze": {
-      "to_camera": 0.3,
-      "away": 0.1,
-      "not_applicable": 0.6
+      "to_camera": 0.429,
+      "away": 0.071,
+      "not_applicable": 0.5
      },
      "expression": {
-      "neutral": 0.8,
-      "not_applicable": 0.2
+      "neutral": 0.857,
+      "not_applicable": 0.143
      },
      "pose": {
       "posed_static": 1.0
      },
      "framing": {
-      "close_up": 0.1,
-      "medium": 0.7,
-      "full_length": 0.1,
-      "product_only": 0.1
+      "close_up": 0.143,
+      "medium": 0.643,
+      "full_length": 0.143,
+      "product_only": 0.071
      },
      "primary_subject": {
-      "garment": 0.9,
-      "footwear": 0.1
+      "garment": 0.857,
+      "footwear": 0.143
      },
      "styling_register": {
-      "formal_tailored": 0.7,
-      "casual": 0.3
+      "formal_tailored": 0.571,
+      "eveningwear": 0.071,
+      "casual": 0.357
      },
      "production": {
       "polished_commercial": 1.0
      },
      "text_in_image": {
-      "none": 0.3,
-      "logo_only": 0.7
+      "none": 0.429,
+      "logo_only": 0.571
      },
      "mood": {
       "serene": 0.5,
-      "intimate": 0.8,
-      "sensual": 0.8,
-      "opulent": 0.6,
-      "romantic": 0.1
+      "intimate": 0.857,
+      "sensual": 0.857,
+      "opulent": 0.5,
+      "romantic": 0.071
      },
      "street_couture": 3.0
     }
@@ -61232,37 +61306,37 @@
      "from": "2026H1",
      "to": "2026H2",
      "n0": 13,
-     "n1": 10,
+     "n1": 14,
      "months0": 5,
-     "months1": 4,
-     "rubric": 0.1032,
-     "rubric_p": 0.8254,
+     "months1": 5,
+     "rubric": 0.0961,
+     "rubric_p": 0.8492,
      "rubric_chance": 0.1316,
      "null": "months",
-     "splits": 126,
-     "fingerprint": 0.0769,
-     "fingerprint_p": 0.9286,
-     "fingerprint_chance": 0.1155,
+     "splits": 252,
+     "fingerprint": 0.0833,
+     "fingerprint_p": 0.9365,
+     "fingerprint_chance": 0.1139,
      "moved": [
+      {
+       "question": "framing",
+       "answer": "medium",
+       "change": -0.28
+      },
       {
        "question": "styling_register",
        "answer": "casual",
-       "change": -0.315
+       "change": -0.258
+      },
+      {
+       "question": "mood",
+       "answer": "serene",
+       "change": 0.192
       },
       {
        "question": "styling_register",
        "answer": "formal_tailored",
-       "change": 0.315
-      },
-      {
-       "question": "text_in_image",
-       "answer": "none",
-       "change": -0.238
-      },
-      {
-       "question": "text_in_image",
-       "answer": "logo_only",
-       "change": 0.238
+       "change": 0.187
       }
      ]
     }
@@ -61282,7 +61356,7 @@
     "2020H1": 0.1141,
     "2023H1": 0.1196,
     "2023H2": 0.1016,
-    "2026H2": 0.1551
+    "2026H2": 0.1192
    }
   },
   "saint_laurent": {
@@ -63300,7 +63374,7 @@
     "2017H2": 0.1811,
     "2023H1": 0.1495,
     "2023H2": 0.1513,
-    "2026H2": 0.1548,
+    "2026H2": 0.1503,
     "2018H1": 0.1569,
     "2018H2": 0.2028
    }
@@ -64727,7 +64801,7 @@
     "2025H1": 0.1385,
     "2025H2": 0.1394,
     "2026H1": 0.2615,
-    "2026H2": 0.2157
+    "2026H2": 0.2136
    }
   },
   "stella_mccartney": {
@@ -70253,7 +70327,7 @@
     "2025H1": 0.1717,
     "2025H2": 0.1782,
     "2016H2": 0.1976,
-    "2026H2": 0.1639
+    "2026H2": 0.1635
    }
   },
   "valentino": {
@@ -72205,7 +72279,7 @@
     "2020H1": 0.1207,
     "2023H1": 0.1003,
     "2023H2": 0.1071,
-    "2026H2": 0.1291,
+    "2026H2": 0.1366,
     "2018H2": 0.1551
    }
   },
@@ -74423,7 +74497,7 @@
     "2020H1": 0.1572,
     "2023H1": 0.113,
     "2023H2": 0.155,
-    "2026H2": 0.1846,
+    "2026H2": 0.1812,
     "2018H1": 0.1263,
     "2018H2": 0.1034
    }
@@ -76069,30 +76143,31 @@
      "street_couture": 3.0
     },
     "2026H2": {
-     "n": 7,
+     "n": 8,
      "light": {
-      "high_key": 0.571,
-      "natural_daylight": 0.429
+      "high_key": 0.625,
+      "natural_daylight": 0.375
      },
      "colour_temperature": {
       "neutral": 1.0
      },
      "saturation": {
-      "moderate": 0.143,
-      "vivid": 0.857
+      "moderate": 0.125,
+      "vivid": 0.875
      },
      "setting": {
-      "studio_set": 0.714,
-      "interior": 0.143,
-      "urban_exterior": 0.143
+      "studio_set": 0.75,
+      "interior": 0.125,
+      "urban_exterior": 0.125
      },
      "people": {
-      "one": 0.857,
-      "two": 0.143
+      "one": 0.875,
+      "two": 0.125
      },
      "gaze": {
-      "to_camera": 0.857,
-      "not_applicable": 0.143
+      "to_camera": 0.75,
+      "away": 0.125,
+      "not_applicable": 0.125
      },
      "expression": {
       "neutral": 1.0
@@ -76101,17 +76176,17 @@
       "posed_static": 1.0
      },
      "framing": {
-      "close_up": 0.143,
-      "medium": 0.429,
-      "full_length": 0.429
+      "close_up": 0.125,
+      "medium": 0.5,
+      "full_length": 0.375
      },
      "primary_subject": {
-      "garment": 0.857,
-      "footwear": 0.143
+      "garment": 0.875,
+      "footwear": 0.125
      },
      "styling_register": {
-      "formal_tailored": 0.571,
-      "casual": 0.429
+      "formal_tailored": 0.625,
+      "casual": 0.375
      },
      "production": {
       "polished_commercial": 1.0
@@ -76122,8 +76197,8 @@
      "mood": {
       "serene": 1.0,
       "intimate": 1.0,
-      "opulent": 0.429,
-      "romantic": 0.571
+      "opulent": 0.5,
+      "romantic": 0.5
      },
      "street_couture": 3.0
     }
@@ -76741,18 +76816,23 @@
      "from": "2026H1",
      "to": "2026H2",
      "n0": 10,
-     "n1": 7,
+     "n1": 8,
      "months0": 4,
-     "months1": 2,
-     "rubric": 0.1652,
-     "rubric_p": 0.6,
-     "rubric_chance": 0.168,
+     "months1": 3,
+     "rubric": 0.155,
+     "rubric_p": 0.6286,
+     "rubric_chance": 0.1639,
      "null": "months",
-     "splits": 15,
-     "fingerprint": 0.1591,
-     "fingerprint_p": 0.7333,
-     "fingerprint_chance": 0.1665,
+     "splits": 35,
+     "fingerprint": 0.1543,
+     "fingerprint_p": 0.3143,
+     "fingerprint_chance": 0.1496,
      "moved": [
+      {
+       "question": "light",
+       "answer": "high_key",
+       "change": 0.325
+      },
       {
        "question": "expression",
        "answer": "neutral",
@@ -76766,11 +76846,6 @@
       {
        "question": "people",
        "answer": "none",
-       "change": -0.3
-      },
-      {
-       "question": "expression",
-       "answer": "not_applicable",
        "change": -0.3
       }
      ]
@@ -76795,7 +76870,7 @@
     "2017H1": 0.1566,
     "2023H1": 0.2227,
     "2023H2": 0.1832,
-    "2026H2": 0.1708,
+    "2026H2": 0.1601,
     "2018H1": 0.1783,
     "2018H2": 0.1759
    }

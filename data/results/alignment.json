@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T06:57:35Z",
+ "generated_at": "2026-12-15T06:58:08Z",
  "status": "exploratory: descriptive, not in the pre-registration",
  "images": "homepages, every creative type",
  "window_months": 6,
@@ -530,7 +530,47 @@
    "key": "miu_miu:2026-10-04:44436c4ea9f3",
    "spoken": 5,
    "months": "2026-10 to 2027-03",
-   "note": "4 homepage images in the window; at least 6 needed"
+   "questions": [
+    {
+     "question": "colour_temperature",
+     "stated": "neutral",
+     "house": 0.714,
+     "peers": 0.892,
+     "lift": -0.178
+    },
+    {
+     "question": "expression",
+     "stated": "neutral",
+     "house": 0.857,
+     "peers": 0.665,
+     "lift": 0.193
+    },
+    {
+     "question": "primary_subject",
+     "stated": "garment",
+     "house": 0.857,
+     "peers": 0.759,
+     "lift": 0.098
+    },
+    {
+     "question": "styling_register",
+     "stated": "formal_tailored",
+     "house": 0.286,
+     "peers": 0.468,
+     "lift": -0.183
+    },
+    {
+     "question": "street_couture_axis",
+     "stated": 3,
+     "house": 3.0,
+     "peers": 3.013,
+     "lift": -0.013
+    }
+   ],
+   "n_house": 7,
+   "n_peers": 158,
+   "agreement": -0.018,
+   "p_two_sided": 1.0
   },
   {
    "house": "valentino",
@@ -624,7 +664,7 @@
    "n_house": 13,
    "n_peers": 539,
    "agreement": 0.206,
-   "p_two_sided": 0.083
+   "p_two_sided": 0.073
   },
   {
    "house": "dries_van_noten",
@@ -696,7 +736,7 @@
    "n_house": 17,
    "n_peers": 535,
    "agreement": 0.136,
-   "p_two_sided": 0.024
+   "p_two_sided": 0.026
   },
   {
    "house": "balmain",
@@ -726,7 +766,7 @@
    "n_house": 14,
    "n_peers": 536,
    "agreement": 0.385,
-   "p_two_sided": 0.006
+   "p_two_sided": 0.009
   },
   {
    "house": "givenchy",
@@ -837,7 +877,7 @@
    "n_house": 19,
    "n_peers": 494,
    "agreement": 0.142,
-   "p_two_sided": 0.217
+   "p_two_sided": 0.211
   },
   {
    "house": "moncler",
@@ -968,7 +1008,7 @@
    "n_house": 14,
    "n_peers": 479,
    "agreement": -0.092,
-   "p_two_sided": 0.151
+   "p_two_sided": 0.161
   },
   {
    "house": "tom_ford",
@@ -1065,7 +1105,7 @@
    "n_house": 15,
    "n_peers": 478,
    "agreement": 0.04,
-   "p_two_sided": 0.496
+   "p_two_sided": 0.476
   },
   {
    "house": "comme_des_garcons",
@@ -1086,7 +1126,7 @@
    "n_house": 12,
    "n_peers": 481,
    "agreement": 0.094,
-   "p_two_sided": 0.416
+   "p_two_sided": 0.405
   },
   {
    "house": "mcqueen",
@@ -1117,15 +1157,15 @@
     {
      "question": "people",
      "stated": "one",
-     "house": 0.438,
-     "peers": 0.518,
-     "lift": -0.081
+     "house": 0.45,
+     "peers": 0.511,
+     "lift": -0.061
     }
    ],
-   "n_house": 16,
-   "n_peers": 328,
-   "agreement": -0.081,
-   "p_two_sided": 0.616
+   "n_house": 20,
+   "n_peers": 356,
+   "agreement": -0.061,
+   "p_two_sided": 0.667
   },
   {
    "house": "mcqueen",
@@ -1152,7 +1192,7 @@
    "key": "dolce_gabbana:2026-09-26:d7bdd01c2b61",
    "spoken": 14,
    "months": "2026-09 to 2027-02",
-   "note": "2 homepage images in the window; at least 6 needed"
+   "note": "4 homepage images in the window; at least 6 needed"
   },
   {
    "house": "ferragamo",
@@ -1197,7 +1237,7 @@
    "key": "givenchy:2026-10-02:3451c8051d20",
    "spoken": 11,
    "months": "2026-10 to 2027-03",
-   "note": "0 homepage images in the window; at least 6 needed"
+   "note": "4 homepage images in the window; at least 6 needed"
   },
   {
    "house": "lanvin",
@@ -1206,7 +1246,110 @@
    "key": "lanvin:2026-10-02:2a7855fa4e65",
    "spoken": 14,
    "months": "2026-10 to 2027-03",
-   "note": "4 homepage images in the window; at least 6 needed"
+   "questions": [
+    {
+     "question": "colour_temperature",
+     "stated": "neutral",
+     "house": 1.0,
+     "peers": 0.88,
+     "lift": 0.12
+    },
+    {
+     "question": "expression",
+     "stated": "neutral",
+     "house": 1.0,
+     "peers": 0.658,
+     "lift": 0.342
+    },
+    {
+     "question": "framing",
+     "stated": "full_length",
+     "house": 0.286,
+     "peers": 0.259,
+     "lift": 0.026
+    },
+    {
+     "question": "gaze",
+     "stated": "to_camera",
+     "house": 0.429,
+     "peers": 0.462,
+     "lift": -0.033
+    },
+    {
+     "question": "people",
+     "stated": "group",
+     "house": 0.0,
+     "peers": 0.013,
+     "lift": -0.013
+    },
+    {
+     "question": "pose",
+     "stated": "posed_static",
+     "house": 1.0,
+     "peers": 0.766,
+     "lift": 0.234
+    },
+    {
+     "question": "primary_subject",
+     "stated": "garment",
+     "house": 0.429,
+     "peers": 0.778,
+     "lift": -0.35
+    },
+    {
+     "question": "production",
+     "stated": "polished_commercial",
+     "house": 1.0,
+     "peers": 0.905,
+     "lift": 0.095
+    },
+    {
+     "question": "saturation",
+     "stated": "vivid",
+     "house": 1.0,
+     "peers": 0.918,
+     "lift": 0.082
+    },
+    {
+     "question": "styling_register",
+     "stated": "formal_tailored",
+     "house": 0.143,
+     "peers": 0.475,
+     "lift": -0.332
+    },
+    {
+     "question": "mood",
+     "stated": "intimate",
+     "house": 0.857,
+     "peers": 0.842,
+     "lift": 0.015
+    },
+    {
+     "question": "mood",
+     "stated": "sensual",
+     "house": 1.0,
+     "peers": 0.665,
+     "lift": 0.335
+    },
+    {
+     "question": "mood",
+     "stated": "opulent",
+     "house": 0.714,
+     "peers": 0.487,
+     "lift": 0.227
+    },
+    {
+     "question": "street_couture_axis",
+     "stated": 4,
+     "house": 3.0,
+     "peers": 3.013,
+     "lift": -0.013
+    }
+   ],
+   "n_house": 7,
+   "n_peers": 158,
+   "agreement": 0.058,
+   "p_two_sided": 0.449
   },
   {
    "house": "comme_des_garcons",
@@ -1215,7 +1358,7 @@
    "key": "comme_des_garcons:2026-10-03:f265c5b7a30b",
    "spoken": 0,
    "months": "2026-10 to 2027-03",
-   "note": "4 homepage images in the window; at least 6 needed"
+   "note": "the text speaks to none of the questions"
   },
   {
    "house": "zegna",
@@ -1338,7 +1481,7 @@
    "n_house": 8,
    "n_peers": 387,
    "agreement": 0.088,
-   "p_two_sided": 0.172
+   "p_two_sided": 0.169
   },
   {
    "house": "armani",
@@ -1373,7 +1516,7 @@
    "n_house": 18,
    "n_peers": 534,
    "agreement": 0.102,
-   "p_two_sided": 0.11
+   "p_two_sided": 0.135
   },
   {
    "house": "armani",
@@ -1429,7 +1572,7 @@
    "n_house": 20,
    "n_peers": 375,
    "agreement": 0.033,
-   "p_two_sided": 0.264
+   "p_two_sided": 0.251
   },
   {
    "house": "armani",
@@ -1447,8 +1590,8 @@
      "lift": 0.0
     }
    ],
-   "n_house": 11,
-   "n_peers": 197,
+   "n_house": 15,
+   "n_peers": 225,
    "agreement": 0.0,
    "p_two_sided": 1.0
   },
@@ -1506,7 +1649,7 @@
    "n_house": 13,
    "n_peers": 520,
    "agreement": 0.027,
-   "p_two_sided": 0.647
+   "p_two_sided": 0.65
   },
   {
    "house": "prada",
@@ -1543,7 +1686,7 @@
    "n_house": 12,
    "n_peers": 383,
    "agreement": 0.047,
-   "p_two_sided": 0.621
+   "p_two_sided": 0.618
   },
   {
    "house": "prada",
@@ -1556,15 +1699,15 @@
     {
      "question": "primary_subject",
      "stated": "garment",
-     "house": 0.857,
-     "peers": 0.781,
-     "lift": 0.076
+     "house": 0.818,
+     "peers": 0.769,
+     "lift": 0.05
     }
    ],
-   "n_house": 7,
-   "n_peers": 201,
-   "agreement": 0.076,
-   "p_two_sided": 0.704
+   "n_house": 11,
+   "n_peers": 229,
+   "agreement": 0.05,
+   "p_two_sided": 0.729
   },
   {
    "house": "fendi",
@@ -1630,7 +1773,7 @@
    "n_house": 9,
    "n_peers": 484,
    "agreement": -0.083,
-   "p_two_sided": 0.648
+   "p_two_sided": 0.605
   },
   {
    "house": "hermes",
@@ -1719,7 +1862,7 @@
    "n_house": 21,
    "n_peers": 472,
    "agreement": 0.058,
-   "p_two_sided": 0.087
+   "p_two_sided": 0.077
   },
   {
    "house": "loewe",
@@ -1765,7 +1908,7 @@
    "n_house": 13,
    "n_peers": 537,
    "agreement": -0.251,
-   "p_two_sided": 0.037
+   "p_two_sided": 0.04
   },
   {
    "house": "chloe",
@@ -1895,7 +2038,7 @@
    "n_house": 10,
    "n_peers": 483,
    "agreement": -0.007,
-   "p_two_sided": 0.931
+   "p_two_sided": 0.94
   },
   {
    "house": "schiaparelli",
