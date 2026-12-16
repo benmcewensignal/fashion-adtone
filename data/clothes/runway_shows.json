@@ -78,9 +78,9 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 2,
     "links": 0,
-    "opened": 3
+    "opened": 1
    },
    "page": null
   },
@@ -90,9 +90,9 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 2,
     "links": 0,
-    "opened": 3
+    "opened": 1
    },
    "page": null
   },
@@ -125,9 +125,9 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 2,
     "links": 0,
-    "opened": 3
+    "opened": 1
    },
    "page": null
   },
@@ -137,9 +137,9 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 2,
     "links": 0,
-    "opened": 3
+    "opened": 1
    },
    "page": null
   },
@@ -149,9 +149,9 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 2,
     "links": 0,
-    "opened": 3
+    "opened": 1
    },
    "page": null
   },
@@ -302,7 +302,7 @@
    },
    "indexes": {
     "from_archive": 1,
-    "indexes": 4,
+    "indexes": 6,
     "links": 0,
     "opened": 0
    },
@@ -750,13 +750,13 @@
     "small": 0
    },
    "indexes": {
-    "from_archive": 1,
+    "from_archive": 6,
     "indexes": 6,
     "links": 0,
     "opened": 0
    },
    "page": "https://www.celine.com/en-gb/cm/fashion-show-winter-2026",
-   "tried": 1
+   "tried": 3
   },
   "looks": 0,
   "status": "no looks"
@@ -1601,6 +1601,13 @@
   "status": "collected",
   "via": "live"
  },
+ "dior:2016-03-04:rtw": {
+  "candidates": [
+   "20160627130328 http://www.dior.com:80/couture/mode-homme/pret-a-porter/collection-autumn-2016"
+  ],
+  "looks": 0,
+  "status": "no fitting page"
+ },
  "dior:2016-06-25:men": {
   "candidates": [
    "20161002003917 http://www.dior.com:80/couture/fr_fr/mode-femme/pret-a-porter/defile-pret-a-porter-printemps-ete-2017",
@@ -1609,6 +1616,28 @@
   ],
   "looks": 0,
   "status": "no fitting page"
+ },
+ "dior:2016-07-04:couture": {
+  "candidates": [
+   "20160806063724 http://www.dior.com:80/couture/mode-homme/pret-a-porter/collection-winter-2016"
+  ],
+  "diag": {
+   "captures_tried": 3,
+   "cut": false,
+   "duplicates": 0,
+   "failed": 0,
+   "fetched": 120,
+   "from_live": 0,
+   "from_src": 0,
+   "opened": 3,
+   "pages": 1,
+   "pictures": 249,
+   "refused": 27,
+   "seconds": 1344,
+   "small": 93
+  },
+  "looks": 0,
+  "status": "no looks"
  },
  "dior:2016-09-30:rtw": {
   "candidates": [
@@ -3642,7 +3671,7 @@
    "pages": 1,
    "pictures": 0,
    "refused": 0,
-   "seconds": 6,
+   "seconds": 70,
    "small": 0
   },
   "looks": 0,
@@ -8360,9 +8389,9 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 5,
+    "indexes": 4,
     "links": 0,
-    "opened": 2
+    "opened": 1
    },
    "page": null
   },
