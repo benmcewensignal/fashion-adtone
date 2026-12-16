@@ -1,5 +1,7 @@
 {
   "complete": [
+    "dior",
+    "gucci",
     "issey_miyake",
     "mcqueen"
   ],
@@ -15,13 +17,13 @@
     "chanel": "2026-12-14",
     "chloe": "2026-12-12",
     "comme_des_garcons": "2026-12-14",
-    "dior": "2026-12-11",
+    "dior": "2026-12-15",
     "dolce_gabbana": "2026-12-13",
     "dries_van_noten": "2026-12-13",
     "fendi": "2026-12-11",
     "ferragamo": "2026-12-14",
     "givenchy": "2026-12-12",
-    "gucci": "2026-12-11",
+    "gucci": "2026-12-15",
     "hermes": "2026-12-11",
     "issey_miyake": "2026-12-15",
     "jacquemus": "2026-12-14",
@@ -46,7 +48,9 @@
     "zegna": "2026-12-14"
   },
   "end": "2026-12-15",
-  "failed": {},
+  "failed": {
+    "balenciaga": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%22Balenciaga%22&mode=timelinevolraw&format=json&startdatetime=20261212000000&enddateti"
+  },
   "last_error": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
   "queries": {
     "alaia": "\"Alaia\"",
@@ -91,7 +95,7 @@
     "zegna": "\"Zegna\""
   },
   "rate_limited": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
-  "run": "gh49686792459",
+  "run": "gh49719684166",
   "span": {},
-  "updated_at": "2026-12-16T01:19:03Z"
+  "updated_at": "2026-12-16T05:15:18Z"
 }
