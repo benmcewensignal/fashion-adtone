@@ -647,11 +647,20 @@
   },
   "date_form": "year",
   "names_answered": {
+    "alaia": [
+      "Alaia"
+    ],
+    "armani": [
+      "Armani"
+    ],
     "balenciaga": [
       "Balenciaga"
     ],
     "bottega_veneta": [
       "Bottega Veneta"
+    ],
+    "burberry": [
+      "Burberry"
     ],
     "celine": [
       "Celine"
@@ -659,11 +668,21 @@
     "chanel": [
       "Chanel"
     ],
+    "chloe": [
+      "Chloé",
+      "Chloe"
+    ],
     "dior": [
       "Dior"
     ],
+    "dolce_gabbana": [
+      "Dolce&Gabbana"
+    ],
     "fendi": [
       "Fendi"
+    ],
+    "givenchy": [
+      "Givenchy"
     ],
     "gucci": [
       "Gucci"
@@ -672,60 +691,78 @@
       "Hermès",
       "Hermes"
     ],
+    "jacquemus": [
+      "Jacquemus"
+    ],
     "loewe": [
       "Loewe"
     ],
     "louis_vuitton": [
       "Louis Vuitton"
     ],
+    "mcqueen": [
+      "McQueen"
+    ],
+    "miu_miu": [
+      "Prada spa"
+    ],
+    "moncler": [
+      "Moncler"
+    ],
     "prada": [
       "Prada"
+    ],
+    "valentino": [
+      "Valentino"
+    ],
+    "versace": [
+      "Versace"
     ]
   },
   "problems": {},
-  "requests": 475,
-  "run": "gh48496716989",
+  "requests": 630,
+  "run": "gh50001014224",
   "searched": {
-    "alaia": "2026-12-03",
-    "armani": "2026-12-03",
-    "balenciaga": "2026-12-10",
-    "balmain": "2026-12-03",
-    "bottega_veneta": "2026-12-10",
-    "brunello_cucinelli": "2026-12-03",
-    "burberry": "2026-12-03",
-    "celine": "2026-12-10",
-    "chanel": "2026-12-10",
-    "chloe": "2026-12-03",
-    "comme_des_garcons": "2026-12-03",
-    "dior": "2026-12-10",
-    "dolce_gabbana": "2026-12-03",
-    "dries_van_noten": "2026-12-03",
-    "fendi": "2026-12-10",
-    "ferragamo": "2026-12-03",
-    "givenchy": "2026-12-03",
-    "gucci": "2026-12-10",
-    "hermes": "2026-12-10",
-    "issey_miyake": "2026-12-03",
-    "jacquemus": "2026-12-03",
-    "jil_sander": "2026-12-10",
-    "lanvin": "2026-12-03",
-    "loewe": "2026-12-10",
-    "loro_piana": "2026-12-03",
-    "louis_vuitton": "2026-12-10",
-    "margiela": "2026-12-10",
-    "max_mara": "2026-12-03",
-    "mcqueen": "2026-12-03",
-    "miu_miu": "2026-12-03",
-    "moncler": "2026-12-03",
-    "prada": "2026-12-10",
-    "saint_laurent": "2026-12-03",
-    "schiaparelli": "2026-12-03",
-    "stella_mccartney": "2026-12-03",
-    "the_row": "2026-12-03",
-    "tom_ford": "2026-12-03",
-    "valentino": "2026-12-03",
-    "versace": "2026-12-03",
-    "zegna": "2026-12-03"
+    "alaia": "2026-12-17",
+    "armani": "2026-12-17",
+    "balenciaga": "2026-12-17",
+    "balmain": "2026-12-17",
+    "bottega_veneta": "2026-12-17",
+    "brunello_cucinelli": "2026-12-17",
+    "burberry": "2026-12-17",
+    "celine": "2026-12-17",
+    "chanel": "2026-12-17",
+    "chloe": "2026-12-17",
+    "comme_des_garcons": "2026-12-17",
+    "dior": "2026-12-17",
+    "dolce_gabbana": "2026-12-17",
+    "dries_van_noten": "2026-12-17",
+    "fendi": "2026-12-17",
+    "ferragamo": "2026-12-17",
+    "givenchy": "2026-12-17",
+    "gucci": "2026-12-17",
+    "hermes": "2026-12-17",
+    "issey_miyake": "2026-12-17",
+    "jacquemus": "2026-12-17",
+    "jil_sander": "2026-12-17",
+    "lanvin": "2026-12-17",
+    "loewe": "2026-12-17",
+    "loro_piana": "2026-12-17",
+    "louis_vuitton": "2026-12-17",
+    "margiela": "2026-12-17",
+    "max_mara": "2026-12-17",
+    "mcqueen": "2026-12-17",
+    "miu_miu": "2026-12-17",
+    "moncler": "2026-12-17",
+    "prada": "2026-12-17",
+    "saint_laurent": "2026-12-17",
+    "schiaparelli": "2026-12-17",
+    "stella_mccartney": "2026-12-17",
+    "the_row": "2026-12-17",
+    "tom_ford": "2026-12-17",
+    "valentino": "2026-12-17",
+    "versace": "2026-12-17",
+    "zegna": "2026-12-17"
   },
   "shape": {
     "ad_account_name": "str",
@@ -766,6 +803,11 @@
       "should_loop": "bool"
     },
     "creative_type": "str",
+    "deep_link_properties": {
+      "deep_link_uri": "str",
+      "icon_media_url": "str",
+      "playable_media_properties": {}
+    },
     "end_date": "str",
     "headline": "str",
     "id": "str",
@@ -803,10 +845,6 @@
     "languages": [
       "str"
     ],
-    "lens_preview": {
-      "icon_url": "str",
-      "preview_image_url": "str"
-    },
     "name": "str",
     "name_searched": "str",
     "paying_advertiser_name": "str",
@@ -817,6 +855,7 @@
     "start_date": "str",
     "status": "str",
     "status_searched": "str",
+    "sticker_display_mode": "str",
     "stickers": [],
     "targeting_v2": {
       "demographics": [
@@ -842,6 +881,6 @@
       "url": "str"
     }
   },
-  "stopped": "budget",
-  "updated_at": "2026-12-10T08:39:13Z"
+  "stopped": null,
+  "updated_at": "2026-12-17T08:08:41Z"
 }
