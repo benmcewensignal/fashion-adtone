@@ -20,7 +20,7 @@ ticked here in the same commit.
 | `reference/shows.csv` | 155, February 2022 on (Comme des Garçons' two Tokyo shows of AW22 added 22 October 2026; three 2022 shows verified from the press 8 December 2026, two more 9 December 2026, Lanvin's AW22 film 10 December 2026) | none |
 | `data/thread/shows.jsonl` (show listings) | 508; full listings for ferragamo, issey_miyake, balmain, schiaparelli, lanvin and comme_des_garcons | none |
 | `reference/ambassadors.csv` | 27, and a note row where none was found | the_row, schiaparelli, stella_mccartney, comme_des_garcons, issey_miyake (none found) |
-| `reference/credits.csv` | 312, crew only | comme_des_garcons (none found) |
+| `reference/credits.csv` | 320, crew only (eight Moncler rows of 2025 and 2026 added 18 December 2026) | comme_des_garcons (none found) |
 | `reference/google_advertisers.csv` | 20 accounts, 19 house and 1 doubt | the_row, schiaparelli, comme_des_garcons (none found) |
 | `reference/youtube_channels.csv` | 9 of the twelve, 3 linked from the house's own site, 6 found by search (unverified) | jacquemus, comme_des_garcons, issey_miyake (no channel of the house found) |
 | `reference/revenue.csv` | 93 (Armani 2019, 2020 and 2022 to 2024 from the group's own reports 21 October 2026; 2025 from the group's own 2025 report 7 December 2026) | all but moncler, ferragamo, armani and lanvin |
@@ -56,7 +56,7 @@ Identifiers
       On 1 November 2026 the fetcher again could not open nowfashion.com (permission request unanswered), so
       nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 27, 28, 29 and 30 November 2026.
       On 1 December 2026 the fetcher again could not open nowfashion.com (permission request unanswered), so
-      nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 and 17 December 2026.
+      nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17 and 18 December 2026.
 - [x] YouTube: each house's official channel in `reference/youtube_channels.csv`, with the evidence that it
       is the house's own.
 - [x] Google's ad archive: once the discovery run lists the twelve houses' candidate accounts, confirm each
@@ -130,6 +130,8 @@ Shows (`reference/shows.csv`)
       gives no day, so it stays unverified.
       On 17 December 2026 a search again surfaced only sources already read (Whitewall, Mazarine, Yahoo's copy
       of WWD, V Magazine, Rain) and the house's news pages of July 2022, so it stays unverified.
+      On 18 December 2026 Numéro's interview with Roseberry (22 March 2022) gave no day either, so it stays
+      unverified.
 
 People
 - [x] Designers: the founder rows for Simon Porte Jacquemus and Rei Kawakubo, now sourced; first and last
@@ -302,6 +304,13 @@ People
       On 17 December 2026 a search again surfaced no start date for Mendenhall (FashionUnited, The Impression,
       The Industry, Modaes, Luxury Tribune, 2025-09-08 and 09) and only reports of Lew as Lanvin Group's
       executive president (January 2025; results only, no page opened).
+      On 18 December 2026 eight Moncler credits of 2025 and 2026 were added from the house's releases and the
+      press, which do not sit behind a login: Platon, Mario Sorrenti, Juergen Teller, Andy Hillman, Gabriel Moses
+      and Jacob Sutton. Stella McCartney's Winter 2025 and Winter 2026 campaigns name no crew on the pages read
+      (the house, The Impression, Schön!, FashionNetwork, The Fashionography, Tagwalk), nor do Moncler's Spring
+      and Fall 2025 and Spring 2026 collection campaigns. For The Row after 2024 a search found only models.com,
+      behind its login, and for Schiaparelli and Comme des Garçons no new campaign of the house. A search again
+      surfaced no start date for Mendenhall (results only, no page opened).
 
 Revenue (`reference/revenue.csv`, published figures only)
 - [x] Ferragamo 2020Q1 to 2026H1 from the company's releases; the Armani Group's net revenues for 2019 to
@@ -327,6 +336,7 @@ Revenue (`reference/revenue.csv`, published figures only)
       Comme des Garçons, names no year, so neither is entered. That day the Companies House PDF of McQueen Trading's
       2025 accounts (filed 2026-10-06) would not open; Endole gives £17.7m turnover for 2024 without saying whether it
       covers more than the one company, so it is not entered.
+      On 18 December 2026 the PDFs of its 2025 and 2024 accounts again would not open.
 
 Later
 - [x] Moncler's own advertising account: the brand is licensed to the group's sub-holding Industries S.p.A.
