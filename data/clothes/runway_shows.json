@@ -78,7 +78,7 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 5,
     "links": 0,
     "opened": 3
    },
@@ -90,7 +90,7 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 5,
     "links": 0,
     "opened": 3
    },
@@ -125,7 +125,7 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 5,
     "links": 0,
     "opened": 3
    },
@@ -137,7 +137,7 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 5,
     "links": 0,
     "opened": 3
    },
@@ -149,7 +149,7 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 4,
+    "indexes": 5,
     "links": 0,
     "opened": 3
    },
@@ -2272,9 +2272,9 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 6,
+    "indexes": 5,
     "links": 0,
-    "opened": 0
+    "opened": 3
    },
    "page": null
   },
@@ -2309,9 +2309,9 @@
   "live": {
    "indexes": {
     "from_archive": 0,
-    "indexes": 6,
+    "indexes": 5,
     "links": 0,
-    "opened": 0
+    "opened": 3
    },
    "page": null
   },
@@ -3399,8 +3399,23 @@
  },
  "fendi:2022-09-10:rtw": {
   "candidates": [
-   "20220923093914 https://www.fendi.com/fr-fr/cm/eu1-default/woman/highlights-woman/fendi-womenswear-collection-ss-23"
+   "20221128022928 https://www.fendi.com/us-en/cm/inside-fendi/fashion-show/fendi-womenswear-collection-ss-23"
   ],
+  "diag": {
+   "captures_tried": 3,
+   "cut": false,
+   "duplicates": 0,
+   "failed": 0,
+   "fetched": 115,
+   "from_live": 0,
+   "from_src": 0,
+   "opened": 3,
+   "pages": 1,
+   "pictures": 118,
+   "refused": 98,
+   "seconds": 595,
+   "small": 17
+  },
   "looks": 0,
   "status": "no looks"
  },
@@ -3671,7 +3686,7 @@
    "pages": 1,
    "pictures": 0,
    "refused": 0,
-   "seconds": 4,
+   "seconds": 8,
    "small": 0
   },
   "looks": 0,
