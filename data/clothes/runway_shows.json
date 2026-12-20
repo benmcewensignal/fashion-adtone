@@ -302,7 +302,7 @@
    },
    "indexes": {
     "from_archive": 1,
-    "indexes": 6,
+    "indexes": 4,
     "links": 0,
     "opened": 0
    },
@@ -2274,7 +2274,7 @@
     "from_archive": 0,
     "indexes": 5,
     "links": 0,
-    "opened": 3
+    "opened": 0
    },
    "page": null
   },
@@ -2311,7 +2311,7 @@
     "from_archive": 0,
     "indexes": 5,
     "links": 0,
-    "opened": 3
+    "opened": 0
    },
    "page": null
   },
@@ -3686,7 +3686,7 @@
    "pages": 1,
    "pictures": 0,
    "refused": 0,
-   "seconds": 8,
+   "seconds": 4,
    "small": 0
   },
   "looks": 0,
@@ -7866,6 +7866,7 @@
  },
  "saint_laurent:2025-01-28:couture": {
   "candidates": [
+   "20250210203510 https://www.ysl.com/de-de/collections/page-men-spring-25/looks",
    "20250423074757 https://www.ysl.com/en-gb/collections/page-women-summer-25/looks",
    "20250429191346 https://www.ysl.com/en-gb/collections/page-women-summer-25-2/looks"
   ],
@@ -8871,8 +8872,11 @@
   "status": "collected"
  },
  "versace:2016-06-18:men": {
+  "candidates": [
+   "20160926101141 http://www.versace.com:80/us/en-us/women/features/fashion-show-ss17/"
+  ],
   "looks": 0,
-  "status": "no looks"
+  "status": "no fitting page"
  },
  "versace:2016-09-23:rtw": {
   "looks": 1,
