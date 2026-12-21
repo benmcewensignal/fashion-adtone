@@ -56,7 +56,7 @@ Identifiers
       On 1 November 2026 the fetcher again could not open nowfashion.com (permission request unanswered), so
       nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 27, 28, 29 and 30 November 2026.
       On 1 December 2026 the fetcher again could not open nowfashion.com (permission request unanswered), so
-      nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 and 20 December 2026.
+      nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 and 21 December 2026.
 - [x] YouTube: each house's official channel in `reference/youtube_channels.csv`, with the evidence that it
       is the house's own.
 - [x] Google's ad archive: once the discovery run lists the twelve houses' candidate accounts, confirm each
@@ -137,6 +137,9 @@ Shows (`reference/shows.csv`)
       2023 on, so it stays unverified.
       On 20 December 2026 WWD's review (7 March 2022, on Yahoo) again gave no day, and a search surfaced no new
       source, so it stays unverified.
+      On 21 December 2026 a search again surfaced only sources already read (Rain, V Magazine, FashionNetwork,
+      10 Magazine, the house's news pages of July 2022) and Kendam's lookbook, which its site does not let a
+      fetcher read, so it stays unverified.
 
 People
 - [x] Designers: the founder rows for Simon Porte Jacquemus and Rei Kawakubo, now sourced; first and last
@@ -332,6 +335,8 @@ People
       four pages on Schiaparelli found by search are show reviews, its best campaigns of Fall 2026 names none of
       the twelve but Balmain, whose crew is on file, and The Row's recent work was again only on models.com,
       behind its login. FashionNetwork (2025-09-08) again gave Mendenhall no start date.
+      On 21 December 2026 Luxus Plus (2025-09-09) and the Daily Tribune (2025-09-09) gave Mendenhall no start
+      date either, saying only that he succeeds Ohayon.
 
 Revenue (`reference/revenue.csv`, published figures only)
 - [x] Ferragamo 2020Q1 to 2026H1 from the company's releases; the Armani Group's net revenues for 2019 to
