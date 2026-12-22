@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:01:55Z",
+ "generated_at": "2026-12-22T06:55:05Z",
  "status": "descriptive",
  "shows": 1261,
  "left_out_doubtful_dates": 8,
@@ -14370,7 +14370,7 @@
    "heat": 0.1607,
    "heat_missing": null,
    "lasting": 0.1213,
-   "momentum": 0.0372,
+   "momentum": 0.0371,
    "press": 1.5481,
    "tone": -0.6189,
    "surprise": -0.0658,
@@ -33782,13 +33782,13 @@
    },
    "campaign": {
     "full": 577,
-    "part": 151,
-    "none": 59
+    "part": 155,
+    "none": 55
    },
    "advertising": {
     "none": 697,
-    "part": 34,
-    "full": 56
+    "part": 33,
+    "full": 57
    }
   },
   "full_by_year": {
@@ -33881,7 +33881,7 @@
     "show": 32,
     "shop_window": 3,
     "campaign": 18,
-    "advertising": 23
+    "advertising": 24
    }
   },
   "complete_chains": 20,
@@ -33908,21 +33908,21 @@
     },
     "pinterest": {
      "first_read": "2026-10-17",
-     "last_read": "2026-12-10",
+     "last_read": "2026-12-17",
      "complete_from": "2025-10-17"
     },
     "snap": {
      "first_read": "2026-10-17",
-     "last_read": "2026-12-10",
+     "last_read": "2026-12-17",
      "complete_from": "2025-10-17"
     }
    },
-   "paid_social_ads_dated": 41759,
+   "paid_social_ads_dated": 41821,
    "main_with_both_windows_complete_paid_social": 71,
    "search_video": {
     "first_read": "2026-10-12",
-    "last_read": "2026-12-11",
-    "ads_dated": 91954,
+    "last_read": "2026-12-18",
+    "ads_dated": 92973,
     "floor": "2023-03-01",
     "keep_days": 365,
     "houses_without_account": [
@@ -33937,32 +33937,32 @@
   },
   "campaigns_unjoined": {
    "accessories": 115,
-   "beauty": 344,
-   "collection": 1312,
-   "other": 155,
+   "beauty": 365,
+   "collection": 1388,
+   "other": 156,
    "capsule": 5,
    "jewellery_watches": 32
   },
   "campaign_lag_after_show": {
    "AW": {
-    "campaigns": 185,
+    "campaigns": 186,
     "median_days": 155.0,
     "quartiles": [
-     131.0,
-     182.0
+     129.5,
+     181.5
     ],
-    "in_campaign_window": 136,
+    "in_campaign_window": 137,
     "after_it": 44
    },
    "SS": {
-    "campaigns": 111,
-    "median_days": 134.0,
+    "campaigns": 118,
+    "median_days": 135.0,
     "quartiles": [
-     116.5,
+     120.0,
      189.0
     ],
-    "in_campaign_window": 63,
-    "after_it": 44
+    "in_campaign_window": 65,
+    "after_it": 49
    }
   },
   "note": "each stage is filled with its own measures. The campaign stage is filled by a campaign's own pictures where the listing brings them, and otherwise by the campaign pictures the house put on its homepage in the campaign window, which are the shop window's too. The clothes compare the stages in the season benchmark (runway and shop window) and in adtone/shared.py (Amendment 3's shared description, the advertising with them), on questions provisional until labelled"
