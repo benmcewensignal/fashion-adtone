@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-15T06:50:52Z",
+ "generated_at": "2026-12-22T06:42:31Z",
  "source": "homepages",
  "period": "half",
  "types": [
   "brand_image",
   "product_on_model"
  ],
- "images": 12479,
+ "images": 12484,
  "identity": {
   "brands": 35,
   "split": "2025-07",
   "answers_hits": 4,
   "answers_mean_rank": 8.8,
   "fingerprint_hits": 21,
-  "fingerprint_mean_rank": 5.0
+  "fingerprint_mean_rank": 4.97
  },
  "houses": {
   "alaia": {
@@ -5016,7 +5016,7 @@
      "street_couture": 3.2
     },
     "2026H2": {
-     "n": 4,
+     "n": 5,
      "light": {
       "high_key": 1.0
      },
@@ -5042,8 +5042,9 @@
       "posed_static": 1.0
      },
      "framing": {
-      "close_up": 0.75,
-      "product_only": 0.25
+      "close_up": 0.6,
+      "medium": 0.2,
+      "product_only": 0.2
      },
      "primary_subject": {
       "garment": 1.0
@@ -5055,10 +5056,12 @@
       "polished_commercial": 1.0
      },
      "text_in_image": {
-      "none": 0.25,
-      "logo_only": 0.75
+      "none": 0.4,
+      "logo_only": 0.6
      },
      "mood": {
+      "intimate": 0.2,
+      "sensual": 0.2,
       "opulent": 1.0
      },
      "street_couture": 3.0
