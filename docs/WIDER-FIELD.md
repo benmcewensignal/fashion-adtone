@@ -56,7 +56,7 @@ Identifiers
       On 1 November 2026 the fetcher again could not open nowfashion.com (permission request unanswered), so
       nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 27, 28, 29 and 30 November 2026.
       On 1 December 2026 the fetcher again could not open nowfashion.com (permission request unanswered), so
-      nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21 and 22 December 2026.
+      nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22 and 23 December 2026.
 - [x] YouTube: each house's official channel in `reference/youtube_channels.csv`, with the evidence that it
       is the house's own.
 - [x] Google's ad archive: once the discovery run lists the twelve houses' candidate accounts, confirm each
@@ -142,6 +142,8 @@ Shows (`reference/shows.csv`)
       fetcher read, so it stays unverified.
       On 22 December 2026 searches in English and French again surfaced only sources already read (Rain,
       V Magazine, FashionNetwork, Mazarine, Kendam, the house's news pages), so it stays unverified.
+      On 23 December 2026 a search again surfaced only sources already read (Yahoo's copy of WWD, Whitewall,
+      FashionNetwork, V Magazine, Mazarine, the house's news pages), so it stays unverified.
 
 People
 - [x] Designers: the founder rows for Simon Porte Jacquemus and Rei Kawakubo, now sourced; first and last
@@ -342,6 +344,9 @@ People
       On 22 December 2026 Lanvin Group's 20-F for 2025 (Item 6) and its management page named Lew chief executive
       and chairman of Lanvin with no start date for that role (only 'Executive President since January 2025'),
       so nothing beyond the July 2025 already on file was found; BoF's report of Mendenhall would not open.
+      On 23 December 2026 Lanvin Group's releases of 2025-01-16 and 2025-10-10 and The Industry (2026-05-28:
+      'CEO of Lanvin since July 2025') added nothing beyond what is on file, and a search again found no start
+      date for Mendenhall.
 
 Revenue (`reference/revenue.csv`, published figures only)
 - [x] Ferragamo 2020Q1 to 2026H1 from the company's releases; the Armani Group's net revenues for 2019 to
