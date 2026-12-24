@@ -129,7 +129,7 @@
       "refused": []
     },
     "chanel": {
-      "checked": "2026-11-19",
+      "checked": "2026-12-24",
       "keep": [
         {
           "id": "Chanel",
@@ -721,48 +721,48 @@
   },
   "problems": {},
   "requests": 630,
-  "run": "gh50001014224",
+  "run": "gh51536153874",
   "searched": {
-    "alaia": "2026-12-17",
-    "armani": "2026-12-17",
-    "balenciaga": "2026-12-17",
-    "balmain": "2026-12-17",
-    "bottega_veneta": "2026-12-17",
-    "brunello_cucinelli": "2026-12-17",
-    "burberry": "2026-12-17",
-    "celine": "2026-12-17",
-    "chanel": "2026-12-17",
-    "chloe": "2026-12-17",
-    "comme_des_garcons": "2026-12-17",
-    "dior": "2026-12-17",
-    "dolce_gabbana": "2026-12-17",
-    "dries_van_noten": "2026-12-17",
-    "fendi": "2026-12-17",
-    "ferragamo": "2026-12-17",
-    "givenchy": "2026-12-17",
-    "gucci": "2026-12-17",
-    "hermes": "2026-12-17",
-    "issey_miyake": "2026-12-17",
-    "jacquemus": "2026-12-17",
-    "jil_sander": "2026-12-17",
-    "lanvin": "2026-12-17",
-    "loewe": "2026-12-17",
-    "loro_piana": "2026-12-17",
-    "louis_vuitton": "2026-12-17",
-    "margiela": "2026-12-17",
-    "max_mara": "2026-12-17",
-    "mcqueen": "2026-12-17",
-    "miu_miu": "2026-12-17",
-    "moncler": "2026-12-17",
-    "prada": "2026-12-17",
-    "saint_laurent": "2026-12-17",
-    "schiaparelli": "2026-12-17",
-    "stella_mccartney": "2026-12-17",
-    "the_row": "2026-12-17",
-    "tom_ford": "2026-12-17",
-    "valentino": "2026-12-17",
-    "versace": "2026-12-17",
-    "zegna": "2026-12-17"
+    "alaia": "2026-12-24",
+    "armani": "2026-12-24",
+    "balenciaga": "2026-12-24",
+    "balmain": "2026-12-24",
+    "bottega_veneta": "2026-12-24",
+    "brunello_cucinelli": "2026-12-24",
+    "burberry": "2026-12-24",
+    "celine": "2026-12-24",
+    "chanel": "2026-12-24",
+    "chloe": "2026-12-24",
+    "comme_des_garcons": "2026-12-24",
+    "dior": "2026-12-24",
+    "dolce_gabbana": "2026-12-24",
+    "dries_van_noten": "2026-12-24",
+    "fendi": "2026-12-24",
+    "ferragamo": "2026-12-24",
+    "givenchy": "2026-12-24",
+    "gucci": "2026-12-24",
+    "hermes": "2026-12-24",
+    "issey_miyake": "2026-12-24",
+    "jacquemus": "2026-12-24",
+    "jil_sander": "2026-12-24",
+    "lanvin": "2026-12-24",
+    "loewe": "2026-12-24",
+    "loro_piana": "2026-12-24",
+    "louis_vuitton": "2026-12-24",
+    "margiela": "2026-12-24",
+    "max_mara": "2026-12-24",
+    "mcqueen": "2026-12-24",
+    "miu_miu": "2026-12-24",
+    "moncler": "2026-12-24",
+    "prada": "2026-12-24",
+    "saint_laurent": "2026-12-24",
+    "schiaparelli": "2026-12-24",
+    "stella_mccartney": "2026-12-24",
+    "the_row": "2026-12-24",
+    "tom_ford": "2026-12-24",
+    "valentino": "2026-12-24",
+    "versace": "2026-12-24",
+    "zegna": "2026-12-24"
   },
   "shape": {
     "ad_account_name": "str",
@@ -803,11 +803,6 @@
       "should_loop": "bool"
     },
     "creative_type": "str",
-    "deep_link_properties": {
-      "deep_link_uri": "str",
-      "icon_media_url": "str",
-      "playable_media_properties": {}
-    },
     "end_date": "str",
     "headline": "str",
     "id": "str",
@@ -845,6 +840,10 @@
     "languages": [
       "str"
     ],
+    "lens_preview": {
+      "icon_url": "str",
+      "preview_image_url": "str"
+    },
     "name": "str",
     "name_searched": "str",
     "paying_advertiser_name": "str",
@@ -855,7 +854,6 @@
     "start_date": "str",
     "status": "str",
     "status_searched": "str",
-    "sticker_display_mode": "str",
     "stickers": [],
     "targeting_v2": {
       "demographics": [
@@ -882,5 +880,5 @@
     }
   },
   "stopped": null,
-  "updated_at": "2026-12-17T08:08:41Z"
+  "updated_at": "2026-12-24T07:58:23Z"
 }
