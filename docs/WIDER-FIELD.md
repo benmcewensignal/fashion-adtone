@@ -56,7 +56,7 @@ Identifiers
       On 1 November 2026 the fetcher again could not open nowfashion.com (permission request unanswered), so
       nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 27, 28, 29 and 30 November 2026.
       On 1 December 2026 the fetcher again could not open nowfashion.com (permission request unanswered), so
-      nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 and 24 December 2026.
+      nothing was read; the same happened on 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 and 25 December 2026.
 - [x] YouTube: each house's official channel in `reference/youtube_channels.csv`, with the evidence that it
       is the house's own.
 - [x] Google's ad archive: once the discovery run lists the twelve houses' candidate accounts, confirm each
@@ -146,6 +146,8 @@ Shows (`reference/shows.csv`)
       FashionNetwork, V Magazine, Mazarine, the house's news pages), so it stays unverified.
       On 24 December 2026 a search again surfaced only sources already read (Whitewall, Yahoo's copy of WWD,
       V Magazine, Mazarine, Rain, Vrai Magazine, the house's news pages of July 2022), so it stays unverified.
+      On 25 December 2026 a search again surfaced only sources already read (Yahoo's copy of WWD, Whitewall,
+      V Magazine, the house's news pages of July 2022), so it stays unverified.
 
 People
 - [x] Designers: the founder rows for Simon Porte Jacquemus and Rei Kawakubo, now sourced; first and last
@@ -352,6 +354,8 @@ People
       On 24 December 2026 Inside Retail (2025-01-17), Apparel Resources and Jing Daily (2025-01-20) named Lew only
       Lanvin Group's executive president and St. John Knits' chief executive, and Modaes (2025-09-08) said only that
       Mendenhall 'will take over', with no start date.
+      On 25 December 2026 a search again surfaced no start date for Mendenhall (The Impression, FashionUnited,
+      The Industry, Modaes, Luxury Tribune, 2025-09-08 and 09; results only, no page opened).
 
 Revenue (`reference/revenue.csv`, published figures only)
 - [x] Ferragamo 2020Q1 to 2026H1 from the company's releases; the Armani Group's net revenues for 2019 to
