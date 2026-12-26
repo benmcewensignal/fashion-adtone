@@ -1,21 +1,8 @@
 {
   "complete": [
-    "alaia",
-    "armani",
-    "balenciaga",
-    "brunello_cucinelli",
-    "celine",
-    "dior",
-    "dolce_gabbana",
-    "fendi",
-    "ferragamo",
-    "gucci",
-    "jacquemus",
-    "louis_vuitton",
-    "max_mara",
-    "moncler",
-    "schiaparelli",
-    "zegna"
+    "lanvin",
+    "loewe",
+    "stella_mccartney"
   ],
   "covered": {
     "alaia": "2026-12-24",
@@ -40,8 +27,8 @@
     "issey_miyake": "2026-12-23",
     "jacquemus": "2026-12-24",
     "jil_sander": "2026-12-22",
-    "lanvin": "2026-12-21",
-    "loewe": "2026-12-22",
+    "lanvin": "2026-12-25",
+    "loewe": "2026-12-25",
     "loro_piana": "2026-12-23",
     "louis_vuitton": "2026-12-24",
     "margiela": "2026-12-22",
@@ -52,14 +39,14 @@
     "prada": "2026-12-22",
     "saint_laurent": "2026-12-22",
     "schiaparelli": "2026-12-24",
-    "stella_mccartney": "2026-12-21",
+    "stella_mccartney": "2026-12-25",
     "the_row": "2026-12-22",
     "tom_ford": "2026-12-23",
     "valentino": "2026-12-22",
     "versace": "2026-12-23",
     "zegna": "2026-12-24"
   },
-  "end": "2026-12-24",
+  "end": "2026-12-25",
   "failed": {},
   "last_error": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
   "queries": {
@@ -105,7 +92,7 @@
     "zegna": "\"Zegna\""
   },
   "rate_limited": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
-  "run": "gh51844570418",
+  "run": "gh51872951032",
   "span": {},
-  "updated_at": "2026-12-25T21:09:14Z"
+  "updated_at": "2026-12-26T01:16:01Z"
 }
