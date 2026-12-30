@@ -63,6 +63,8 @@ Identifiers
       nothing was read.
       On 29 December 2026 the fetcher again could not open nowfashion.com (permission request unanswered), so
       nothing was read.
+      On 30 December 2026 the fetcher again could not open nowfashion.com (permission request unanswered), so
+      nothing was read.
 - [x] YouTube: each house's official channel in `reference/youtube_channels.csv`, with the evidence that it
       is the house's own.
 - [x] Google's ad archive: once the discovery run lists the twelve houses' candidate accounts, confirm each
@@ -162,6 +164,8 @@ Shows (`reference/shows.csv`)
       headquarters but gave no day, so it stays unverified.
       On 29 December 2026 a search again surfaced only sources already read (Yahoo's copy of WWD, Whitewall,
       Rain, V Magazine, FashionNetwork, Milano Finanza), so it stays unverified.
+      On 30 December 2026 a search again surfaced only sources already read (Yahoo's copy of WWD, Whitewall,
+      V Magazine, Mazarine, FashionNetwork), so it stays unverified.
 
 People
 - [x] Designers: the founder rows for Simon Porte Jacquemus and Rei Kawakubo, now sourced; first and last
@@ -380,6 +384,8 @@ People
       Ohayon, and did not mention Lew.
       On 29 December 2026 Lanvin Group's release of 2025-01-16 (PR Newswire) again named Lew only the group's
       executive president, and a search surfaced no start date for Mendenhall.
+      On 30 December 2026 The Impression and The Industry (2026-05-28) on Werschine's appointment gave Lew only
+      'since July 2025', as on file, and did not mention Mendenhall; a search surfaced no start date for him.
 
 Revenue (`reference/revenue.csv`, published figures only)
 - [x] Ferragamo 2020Q1 to 2026H1 from the company's releases; the Armani Group's net revenues for 2019 to
