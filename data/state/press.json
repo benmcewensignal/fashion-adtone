@@ -49,9 +49,7 @@
     "zegna": "2026-12-28"
   },
   "end": "2026-12-30",
-  "failed": {
-    "tom_ford": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=60)"
-  },
+  "failed": {},
   "last_error": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
   "queries": {
     "alaia": "\"Alaia\"",
@@ -96,7 +94,7 @@
     "zegna": "\"Zegna\""
   },
   "rate_limited": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
-  "run": "gh52966084837",
+  "run": "gh53000913488",
   "span": {},
-  "updated_at": "2026-12-31T13:20:00Z"
+  "updated_at": "2026-12-31T17:01:55Z"
 }
