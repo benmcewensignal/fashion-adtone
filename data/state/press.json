@@ -1,6 +1,7 @@
 {
   "complete": [
     "chloe",
+    "givenchy",
     "lanvin",
     "loro_piana",
     "versace"
@@ -22,7 +23,7 @@
     "dries_van_noten": "2026-12-26",
     "fendi": "2026-12-27",
     "ferragamo": "2026-12-28",
-    "givenchy": "2026-12-26",
+    "givenchy": "2026-12-30",
     "gucci": "2026-12-27",
     "hermes": "2026-12-29",
     "issey_miyake": "2026-12-27",
@@ -48,7 +49,9 @@
     "zegna": "2026-12-28"
   },
   "end": "2026-12-30",
-  "failed": {},
+  "failed": {
+    "tom_ford": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=60)"
+  },
   "last_error": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
   "queries": {
     "alaia": "\"Alaia\"",
@@ -93,7 +96,7 @@
     "zegna": "\"Zegna\""
   },
   "rate_limited": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
-  "run": "gh52932708766",
+  "run": "gh52966084837",
   "span": {},
-  "updated_at": "2026-12-31T09:18:36Z"
+  "updated_at": "2026-12-31T13:20:00Z"
 }
