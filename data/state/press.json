@@ -1,13 +1,5 @@
 {
-  "complete": [
-    "chloe",
-    "dries_van_noten",
-    "givenchy",
-    "lanvin",
-    "loro_piana",
-    "tom_ford",
-    "versace"
-  ],
+  "complete": [],
   "covered": {
     "alaia": "2026-12-27",
     "armani": "2026-12-28",
@@ -50,7 +42,7 @@
     "versace": "2026-12-30",
     "zegna": "2026-12-28"
   },
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "failed": {},
   "last_error": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
   "queries": {
@@ -96,7 +88,7 @@
     "zegna": "\"Zegna\""
   },
   "rate_limited": "GDELT kept refusing (HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us)",
-  "run": "gh53034559339",
+  "run": "gh53064915724",
   "span": {},
-  "updated_at": "2026-12-31T21:10:23Z"
+  "updated_at": "2027-01-01T01:16:33Z"
 }
