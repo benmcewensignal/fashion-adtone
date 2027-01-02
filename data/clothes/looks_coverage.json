@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T01:24:16Z",
+ "generated_at": "2027-01-02T04:25:27Z",
  "window_days": [
   -1,
   14
@@ -610,7 +610,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "armani.com": "ReadTimeout"
+    "armani.com": "ConnectTimeout"
    }
   },
   "armani:2026-09-27:rtw": {
@@ -623,7 +623,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "armani.com": "HTTP 503"
+    "armani.com": "HTTP 504"
    }
   },
   "balenciaga:2015-03-06:rtw": {
@@ -1569,7 +1569,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "balmain.com": "ReadTimeout"
+    "balmain.com": "HTTP 504"
    },
    "seeds": [
     "us.balmain.com/en/experience/",
@@ -1604,7 +1604,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "balmain.com": "ReadTimeout"
+    "balmain.com": "HTTP 503"
    },
    "seeds": [
     "us.balmain.com/en/experience/",
@@ -2383,7 +2383,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "burberry.com": "ConnectionError"
+    "burberry.com": "ConnectTimeout"
    },
    "seeds": [
     "ca.burberry.com/c/burberry-world/collections/",
@@ -2400,7 +2400,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "burberry.com": "ConnectionError"
+    "burberry.com": "HTTP 503"
    },
    "seeds": [
     "ca.burberry.com/c/burberry-world/collections/",
@@ -3634,7 +3634,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "chanel.com": "ConnectionError"
+    "chanel.com": "HTTP 503"
    },
    "seeds": [
     "www.chanel.com/gb/fashion/collection/",
@@ -13689,16 +13689,10 @@
    "date": "2016-01-27",
    "season": "2016 SS couture",
    "category": "couture",
-   "status": "found",
+   "status": "partial",
    "via": "window",
    "pages": 1,
-   "candidates": [
-    {
-     "url": "http://mmmphoto.maisonmartinmargiela.com:80/collections-homme/spring-summer-2016",
-     "ts": "20160128105843",
-     "score": 1.0
-    }
-   ],
+   "candidates": [],
    "errors": {
     "maisonmargiela.com": "ReadTimeout"
    }
@@ -13754,78 +13748,30 @@
    "date": "2017-01-25",
    "season": "2017 SS couture",
    "category": "couture",
-   "status": "found",
+   "status": "partial",
    "via": "section",
    "pages": 3,
-   "candidates": [
-    {
-     "url": "https://www.maisonmargiela.com/us/collections/look/menswear-ss17-show-look-01-0",
-     "ts": "20170408033641",
-     "score": 7.81
-    },
-    {
-     "url": "https://www.maisonmargiela.com/us/collections/look/menswear-ss17-show-look-02",
-     "ts": "20170408144412",
-     "score": 7.81
-    },
-    {
-     "url": "https://www.maisonmargiela.com/us/collections/look/menswear-ss17-show-look-03",
-     "ts": "20170415021937",
-     "score": 7.81
-    }
-   ]
+   "candidates": []
   },
   "margiela:2017-03-01:rtw": {
    "house": "margiela",
    "date": "2017-03-01",
    "season": "2017 AW rtw",
    "category": "rtw",
-   "status": "found",
+   "status": "partial",
    "via": "section",
    "pages": 3,
-   "candidates": [
-    {
-     "url": "https://www.maisonmargiela.com/us/collections/look/menswear-aw17-show-look-01",
-     "ts": "20170408144135",
-     "score": 8.81
-    },
-    {
-     "url": "https://www.maisonmargiela.com/us/collections/look/menswear-aw17-show-look-02",
-     "ts": "20170406051920",
-     "score": 8.81
-    },
-    {
-     "url": "https://www.maisonmargiela.com/us/collections/look/menswear-aw17-show-look-03",
-     "ts": "20170405003844",
-     "score": 8.81
-    }
-   ]
+   "candidates": []
   },
   "margiela:2017-07-05:couture": {
    "house": "margiela",
    "date": "2017-07-05",
    "season": "2017 AW couture",
    "category": "couture",
-   "status": "found",
+   "status": "partial",
    "via": "section",
    "pages": 3,
-   "candidates": [
-    {
-     "url": "https://www.maisonmargiela.com/us/collections/look/mm6-aw-17-show-look-1",
-     "ts": "20170911162045",
-     "score": 7.81
-    },
-    {
-     "url": "https://www.maisonmargiela.com/us/collections/look/mm6-aw-17-show-look-10",
-     "ts": "20170911175548",
-     "score": 7.81
-    },
-    {
-     "url": "https://www.maisonmargiela.com/us/collections/look/mm6-aw-17-show-look-2",
-     "ts": "20170911153135",
-     "score": 7.81
-    }
-   ]
+   "candidates": []
   },
   "margiela:2017-09-27:rtw": {
    "house": "margiela",
@@ -13898,26 +13844,10 @@
    "date": "2019-01-23",
    "season": "2019 SS couture",
    "category": "couture",
-   "status": "found",
+   "status": "partial",
    "via": "section",
    "pages": 3,
-   "candidates": [
-    {
-     "url": "https://www.maisonmargiela.com/us/collection/women-ss19_section",
-     "ts": "20190517113436",
-     "score": 2.81
-    },
-    {
-     "url": "https://www.maisonmargiela.com/us/collection/cp_artisanal_ss19_2_section",
-     "ts": "20190516090125",
-     "score": 1.81
-    },
-    {
-     "url": "https://www.maisonmargiela.com/us/collection/mm6-pre-ss19_section",
-     "ts": "20190517123459",
-     "score": 1.81
-    }
-   ]
+   "candidates": []
   },
   "margiela:2019-02-27:rtw": {
    "house": "margiela",
@@ -13945,21 +13875,10 @@
    "date": "2019-07-03",
    "season": "2019 AW couture",
    "category": "couture",
-   "status": "found",
+   "status": "partial",
    "via": "section",
    "pages": 2,
-   "candidates": [
-    {
-     "url": "https://www.maisonmargiela.com/us/collection/cp_artisanal_coed_aw19_section",
-     "ts": "20190718114219",
-     "score": 1.81
-    },
-    {
-     "url": "https://www.maisonmargiela.com/us/collection/cp_artisanal_coed_aw19_section_section",
-     "ts": "20190823195351",
-     "score": 1.81
-    }
-   ]
+   "candidates": []
   },
   "margiela:2019-09-25:rtw": {
    "house": "margiela",
@@ -13987,16 +13906,10 @@
    "date": "2020-01-22",
    "season": "2020 SS couture",
    "category": "couture",
-   "status": "found",
+   "status": "partial",
    "via": "section",
    "pages": 1,
-   "candidates": [
-    {
-     "url": "https://www.maisonmargiela.com/us/collection/cp_artisanal_coed_ss20_section",
-     "ts": "20200307051827",
-     "score": 1.81
-    }
-   ]
+   "candidates": []
   },
   "margiela:2020-02-26:rtw": {
    "house": "margiela",
@@ -17712,7 +17625,7 @@
    "pages": 0,
    "candidates": [],
    "errors": {
-    "stellamccartney.com": "ReadTimeout"
+    "stellamccartney.com": "HTTP 504"
    }
   },
   "the_row:2016-02-15:rtw": {
@@ -19760,17 +19673,17 @@
     "www.balenciaga.com/en-gb/explore/explore-collections/",
     "www.balenciaga.com/de/unisex/collections/",
     "www.balenciaga.com/de/f\u00fcr-sie/collections/",
-    "www.balenciaga.com/de/f\u00fcr-ihn/collections/",
-    "www.balenciaga.com/women/fashionshow/"
+    "www.balenciaga.com/de/f\u00fcr-ihn/collections/"
    ],
-   "pages": 517
+   "pages": 620
   },
   "burberry": {
    "prefixes": [
     "ca.burberry.com/c/burberry-world/collections/",
-    "mo.burberry.com/london-fashion-week/"
+    "mo.burberry.com/london-fashion-week/",
+    "mo.burberry.com/london-fashion-week/spring-summer-2020-show/"
    ],
-   "pages": 0
+   "pages": 29
   },
   "chanel": {
    "prefixes": [
@@ -19779,7 +19692,7 @@
     "www.chanel.com/en_WW/fashion/collection/",
     "www.chanel.com/en_WW/fashion/collections/"
    ],
-   "pages": 0
+   "pages": 2271
   },
   "dior": {
    "prefixes": [
@@ -20004,16 +19917,16 @@
     "www.alexandermcqueen.com/en-gb/collections/",
     "www.alexandermcqueen.com/en-fi/men/collections/",
     "www.alexandermcqueen.com/en-fi/women/collections/",
-    "www.alexandermcqueen.com/en-fi/lookbooks/",
-    "www.alexandermcqueen.com/en-fi/shows/"
+    "www.alexandermcqueen.com/en-fi/shows/",
+    "www.alexandermcqueen.com/en-fi/lookbooks/"
    ],
    "pages": 850
   },
   "armani": {
    "prefixes": [
     "www.armani.com/en-us/experience/giorgio-armani/",
-    "www.armani.com/experience/giorgio-armani/",
     "www.armani.com/experience/emporio-armani/",
+    "www.armani.com/experience/giorgio-armani/",
     "www.armani.com/us/giorgioarmani/women/secondary/fashion-show",
     "www.armani.com/experience/giorgio-armani/sfilata-uomo-primavera-estate/"
    ],
@@ -20027,10 +19940,10 @@
     "gb.balmain.com/en/experience/",
     "fr.balmain.com/fr/experience/",
     "be.balmain.com/en/experience/",
-    "www.balmain.com/en_us/lookbook/collections/index/catwalk/",
-    "www.balmain.com/en_us/lookbook/collections/index/men/"
+    "www.balmain.com/en_us/show/",
+    "www.balmain.com/en_us/lookbook/collections/index/catwalk/"
    ],
-   "pages": 495
+   "pages": 401
   },
   "schiaparelli": {
    "prefixes": [
@@ -20072,10 +19985,10 @@
  "note": "addresses only; no page or picture is kept",
  "summary": {
   "by_status": {
-   "found": 557,
+   "found": 550,
    "index failed": 267,
    "none": 385,
-   "partial": 55
+   "partial": 62
   },
   "by_house": {
    "alaia": {
@@ -20184,7 +20097,7 @@
    },
    "margiela": {
     "shows": 34,
-    "found": 15
+    "found": 8
    },
    "max_mara": {
     "shows": 23,
@@ -20246,11 +20159,11 @@
    },
    "2016": {
     "shows": 128,
-    "found": 57
+    "found": 56
    },
    "2017": {
     "shows": 117,
-    "found": 55
+    "found": 52
    },
    "2018": {
     "shows": 112,
@@ -20258,11 +20171,11 @@
    },
    "2019": {
     "shows": 109,
-    "found": 34
+    "found": 32
    },
    "2020": {
     "shows": 101,
-    "found": 40
+    "found": 39
    },
    "2021": {
     "shows": 67,
