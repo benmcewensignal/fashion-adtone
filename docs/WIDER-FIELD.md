@@ -69,6 +69,8 @@ Identifiers
       nothing was read.
       On 1 January 2027 the fetcher again could not open nowfashion.com (permission request unanswered), so
       nothing was read.
+      On 2 January 2027 the fetcher again could not open nowfashion.com (permission request unanswered), so
+      nothing was read.
 - [x] YouTube: each house's official channel in `reference/youtube_channels.csv`, with the evidence that it
       is the house's own.
 - [x] Google's ad archive: once the discovery run lists the twelve houses' candidate accounts, confirm each
@@ -174,6 +176,8 @@ Shows (`reference/shows.csv`)
       V Magazine, the house's news pages of July 2022), so it stays unverified.
       On 1 January 2027 Fashionotography (2022-03-21), The Fashionography (2022-03-07) and QCEG Mag, which gives
       only the week, 28 February to 8 March 2022, gave no day either, so it stays unverified.
+      On 2 January 2027 a search again surfaced only sources already read (Yahoo's copy of WWD, Whitewall,
+      Rain, V Magazine, the house's news pages of July 2022), so it stays unverified.
 
 People
 - [x] Designers: the founder rows for Simon Porte Jacquemus and Rei Kawakubo, now sourced; first and last
@@ -399,6 +403,9 @@ People
       president (January 2025) and no report of Meilland's departure (results only, no page opened).
       On 1 January 2027 a search again surfaced no start date for Mendenhall (The Impression, BoF,
       FashionNetwork, 2025-09-08; results only, no page opened) and nothing new on Lew or Meilland.
+      On 2 January 2027 a search again surfaced no start date for Mendenhall (FashionUnited, The Impression,
+      The Industry, Modaes, Luxury Tribune, Highxtar, 2025-09-08 and 09) and only Lanvin Group's releases
+      already read on Lew (results only, no page opened).
 
 Revenue (`reference/revenue.csv`, published figures only)
 - [x] Ferragamo 2020Q1 to 2026H1 from the company's releases; the Armani Group's net revenues for 2019 to
